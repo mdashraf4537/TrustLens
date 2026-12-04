@@ -18,7 +18,7 @@
 
 ## 4. Owners & Reviewer Availability
 * **Implementer / Primary Labeler:** Md Ashraf (AI Engineer / Core Fellow)
-* **Independent Second Reviewer / Labeler:** `[TBD — confirm peer name & ≥2h availability for blinded 30-output held-out overlap before Milestone 02]`
+* **Independent Second Reviewer / Labeler:** Md Taher (confirmed: ~2 hours availability for >30 blinded held-out labels)
 
 ## 5. Run Budget, Retries & Observed Pilot Cost (Estimates)
 * **Target Model:** DeepSeek API (`deepseek-chat` → observed `deepseek-flash`), capped at `--max-requests 65`, `--max-retries 2`, 45s timeout.

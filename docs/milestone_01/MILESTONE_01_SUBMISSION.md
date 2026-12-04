@@ -1,7 +1,8 @@
 # TrustLens — Milestone 01 Progress Submission
 **Candidate:** Md Ashraf (AI Engineer / Core)  
 **Project:** TrustLens (V1: Offline Regression Evaluation for a Document-Grounded FAQ Assistant)  
-**Submission Artifacts:** Repository (`C:\Users\ASUS\TrustLens`), `corpus/corpus_manifest.json`, `corpus/passages.json`, `data/pilot_v1.jsonl`, `runs/pilot_live_v1/` (`records.jsonl`, `run_manifest.json`, `judge_results.jsonl`, `judge_manifest.json`, `human_labels.jsonl`, `calibration_report.json`, `reviewer_overrides.jsonl`).
+**GitHub Repository:** [https://github.com/mdashraf4537/TrustLens](https://github.com/mdashraf4537/TrustLens)  
+**Key Artifacts:** `corpus/corpus_manifest.json`, `corpus/passages.json`, `data/pilot_v1.jsonl`, `runs/pilot_live_v1/` (`records.jsonl`, `run_manifest.json`, `judge_results.jsonl`, `judge_manifest.json`, `human_labels.jsonl`, `calibration_report.json`, `reviewer_overrides.jsonl`).
 
 > **Scope & Claims Disclaimer:** This **Evaluation Evidence Report** summarizes offline regression evaluation over a small licensed public corpus and synthetic pilot cases. It makes **no claims** of legal compliance, regulatory certification, or production assurance.
 
@@ -27,7 +28,7 @@
 
 ### Owners & Reviewer Availability
 * **Implementer / Primary Labeler:** Md Ashraf
-* **Independent Second Reviewer / Labeler:** Md Taher ,2 hour availaibility ,>30 labels 
+* **Independent Second Reviewer / Labeler:** Md Taher (confirmed: ~2 hours availability for >30 blinded held-out labels) 
 
 ### Run Budget, Retry Caps & Checkpoints
 * **Explicit Caps:** `--max-requests 65`, `--max-retries 2` per call, explicit timeout (`45s` target / `90s` judge), versioned judge cache (`judge_model + rubric_version`). Any incomplete/missing call visibly marks the run `incomplete: true` and blocks automated gating.
@@ -149,4 +150,4 @@ Md Ashraf graded **18 shuffled outputs** (`blind_01`–`blind_18`, 9 `v1_baselin
 2. **Tighten `rubric_v1 → rubric_v2` on pilot only:**
    * Clarify `correctness` on `clarify` cases (`pilot_016`, `pilot_017`, `pilot_018` caused 3 of 4 disagreements).
    * Add explicit **anti-extrapolation** & **mandatory `uncertain` on `RETRIEVAL_MISS`** rules to eliminate missed failures like `pilot_015`.
-3. **Confirm independent second reviewer** (name & availability) for the Milestone 02/03 frozen 80-case held-out benchmark (`p033`–`p088`) and ≥30-output blind human overlap.
+3. **Execute independent second-reviewer overlap with Md Taher** (~2 hours availability confirmed) on ≥30 blinded outputs from the Milestone 02/03 frozen 80-case held-out benchmark (`p033`–`p088`).
