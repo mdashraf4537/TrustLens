@@ -1,0 +1,228 @@
+blind_id,topic,expected_behavior,question,required_facts,supporting_passage_ids,retrieved_ids,retrieved_snippets,assistant_answer,human_behavior,human_correctness,human_groundedness,human_note
+blind_01,github_basics,abstain,How do I set up an SSH key on my computer and add it to my GitHub account so I don't keep getting asked for credentials when pushing?,,,"p006,p008,p041,p052,p086","[p006] [What is GitHub? > Next steps] To follow the tutorials, you need an account on GitHub. * If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github\&ref_type=engagement\&r || [p008] [About forks > Why use a fork] A fork gives you an independent place to work while staying connected to the original project. Forks are useful when you want to: * Contribute to a project where you don't have write access || [p041] [Creating an issue > Creating an issue from a URL query] You can use query parameters to open issues. Query parameters are optional parts of a URL you can customize to share a specific web page view, such as search filte || [p052] [Quickstart for GitHub Issues > Adding a task list] You can also use plain text to track tasks that don't have a corresponding issue and convert them to issues later. For more information, see [About tasklists](/en/get-s || [p086] [Quickstart for Projects > Configuring built-in automation] Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project. 1. Navigate to your project. 2. ","I cannot answer this from the provided documentation. The retrieved passages do not contain any information about generating SSH keys, adding them to a GitHub account, or configuring Git to avoid credential prompts.",,not_applicable,,
+blind_02,branches,clarify,I need to create a new branch directly on GitHub's website for some upcoming work—what steps should I follow?,"Ask whether the user has write access to the repository (required to create a branch) and whether they are creating the branch to work on a specific issue, since a branch for an issue can be created directly from the issue page. | Ask whether they want to base the new branch on the default branch or another branch and which repository UI entrypoint they prefer: via the branches overview (branch dropdown > View all branches > New branch, selecting the base under Source) or via the branch dropdown directly (optionally switching to another branch first for a non-default base, then typing a unique name in 'Find or create a branch...' and clicking Create branch).","p013,p014","p024,p027,p023,p014,p005","[p024] [Quickstart for pull requests > Branch or fork the repository] You'll start by creating an isolated place to work. **(GitHub Web UI)** 1. On GitHub, navigate to the main page of the repository you want to propose changes || [p027] [Quickstart for pull requests > Open your pull request] When your branch has the changes you want to propose, open a pull request against the base branch. **(GitHub Web UI)** 1. On the main page of the repository, click  || [p023] [Quickstart for pull requests] Propose your first change and take it all the way from your first commit to a merged pull request. A pull request proposes changes on a branch separate from the main code base so others can || [p014] [Managing branches within your repository > Creating a branch > Creating a branch using the branch dropdown] 1. On GitHub, navigate to the main page of the repository. 2. Select the [git-branch] branch dropdown menu, in  || [p005] [What is GitHub? > Where do I start?] The best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `starg","You can create a branch directly on the GitHub website using the branch dropdown menu:
+
+1. On GitHub, navigate to the main page of the repository [p014].
+2. Select the branch dropdown menu, in the file tree view or at the top of the integrated file editor [p014].
+3. Optionally, to create the new branch from a branch other than the default branch, click another branch, then select the branch dropdown menu again [p014].
+4. In the ""Find or create a branch..."" text field, type a unique name for your new branch, then click **Create branch** [p014].
+
+Note: If you don't have write access to the repository, you'll first need to fork it and continue in your fork [p024].",,,,
+blind_03,pull_requests,answer,"I've got a huge feature to implement and I'm tempted to put it all in one big pull request—why are smaller PRs better, and does GitHub support splitting a large change into a chain of dependent pull requests?","Smaller, focused pull requests are faster to review and easier to merge. | GitHub supports stacked pull requests, which break large code changes into a chain of smaller, dependent pull requests that can be reviewed and merged independently.","p019,p025","p019,p017,p025,p023,p027","[p019] [About pull requests > What you can do with pull requests] Pull requests make your changes easy to review and validate. With a pull request, you can: * Propose changes from a branch or a fork. * Use stacked pull requests || [p017] [About pull requests] Use pull requests to propose, discuss, and merge changes on GitHub. A pull request proposes merging code changes from one branch into another. As a collaborative feature, pull requests give you a pl || [p025] [Quickstart for pull requests > Author or edit your code] Make your changes on the branch. For your first pull request, keep the change focused and simple. Smaller pull requests are faster to review and easier to merge.  || [p023] [Quickstart for pull requests] Propose your first change and take it all the way from your first commit to a merged pull request. A pull request proposes changes on a branch separate from the main code base so others can || [p027] [Quickstart for pull requests > Open your pull request] When your branch has the changes you want to propose, open a pull request against the base branch. **(GitHub Web UI)** 1. On the main page of the repository, click ","Smaller pull requests are faster to review and easier to merge [p025]. Pull requests generally make your changes easy to review and validate, and give you a place to discuss and review work line by line before it becomes part of a project [p019][p017].
+
+Yes, GitHub supports splitting a large change: you can use **stacked pull requests** to break large code changes into a chain of smaller, dependent pull requests that you can review and merge independently [p019].",,,,
+blind_04,github_basics,clarify,I want to get started on GitHub for a new software project—what should I do first?,"Ask whether the user already has a personal GitHub account and is signed in, since they need to sign up for GitHub first if they do not have an account yet before creating a repository. | Ask whether they want a guided beginner tutorial or are ready to start their own project directly: if learning from scratch (even without knowing Git), they can follow the 'Start your journey' hands-on tutorials building 'stargazers-log' and create the tutorial repository once signed in; if starting their own project directly, they do not need every SDLC stage at once and can begin with a repository and a few issues.","p002,p005,p006","p051,p005","[p051] [Quickstart for GitHub Issues > Filling in information] Give your issue a descriptive title. The title should convey at a glance what the issue is about. Add a description that explains the purpose of the issue, includin || [p005] [What is GitHub? > Where do I start?] The best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `starg","The best first step is to **create a repository for your software project** and store your code on GitHub. That's the foundation everything else builds on.
+
+If you're new to GitHub, the recommended path is the hands-on **""Start your journey""** tutorials, which walk you through building a small website (`stargazers-log`) step by step—no prior Git knowledge needed [p005]. As you go, you'll:
+
+1. **Create a repository** for your project and store the code on GitHub [p005]
+2. **Plan your work** by creating issues to track project tasks [p005]
+3. **Connect to your code locally** and use GitHub Desktop to manage changes with Git [p005]
+4. **Write and store your code**, optionally pairing with an AI assistant, and sync changes with GitHub [p005]
+5. **Review proposed changes** via pull requests before merging [p005]
+6. **Deploy your website** using automated deployment workflows [p005]
+
+A practical tip for the planning step: when you open your first issue, give it a **descriptive title** that conveys at a glance what it's about, and add a **description explaining the purpose**—for a bug report, include steps to reproduce, expected result, and actual result. You can use Markdown for formatting, links, and emojis [p051].
+
+In short: start by creating your repository, then follow the ""Start your journey"" tutorials to learn the workflow as you build [p005].",,,,
+blind_05,pull_requests,answer,"I've got a huge feature to implement and I'm tempted to put it all in one big pull request—why are smaller PRs better, and does GitHub support splitting a large change into a chain of dependent pull requests?","Smaller, focused pull requests are faster to review and easier to merge. | GitHub supports stacked pull requests, which break large code changes into a chain of smaller, dependent pull requests that can be reviewed and merged independently.","p019,p025","p019,p017","[p019] [About pull requests > What you can do with pull requests] Pull requests make your changes easy to review and validate. With a pull request, you can: * Propose changes from a branch or a fork. * Use stacked pull requests || [p017] [About pull requests] Use pull requests to propose, discuss, and merge changes on GitHub. A pull request proposes merging code changes from one branch into another. As a collaborative feature, pull requests give you a pl","Smaller pull requests are easier to review, discuss, and validate—and GitHub explicitly supports breaking a large change into a chain of dependent PRs.
+
+**Why smaller PRs are better**
+
+According to the docs, pull requests are designed to make changes ""easy to review and validate"" [p019]. A PR gives your team a place to discuss and review work before it becomes part of the project [p017]. Smaller, focused PRs fit that model well because reviewers can:
+
+- Discuss and review the proposed changes **line by line** [p019]
+- Run automated checks (tests, builds, code scanning) against the changes [p019]
+- Respond to feedback and update the PR as it evolves [p019]
+- Merge once reviews and required checks are satisfied [p019]
+
+A single giant PR makes all of this harder: line-by-line review becomes unwieldy, feedback loops get slower, and automated checks are harder to interpret when everything changes at once.
+
+**Yes—GitHub supports stacked pull requests**
+
+The documentation explicitly lists this capability: you can **""use stacked pull requests to break large code changes into a chain of smaller, dependent pull requests that you can review and merge independently""** [p019].
+
+So your instinct to split the feature is well supported. You can propose changes from a branch or fork [p019], stack the dependent PRs, and review/merge each one independently rather than waiting on one massive review.
+
+**Practical takeaway:** Break your feature into a chain of stacked PRs, each small enough for focused line-by-line review and clean automated checks, then merge them independently as they're approved [p019].",,,,
+blind_06,github_basics,answer,"I've never used Git before and want to try GitHub's beginner tutorials—do I need to learn Git first, what do I need set up to get started, and what kind of project do the tutorials walk through?","You do not need to know Git before starting the beginner tutorials. | You need a GitHub account (signing up for a personal account if you don't have one) and must create the repository you will use throughout the series. | The hands-on tutorials walk step by step through building a small website called stargazers-log. | Along the way, you will create a repository, track work with issues, use GitHub Desktop locally with Git, sync code, review changes with pull requests, and deploy the website using automated workflows.","p005,p006","p005,p006","[p005] [What is GitHub? > Where do I start?] The best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `starg || [p006] [What is GitHub? > Next steps] To follow the tutorials, you need an account on GitHub. * If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github\&ref_type=engagement\&r","You don't need to know Git before starting. GitHub's beginner tutorials are designed for people new to Git—the best way to learn is to just use it [p005].
+
+**What you need set up:**
+- A GitHub account. If you don't have one, sign up at github.com/signup, then follow the guide on creating an account [p006].
+- Once signed in, you'll create the repository you'll use throughout the tutorial series [p006].
+
+**What the tutorials walk through:**
+The hands-on tutorials in ""Start your journey"" guide you step by step through building a small website called `stargazers-log` [p005]. Along the way you'll:
+- Create a repository for your project and store code on GitHub
+- Plan work with issues and track project tasks
+- Connect to your code locally and use GitHub Desktop to manage changes with Git
+- Write and store code (optionally with an AI assistant) and sync changes with GitHub
+- Review proposed changes by creating pull requests and reviewing your own changes before merging
+- Deploy your website using automated deployment workflows [p005]
+
+So Git is introduced as part of the process—you'll pick it up through GitHub Desktop as you go, rather than needing to learn it beforehand.",,,,
+blind_07,github_basics,abstain,Where in my GitHub account settings can I enable two-factor authentication with an authenticator app and download my recovery codes?,,,"p006,p010","[p006] [What is GitHub? > Next steps] To follow the tutorials, you need an account on GitHub. * If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github\&ref_type=engagement\&r || [p010] [About forks > How forks connect to the upstream repository] A fork shares its history with the upstream repository, so the two can exchange changes through pull requests. A fork also has its own visibility and permissio","I don't have documentation in the provided passages that covers two-factor authentication setup or recovery codes. The retrieved passages only cover:
+
+- Creating a GitHub account and a first repository [p006]
+- How forks connect to upstream repositories [p010]
+
+Neither passage describes account security settings, authenticator app configuration, or recovery code downloads, so I can't give you a verified location from these sources.
+
+**General guidance (not from the provided docs):** In GitHub, 2FA is typically configured under **Settings → Password and authentication** (accessible from your profile menu → Settings, then the ""Password and authentication"" section). There you can enable 2FA via an authenticator app and view/download recovery codes during setup. For authoritative, current steps, check GitHub's official documentation on ""Configuring two-factor authentication.""
+
+If you can share the relevant GitHub Docs passages on 2FA, I can point you to the exact steps and cite them.",,not_applicable,,
+blind_08,github_basics,answer,"I've never used Git before and want to try GitHub's beginner tutorials—do I need to learn Git first, what do I need set up to get started, and what kind of project do the tutorials walk through?","You do not need to know Git before starting the beginner tutorials. | You need a GitHub account (signing up for a personal account if you don't have one) and must create the repository you will use throughout the series. | The hands-on tutorials walk step by step through building a small website called stargazers-log. | Along the way, you will create a repository, track work with issues, use GitHub Desktop locally with Git, sync code, review changes with pull requests, and deploy the website using automated workflows.","p005,p006","p005,p006,p003,p031,p002","[p005] [What is GitHub? > Where do I start?] The best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `starg || [p006] [What is GitHub? > Next steps] To follow the tutorials, you need an account on GitHub. * If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github\&ref_type=engagement\&r || [p003] [What is GitHub? > GitHub and Git] GitHub is based on the open-source software, Git. Git is a version control system that tracks changes to files. It lets you work on your own copy of a project, record a history of your  || [p031] [Quickstart for pull requests > Next steps] After your first pull request, try reviewing someone else's work. See [Quickstart for reviewing pull requests](/en/pull-requests/get-started/reviewing-pull-requests-quickstart) || [p002] [What is GitHub? > GitHub and the software development life cycle] The software development life cycle describes the stages a software project moves through, from the first idea to running code in production. GitHub is d","You don't need to learn Git first—the tutorials are designed for beginners. The hands-on tutorials in Start your journey walk you through building a small website called `stargazers-log`, step by step, and you don't need to know Git before you start [p005].
+
+**What you need set up:** To follow the tutorials, you need an account on GitHub [p006]. If you don't have a personal account yet, you can sign up for GitHub [p006]. When you're signed in, you create the repository you'll use throughout the series [p006].
+
+**What the tutorials walk through:** As you work through them, you'll [p005]:
+- Create a repository for your software project and store the code on GitHub
+- Plan your work by creating issues and tracking your project work
+- Connect to your code on your local machine and use the GitHub Desktop application to manage code changes with Git
+- Write and store your code, optionally pair with an AI assistant, and sync your changes with GitHub
+- Review your proposed code changes by creating pull requests and reviewing your own changes before you merge
+- Deploy your website using automated deployment workflows, allowing you to publish a basic website for your software project
+
+For context, GitHub is based on Git, a version control system that tracks changes to files, and GitHub builds on Git by hosting your projects (repositories) in the cloud along with planning and collaboration tools [p003].",,,,
+blind_09,forks,clarify,I want to work on a change for a repository on GitHub's website and propose it back later—should I create a branch directly in that repo?,"Ask whether the user has write access to the repository and whether they want to collaborate inside the shared repository or work independently from the upstream project. | Explain the two flows: if they have write access and want to collaborate in the shared repository, they can create a branch directly in the repository via the branch selector menu; if they do not have write access or need independence (separate settings, permissions, branches, issues, and pull requests), they should click Fork first and create their branch inside their fork.","p008,p009,p024","p024,p026,p023,p027,p007","[p024] [Quickstart for pull requests > Branch or fork the repository] You'll start by creating an isolated place to work. **(GitHub Web UI)** 1. On GitHub, navigate to the main page of the repository you want to propose changes || [p026] [Quickstart for pull requests > Commit frequently] Save your work in small, meaningful commits. Each commit records a snapshot and a message describing the change. **(GitHub CLI)** ```shell git add . git commit -m ""Descr || [p023] [Quickstart for pull requests] Propose your first change and take it all the way from your first commit to a merged pull request. A pull request proposes changes on a branch separate from the main code base so others can || [p027] [Quickstart for pull requests > Open your pull request] When your branch has the changes you want to propose, open a pull request against the base branch. **(GitHub Web UI)** 1. On the main page of the repository, click  || [p007] [About forks] Use forks to make changes in your own copy of a repository and propose them back to the original project. A fork is a copy of a repository that you own, connected to the original repository, called the upst","It depends on whether you have write access to the repository:
+
+- **If you don't have write access:** you'll need a fork. On GitHub, click **Fork** in the top-right corner and follow the steps, then continue in your fork of the repository [p024]. A fork is a copy of a repository that you own, connected to the original upstream repository, letting you make changes in your own space and propose them back with a pull request [p007].
+- **If you have write access:** you can create a branch directly in the repository by clicking the branch selector menu at the top of the file list, typing a new branch name, and clicking **Create branch *new-branch-name* from main** [p024].
+
+In both cases, you work on a branch separate from the main code base so others can review the changes before they are merged [p023], and later open a pull request against the base branch [p027].
+
+If you can tell me whether you have write access to the repository, I can give you the exact path to follow.",,,,
+blind_10,github_basics,abstain,Where in my GitHub account settings can I enable two-factor authentication with an authenticator app and download my recovery codes?,,,"p006,p010,p066,p076,p086","[p006] [What is GitHub? > Next steps] To follow the tutorials, you need an account on GitHub. * If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github\&ref_type=engagement\&r || [p010] [About forks > How forks connect to the upstream repository] A fork shares its history with the upstream repository, so the two can exchange changes through pull requests. A fork also has its own visibility and permissio || [p066] [Creating a project > Updating your project description and README] You can set your project's description and README to share the purpose of your project, provide instructions on how to use the project, and include any  || [p076] [Quickstart for Projects > Setting your project description and README] You can set your project's description and README to share the purpose of your project, provide instructions on how to use the project, and include  || [p086] [Quickstart for Projects > Configuring built-in automation] Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project. 1. Navigate to your project. 2. ","I cannot answer this from the provided documentation. The retrieved passages cover topics like creating an account, forks, and project settings/READMEs, but none describe where in account settings to enable two-factor authentication with an authenticator app or how to download recovery codes.",,not_applicable,,
+blind_11,github_basics,answer,"I'm setting up a brand new project on GitHub and feel overwhelmed by all the workflow stages—can I just start with a repository and basic issue tracking, and what does GitHub cover later for automated testing and operating my app?","You do not need to use every stage of the software development life cycle at once; many users start with a repository and a few issues and expand as their project grows. | For the Test stage, GitHub lets you automate checks to validate every change before it merges. | For the Operate stage, GitHub lets you monitor applications, manage dependencies, and find and fix security issues.",p002,"p086,p005","[p086] [Quickstart for Projects > Configuring built-in automation] Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project. 1. Navigate to your project. 2.  || [p005] [What is GitHub? > Where do I start?] The best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `starg","Yes—you can absolutely start small. You don't need to adopt every workflow stage at once.
+
+**Start with the basics: a repository + issues**
+
+The official ""Start your journey"" tutorials are designed exactly for this. They walk you through building a small website step by step, and you don't need to know Git beforehand. Early steps include:
+
+- **Create a repository** for your project and store the code on GitHub.
+- **Plan your work** by creating issues and tracking project work. [p005]
+
+So a repository plus basic issue tracking is a legitimate, supported starting point.
+
+**A light next step: automate issue tracking (optional)**
+
+Once you have issues flowing, GitHub Projects offers built-in automation so you don't manage a board by hand. For example, you can configure an **auto-add workflow** to automatically add issues opened in a repository with a specific label to your project (e.g., filter `is:issue,pr label:question`), and a second workflow to set the status to **Todo** when an item is added. [p086] This is optional—useful when manual tracking starts to feel tedious.
+
+**What GitHub covers later**
+
+As your project matures, the same tutorial path introduces the later stages:
+
+- **Local development**: connect to your code on your local machine and use GitHub Desktop to manage changes with Git. [p005]
+- **Writing and syncing code**: write and store code (optionally with an AI assistant) and sync changes with GitHub. [p005]
+- **Code review**: propose changes via pull requests and review them before merging. [p005]
+- **Automated deployment**: deploy your website using automated deployment workflows. [p005]
+
+Note that the retrieved docs explicitly cover **automated deployment workflows**; for automated *testing* specifically (e.g., CI test runs on pull requests), the passages here don't detail it—you'd want to look into GitHub Actions workflows for that. But the overall progression is: repository → issues/project tracking → local Git workflow → pull requests/review → automated workflows for building and deploying.
+
+**Suggested order for you**
+
+1. Create the repository and open a few issues. [p005]",,,,
+blind_12,forks,clarify,I want to work on a change for a repository on GitHub's website and propose it back later—should I create a branch directly in that repo?,"Ask whether the user has write access to the repository and whether they want to collaborate inside the shared repository or work independently from the upstream project. | Explain the two flows: if they have write access and want to collaborate in the shared repository, they can create a branch directly in the repository via the branch selector menu; if they do not have write access or need independence (separate settings, permissions, branches, issues, and pull requests), they should click Fork first and create their branch inside their fork.","p008,p009,p024","p024,p026","[p024] [Quickstart for pull requests > Branch or fork the repository] You'll start by creating an isolated place to work. **(GitHub Web UI)** 1. On GitHub, navigate to the main page of the repository you want to propose changes || [p026] [Quickstart for pull requests > Commit frequently] Save your work in small, meaningful commits. Each commit records a snapshot and a message describing the change. **(GitHub CLI)** ```shell git add . git commit -m ""Descr","Yes—if you have write access to the repository, you can create a branch directly in that repo on GitHub's website. If you don't have write access, you'll need to fork the repository first and work in your fork [p024].
+
+**On the GitHub website:**
+
+1. Go to the repository's main page.
+2. If you lack write access, click **Fork** (top-right) and continue in your fork [p024].
+3. Click the branch selector menu at the top of the file list (it likely says **main**), type a new branch name, and click **Create branch *new-branch-name* from main** [p024].
+4. Edit your files, then click **Commit changes...**, enter a commit message, select your branch, and click **Propose changes** [p026].
+
+This keeps your work isolated on a branch so you can later open a pull request to propose it back.",,,,
+blind_13,forks,answer,If I want to try out an experimental direction on an open-source repo I don't have push access to—something that might even split off on its own later—will a fork keep my branches and issues isolated while still letting me send changes back?,"A fork is a copy of a repository that you own and stays connected to the upstream repository without affecting it. | Forks let you contribute when you don't have write access, experiment without affecting the upstream project, and explore a new direction that might become independent later. | A fork keeps your own branches, issues, and pull requests separate from the upstream project. | You can propose changes from your fork back to the upstream project by opening a pull request.","p007,p008","p008,p009,p024,p007,p010","[p008] [About forks > Why use a fork] A fork gives you an independent place to work while staying connected to the original project. Forks are useful when you want to: * Contribute to a project where you don't have write access || [p009] [About forks > Forks and branches] Forks and branches both give you a place to work on changes, but they work differently: * A **branch** lives inside a single repository. Use a branch when you have write access and coll || [p024] [Quickstart for pull requests > Branch or fork the repository] You'll start by creating an isolated place to work. **(GitHub Web UI)** 1. On GitHub, navigate to the main page of the repository you want to propose changes || [p007] [About forks] Use forks to make changes in your own copy of a repository and propose them back to the original project. A fork is a copy of a repository that you own, connected to the original repository, called the upst || [p010] [About forks > How forks connect to the upstream repository] A fork shares its history with the upstream repository, so the two can exchange changes through pull requests. A fork also has its own visibility and permissio","Yes. A fork is designed for exactly this scenario:
+
+- It's useful when you want to contribute to a project where you don't have write access [p008], and when you want to experiment with changes without affecting the upstream repository [p008].
+- It's also suited to exploring a new direction that might become independent later [p008], and to keeping your own branches, issues, and pull requests separate from the upstream project [p008].
+- A fork is a separate repository with its own settings, permissions, and collaboration space, giving you more independence than a branch [p009].
+- Because it stays connected to the upstream repository, your changes can still flow back through pull requests [p009]; a fork shares its history with the upstream, so the two can exchange changes through pull requests [p010].
+
+So your branches and issues stay isolated in your fork, while you can still propose changes back to the original project via pull requests [p008][p009][p010].",,,,
+blind_14,github_basics,abstain,How do I set up an SSH key on my computer and add it to my GitHub account so I don't keep getting asked for credentials when pushing?,,,"p006,p008","[p006] [What is GitHub? > Next steps] To follow the tutorials, you need an account on GitHub. * If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github\&ref_type=engagement\&r || [p008] [About forks > Why use a fork] A fork gives you an independent place to work while staying connected to the original project. Forks are useful when you want to: * Contribute to a project where you don't have write access","I'm sorry, but the documentation passages I have available don't cover SSH key setup or adding keys to a GitHub account. The retrieved snippets only discuss creating a GitHub account [p006] and the purpose of forks [p008], so I can't give you a reliable, sourced answer on this topic.
+
+Here's the general outline of the process, though you should confirm details in GitHub's official SSH documentation:
+
+1. **Check for existing keys** — look in `~/.ssh` for files like `id_ed25519.pub`.
+2. **Generate a new key** (if needed) — e.g. `ssh-keygen -t ed25519 -C ""your_email@example.com""`, then press Enter to accept the default path and optionally set a passphrase.
+3. **Start the ssh-agent and add your key** — `eval ""$(ssh-agent -s)""` then `ssh-add ~/.ssh/id_ed25519`.
+4. **Copy the public key** — e.g. `cat ~/.ssh/id_ed25519.pub` (or `pbcopy < ~/.ssh/id_ed25519.pub` on macOS).
+5. **Add it to GitHub** — in GitHub, go to **Settings → SSH and GPG keys → New SSH key**, paste the public key, and save.
+6. **Test the connection** — `ssh -T git@github.com`.
+7. **Use SSH remotes** — make sure your repo uses an SSH URL (`git@github.com:user/repo.git`) rather than HTTPS, e.g. `git remote set-url origin git@github.com:user/repo.git`.
+
+For the authoritative, step-by-step version, see GitHub Docs: ""Connecting to GitHub with SSH"" (Generating a new SSH key and adding it to the ssh-agent, and Adding a new SSH key to your GitHub account).",,not_applicable,,
+blind_15,forks,abstain,My fork is a few dozen commits behind the original repository now—how do I sync it with the upstream changes without having to clone everything from scratch?,,,"p007,p008","[p007] [About forks] Use forks to make changes in your own copy of a repository and propose them back to the original project. A fork is a copy of a repository that you own, connected to the original repository, called the upst || [p008] [About forks > Why use a fork] A fork gives you an independent place to work while staying connected to the original project. Forks are useful when you want to: * Contribute to a project where you don't have write access","To sync your fork with upstream changes, you don't need to clone from scratch—you can update your existing fork in place. Here's the standard approach:
+
+**1. Add the upstream remote (one-time setup)**
+If you haven't already, point your local clone at the original repository:
+```bash
+git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPO.git
+git remote -v   # verify both origin and upstream are listed
+```
+
+**2. Fetch the upstream changes**
+```bash
+git fetch upstream
+```
+
+**3. Merge (or rebase) upstream into your branch**
+Switch to your main branch and bring in the upstream commits:
+```bash
+git checkout main
+git merge upstream/main
+```
+(Use `git rebase upstream/main` instead if you prefer a linear history.)
+
+**4. Push the updated branch to your fork**
+```bash
+git push origin main
+```
+
+That's it—your fork is now caught up, and you keep all your existing branches, issues, and pull requests. This works because a fork is simply ""a copy of a repository that you own, connected to the original repository, called the upstream repository"" [p007], so the connection already exists and only needs to be refreshed with a fetch/merge.
+
+A couple of notes:
+- If you have local work in progress, commit or stash it before merging.
+- If you only want to sync without touching your local clone, you can also use the ""Sync fork"" button on your fork's GitHub page, which performs the same update on the remote.
+
+This keeps your independent workspace intact while staying current with the upstream project [p008].",,not_applicable,,
+blind_16,github_basics,clarify,I want to get started on GitHub for a new software project—what should I do first?,"Ask whether the user already has a personal GitHub account and is signed in, since they need to sign up for GitHub first if they do not have an account yet before creating a repository. | Ask whether they want a guided beginner tutorial or are ready to start their own project directly: if learning from scratch (even without knowing Git), they can follow the 'Start your journey' hands-on tutorials building 'stargazers-log' and create the tutorial repository once signed in; if starting their own project directly, they do not need every SDLC stage at once and can begin with a repository and a few issues.","p002,p005,p006","p051,p005,p002,p003,p001","[p051] [Quickstart for GitHub Issues > Filling in information] Give your issue a descriptive title. The title should convey at a glance what the issue is about. Add a description that explains the purpose of the issue, includin || [p005] [What is GitHub? > Where do I start?] The best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `starg || [p002] [What is GitHub? > GitHub and the software development life cycle] The software development life cycle describes the stages a software project moves through, from the first idea to running code in production. GitHub is d || [p003] [What is GitHub? > GitHub and Git] GitHub is based on the open-source software, Git. Git is a version control system that tracks changes to files. It lets you work on your own copy of a project, record a history of your  || [p001] [What is GitHub?] GitHub is a platform that supports your entire software development process, from planning work to deploying and operating software. GitHub is a platform for building software. Whether you are starting ","The best way to get started is to use GitHub hands-on: the tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website called `stargazers-log` step by step, and you don't need to know Git before you start [p005]. As you work through them, you'll create a repository for your software project and store the code on GitHub, and plan your work by creating issues [p005].
+
+You don't need to use every stage of the software development life cycle at once—many people start with a repository and a few issues, then expand their use of the platform as their project grows [p002].",,,,
+blind_17,github_basics,answer,"I'm setting up a brand new project on GitHub and feel overwhelmed by all the workflow stages—can I just start with a repository and basic issue tracking, and what does GitHub cover later for automated testing and operating my app?","You do not need to use every stage of the software development life cycle at once; many users start with a repository and a few issues and expand as their project grows. | For the Test stage, GitHub lets you automate checks to validate every change before it merges. | For the Operate stage, GitHub lets you monitor applications, manage dependencies, and find and fix security issues.",p002,"p086,p005,p050,p002,p021","[p086] [Quickstart for Projects > Configuring built-in automation] Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project. 1. Navigate to your project. 2.  || [p005] [What is GitHub? > Where do I start?] The best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `starg || [p050] [Quickstart for GitHub Issues > Opening a blank issue] First, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. || [p002] [What is GitHub? > GitHub and the software development life cycle] The software development life cycle describes the stages a software project moves through, from the first idea to running code in production. GitHub is d || [p021] [About pull requests > How pull requests fit your workflow] Whether you're proposing changes or reviewing someone else's, a pull request follows a few stages: * **Branch or fork** the repository to create an isolated pla","Yes—you can absolutely start small. GitHub's own documentation says you don't need to use every stage at once: ""Many people start with a repository and a few issues, then expand their use of the platform as their project grows"" [p002].
+
+**Starting with a repository and basic issue tracking**
+- Creating a repository to store your project code and planning work by creating issues are both part of the beginner tutorial path [p005].
+- To open an issue, navigate to the repository's main page, click **Issues**, then **New issue** (and **Open a blank issue** if your repo uses templates) [p050].
+
+**What GitHub covers later**
+The software development life cycle table describes the later stages you asked about [p002]:
+- **Test:** ""Automate checks to validate every change before it merges"" [p002].
+- **Deploy:** ""Ship software with automated deployment workflows and release management"" [p002].
+- **Operate:** ""Monitor applications, manage dependencies, and find and fix security issues"" [p002].
+
+The beginner tutorials also walk you through deploying a website using automated deployment workflows [p005], and pull requests cover the review/merge flow (branch, commit, open a pull request, review, merge) when you get there [p021].
+
+One note: the provided passages describe the *Test* stage only at a high level (""automate checks"") [p002]—they don't include setup details for specific testing tools, so I can't give you step-by-step testing configuration from this documentation.",,,,
+blind_18,forks,answer,If I want to try out an experimental direction on an open-source repo I don't have push access to—something that might even split off on its own later—will a fork keep my branches and issues isolated while still letting me send changes back?,"A fork is a copy of a repository that you own and stays connected to the upstream repository without affecting it. | Forks let you contribute when you don't have write access, experiment without affecting the upstream project, and explore a new direction that might become independent later. | A fork keeps your own branches, issues, and pull requests separate from the upstream project. | You can propose changes from your fork back to the upstream project by opening a pull request.","p007,p008","p008,p009","[p008] [About forks > Why use a fork] A fork gives you an independent place to work while staying connected to the original project. Forks are useful when you want to: * Contribute to a project where you don't have write access || [p009] [About forks > Forks and branches] Forks and branches both give you a place to work on changes, but they work differently: * A **branch** lives inside a single repository. Use a branch when you have write access and coll","Yes—a fork is exactly the right tool for that scenario.
+
+**Why a fork fits your case**
+
+According to the docs, a fork gives you ""an independent place to work while staying connected to the original project"" [p008]. The listed use cases map directly onto what you described:
+
+- Contributing to a project where you **don't have write access** [p008]
+- **Experimenting with changes** without affecting the upstream repository [p008]
+- Exploring a **new direction that might become independent later** [p008]
+- Keeping your **own branches, issues, and pull requests separate** from the upstream project [p008]
+
+**Isolation vs. connection**
+
+A fork is a separate repository with its own settings, permissions, and collaboration space, so your branches and issues stay isolated from upstream [p009]. At the same time, because it remains connected to the upstream repository, your changes can still flow back through **pull requests** [p009].
+
+**Fork vs. branch, briefly**
+
+- A **branch** lives inside a single repository—best when you have write access and collaborate in a shared repo [p009].
+- A **fork** is its own repository—best when you need independence or lack write access [p009].
+
+So: fork the repo, do your experimental work on branches within your fork, and open a pull request upstream whenever you want to send changes back. If the experiment later grows into its own project, your fork is already a standalone repository to build on.",,,,

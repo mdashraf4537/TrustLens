@@ -1,0 +1,210 @@
+{
+  "corpus_version": "corpus_v1",
+  "description": "Frozen English GitHub Docs subset for TrustLens V1 offline regression evaluation.",
+  "downloaded_on": "2026-12-04",
+  "source": {
+    "name": "GitHub Docs",
+    "website": "https://docs.github.com",
+    "repository": "https://github.com/github/docs",
+    "license": "CC-BY-4.0",
+    "license_url": "https://github.com/github/docs/blob/main/LICENSE",
+    "attribution": "Content adapted from GitHub Docs (https://docs.github.com), licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).",
+    "modifications": "Selected 10 articles via the GitHub Docs Article Body API and chunked into numbered, heading-aware passages for offline evaluation."
+  },
+  "split_policy": {
+    "method": "Topic-family split to prevent paraphrase leakage between tuning and evaluation.",
+    "pilot_topics": [
+      "github_basics",
+      "forks",
+      "branches",
+      "pull_requests"
+    ],
+    "held_out_topics": [
+      "issues",
+      "projects"
+    ]
+  },
+  "chunking": {
+    "script": "scripts/build_corpus.py",
+    "strategy": "Markdown heading-aware splitting with paragraph-boundary sub-chunking and tiny-fragment merging.",
+    "target_max_words": 240,
+    "min_chunk_words": 45,
+    "passages_file": "corpus/passages.json",
+    "passages_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+    "total_passages": 88,
+    "pilot_passages": 32,
+    "held_out_passages": 56
+  },
+  "files": [
+    {
+      "filename": "what-is-github.md",
+      "relative_path": "corpus/raw/what-is-github.md",
+      "title": "What is GitHub?",
+      "split": "pilot",
+      "topic": "github_basics",
+      "source_url": "https://docs.github.com/en/get-started/start-your-journey/what-is-github",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/get-started/start-your-journey/what-is-github",
+      "bytes": 4623,
+      "word_count": 662,
+      "sha256": "6e92a2799d61bd5027dc2c311de19f4d21738717eed689929bcdcd80c0012fa2",
+      "passage_count": 6,
+      "passage_ids": {
+        "first": "p001",
+        "last": "p006"
+      }
+    },
+    {
+      "filename": "forks.md",
+      "relative_path": "corpus/raw/forks.md",
+      "title": "About forks",
+      "split": "pilot",
+      "topic": "forks",
+      "source_url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks",
+      "bytes": 2151,
+      "word_count": 339,
+      "sha256": "713f0beb2225557b65a2c64168197483d2496340b48e017092c768637d51e628",
+      "passage_count": 5,
+      "passage_ids": {
+        "first": "p007",
+        "last": "p011"
+      }
+    },
+    {
+      "filename": "manage-branch.md",
+      "relative_path": "corpus/raw/manage-branch.md",
+      "title": "Managing branches within your repository",
+      "split": "pilot",
+      "topic": "branches",
+      "source_url": "https://docs.github.com/en/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository",
+      "bytes": 6797,
+      "word_count": 958,
+      "sha256": "147a01479511cf5ae98d41c122ebbd0f885abb497b12457d8da93adb44165d92",
+      "passage_count": 5,
+      "passage_ids": {
+        "first": "p012",
+        "last": "p016"
+      }
+    },
+    {
+      "filename": "pull-request.md",
+      "relative_path": "corpus/raw/pull-request.md",
+      "title": "About pull requests",
+      "split": "pilot",
+      "topic": "pull_requests",
+      "source_url": "https://docs.github.com/en/pull-requests/get-started/about-pull-requests",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/pull-requests/get-started/about-pull-requests",
+      "bytes": 2736,
+      "word_count": 435,
+      "sha256": "4f3a2ec2aa756823ec10dd0e123dc345e54b394302af8771fa0a363af6ceaf67",
+      "passage_count": 6,
+      "passage_ids": {
+        "first": "p017",
+        "last": "p022"
+      }
+    },
+    {
+      "filename": "quickstart-pr.md",
+      "relative_path": "corpus/raw/quickstart-pr.md",
+      "title": "Quickstart for pull requests",
+      "split": "pilot",
+      "topic": "pull_requests",
+      "source_url": "https://docs.github.com/en/pull-requests/get-started/pull-request-quickstart",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/pull-requests/get-started/pull-request-quickstart",
+      "bytes": 7342,
+      "word_count": 1158,
+      "sha256": "87884e53d78158a33e985749ebc3e3187950a4ce3e7082def3ddf562bc8c1420",
+      "passage_count": 10,
+      "passage_ids": {
+        "first": "p023",
+        "last": "p032"
+      }
+    },
+    {
+      "filename": "create-issue.md",
+      "relative_path": "corpus/raw/create-issue.md",
+      "title": "Creating an issue",
+      "split": "held_out",
+      "topic": "issues",
+      "source_url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue",
+      "bytes": 21888,
+      "word_count": 2442,
+      "sha256": "852a145312edbbb458a848051bd47b1ff98dbb0aee5baa76f0cc0a1694fd4967",
+      "passage_count": 14,
+      "passage_ids": {
+        "first": "p033",
+        "last": "p046"
+      }
+    },
+    {
+      "filename": "issues-sq.md",
+      "relative_path": "corpus/raw/issues-sq.md",
+      "title": "Quickstart for GitHub Issues",
+      "split": "held_out",
+      "topic": "issues",
+      "source_url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/quickstart",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/learning-about-issues/quickstart",
+      "bytes": 8862,
+      "word_count": 1133,
+      "sha256": "eaa04afbecfceb5179b4b4aa777cbea73576f6a643a23ac183adf28f53a1ea42",
+      "passage_count": 16,
+      "passage_ids": {
+        "first": "p047",
+        "last": "p062"
+      }
+    },
+    {
+      "filename": "create-project.md",
+      "relative_path": "corpus/raw/create-project.md",
+      "title": "Creating a project",
+      "split": "held_out",
+      "topic": "projects",
+      "source_url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project",
+      "bytes": 11770,
+      "word_count": 1365,
+      "sha256": "9b12e74927261aafb5f8062c37ba860cad1a0e727d259bdf94476ee37d9a36d0",
+      "passage_count": 5,
+      "passage_ids": {
+        "first": "p063",
+        "last": "p067"
+      }
+    },
+    {
+      "filename": "copy-project.md",
+      "relative_path": "corpus/raw/copy-project.md",
+      "title": "Copying an existing project",
+      "split": "held_out",
+      "topic": "projects",
+      "source_url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/copying-an-existing-project",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/issues/planning-and-tracking-with-projects/creating-projects/copying-an-existing-project",
+      "bytes": 2487,
+      "word_count": 374,
+      "sha256": "5f0dbb76e96f8db60f7c5a8dd33dfbc6b01f223bfd8fdcc76186df8d668a25b6",
+      "passage_count": 3,
+      "passage_ids": {
+        "first": "p068",
+        "last": "p070"
+      }
+    },
+    {
+      "filename": "projects.md",
+      "relative_path": "corpus/raw/projects.md",
+      "title": "Quickstart for Projects",
+      "split": "held_out",
+      "topic": "projects",
+      "source_url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects",
+      "api_url": "https://docs.github.com/api/article/body?pathname=/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects",
+      "bytes": 60825,
+      "word_count": 5963,
+      "sha256": "03be145e1c38052f9bc87ba5a02639add8c0a2bbb8dd3062e2feb6e1b5bc08c7",
+      "passage_count": 18,
+      "passage_ids": {
+        "first": "p071",
+        "last": "p088"
+      }
+    }
+  ]
+}

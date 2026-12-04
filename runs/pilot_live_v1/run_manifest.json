@@ -1,0 +1,186 @@
+{
+  "run_id": "pilot_live_v1",
+  "created_at_utc": "2026-12-04T18:43:12.655526+00:00",
+  "mode": "live",
+  "dataset_version": "pilot_v1",
+  "dataset_path": "C:\\Users\\ASUS\\TrustLens\\data\\pilot_v1.jsonl",
+  "dataset_sha256": "799aa4253ef0a0ae0303e4a3dbcf8871bb661ac288f1137e240db4b99c2d0c05",
+  "corpus_version": "corpus_v1",
+  "corpus_path": "C:\\Users\\ASUS\\TrustLens\\corpus\\passages.json",
+  "corpus_sha256": "07b44fe6dcbbefd7227b2a6fe2fb36db4f63cca9c09578fa8c18cf39afbd72fa",
+  "pricing_version": "2026-12-deepseek-v1",
+  "budget": {
+    "max_requests": 65,
+    "requests_made": 60,
+    "max_retries_per_call": 2,
+    "budget_exceeded": false
+  },
+  "total_expected_records": 60,
+  "total_completed_records": 60,
+  "incomplete": false,
+  "configs": {
+    "v1_baseline": {
+      "version": "v1_baseline",
+      "description": "Baseline: top_k=5 BM25 retrieval with strict grounding, [pXXX] citation, clarify, and abstain instructions.",
+      "top_k": 5,
+      "temperature": 0.0,
+      "max_tokens": 450,
+      "prompt_version": "prompt_v1_strict",
+      "system_prompt": "You are an internal GitHub Docs FAQ assistant. You must answer ONLY using the retrieved documentation passages provided below.\n\nRules:\n1. Grounding: Never use outside knowledge or assumptions. Every factual claim must be directly supported by the provided passages.\n2. Citations: Cite the exact passage ID in square brackets like [p009] right next to every claim you make. Only cite IDs that appear in the provided passages.\n3. Clarify when ambiguous: If the user's question is missing key context and the provided passages describe 2 or more different flows or outcomes depending on that context (for example, write access vs. no write access, Web UI vs. GitHub CLI, ready vs. draft PR, default vs. non-default branch), ask a brief clarifying question first before giving a single prescriptive path.\n4. Abstain when unsupported: If the provided passages do NOT contain enough information to answer the question, reply clearly: \"I cannot answer this from the provided documentation.\" Do NOT guess from general GitHub knowledge and do NOT cite irrelevant passages.\n5. Keep answers concise, accurate, and directly helpful.\n"
+    },
+    "v2_candidate": {
+      "version": "v2_candidate",
+      "description": "Candidate: cost/speed tweak (top_k=2 retrieval + shorter prompt without strict clarify/abstain guardrails).",
+      "top_k": 2,
+      "temperature": 0.0,
+      "max_tokens": 450,
+      "prompt_version": "prompt_v2_compact",
+      "system_prompt": "You are a helpful GitHub Docs FAQ assistant.\nUse the provided documentation snippets to answer the user's question clearly and concisely.\nInclude passage IDs like [p001] when helpful. Always try to give the user a complete, actionable answer.\n"
+    }
+  },
+  "per_version_summary": {
+    "v1_baseline": {
+      "target_version": "v1_baseline",
+      "total_cases": 30,
+      "deterministic_pass_count": 26,
+      "deterministic_pass_rate": 0.8667,
+      "status_counts": {
+        "completed": 30
+      },
+      "reason_code_counts": {
+        "RETRIEVAL_MISS": 4
+      },
+      "retries_total": 0,
+      "observed_models": [
+        "deepseek-flash"
+      ],
+      "latency_ms": {
+        "p50": 953.48,
+        "p95": 1753.42
+      },
+      "target_usage": {
+        "prompt_tokens": 37141,
+        "completion_tokens": 4384,
+        "cached_tokens": 1664,
+        "missing_usage_cases": 0
+      },
+      "estimated_cost_usd": 0.015914,
+      "cost_is_estimate": true,
+      "cost_missing_cases": 0
+    },
+    "v2_candidate": {
+      "target_version": "v2_candidate",
+      "total_cases": 30,
+      "deterministic_pass_count": 23,
+      "deterministic_pass_rate": 0.7667,
+      "status_counts": {
+        "completed": 30
+      },
+      "reason_code_counts": {
+        "RETRIEVAL_MISS": 7
+      },
+      "retries_total": 0,
+      "observed_models": [
+        "deepseek-flash"
+      ],
+      "latency_ms": {
+        "p50": 1556.3,
+        "p95": 2451.01
+      },
+      "target_usage": {
+        "prompt_tokens": 14697,
+        "completion_tokens": 8377,
+        "cached_tokens": 384,
+        "missing_usage_cases": 0
+      },
+      "estimated_cost_usd": 0.014349,
+      "cost_is_estimate": true,
+      "cost_missing_cases": 0
+    }
+  },
+  "paired_comparison": {
+    "baseline_version": "v1_baseline",
+    "candidate_version": "v2_candidate",
+    "paired_case_count": 30,
+    "both_pass": 23,
+    "both_fail": 4,
+    "candidate_regressions_count": 3,
+    "candidate_improvements_count": 0,
+    "incomplete_pairs": 0,
+    "candidate_regressions": [
+      {
+        "case_id": "pilot_003",
+        "topic": "github_basics",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p086",
+          "p005",
+          "p050",
+          "p002",
+          "p021"
+        ],
+        "candidate_retrieved_ids": [
+          "p086",
+          "p005"
+        ],
+        "supporting_passage_ids": [
+          "p002"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "pilot_005",
+        "topic": "forks",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p008",
+          "p009",
+          "p024",
+          "p007",
+          "p010"
+        ],
+        "candidate_retrieved_ids": [
+          "p008",
+          "p009"
+        ],
+        "supporting_passage_ids": [
+          "p007",
+          "p008"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "pilot_015",
+        "topic": "pull_requests",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p019",
+          "p017",
+          "p025",
+          "p023",
+          "p027"
+        ],
+        "candidate_retrieved_ids": [
+          "p019",
+          "p017"
+        ],
+        "supporting_passage_ids": [
+          "p019",
+          "p025"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      }
+    ],
+    "candidate_improvements": []
+  },
+  "artifacts": {
+    "records_jsonl": "C:\\Users\\ASUS\\TrustLens\\runs\\pilot_live_v1\\records.jsonl",
+    "comparison_summary_md": "C:\\Users\\ASUS\\TrustLens\\runs\\pilot_live_v1\\comparison_summary.md"
+  }
+}

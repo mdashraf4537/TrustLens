@@ -1,0 +1,888 @@
+{
+  "corpus_version": "corpus_v1",
+  "passage_count": 88,
+  "pilot_passage_count": 32,
+  "held_out_passage_count": 56,
+  "passages": [
+    {
+      "id": "p001",
+      "source_file": "what-is-github.md",
+      "doc_title": "What is GitHub?",
+      "section": "What is GitHub?",
+      "topic": "github_basics",
+      "split": "pilot",
+      "word_count": 61,
+      "text": "[What is GitHub?]\nGitHub is a platform that supports your entire software development process, from planning work to deploying and operating software.\n\nGitHub is a platform for building software. Whether you are starting a new project or contributing to an existing one, GitHub brings together the tools and workflows you need across every stage of the software development life cycle (SDLC)."
+    },
+    {
+      "id": "p002",
+      "source_file": "what-is-github.md",
+      "doc_title": "What is GitHub?",
+      "section": "What is GitHub? > GitHub and the software development life cycle",
+      "topic": "github_basics",
+      "split": "pilot",
+      "word_count": 179,
+      "text": "[What is GitHub? > GitHub and the software development life cycle]\nThe software development life cycle describes the stages a software project moves through, from the first idea to running code in production. GitHub is designed to support every stage of that process.\n\n| Stage   | What you can do on GitHub                                                                       |\n| ------- | ----------------------------------------------------------------------------------------------- |\n| Plan    | Track your work, set milestones, and organize long-term projects.                               |\n| Create  | Write and store code, develop new features safely, and create a clear timeline of your changes. |\n| Review  | Suggest changes to your project, discuss your updates with reviewers, and apply feedback.       |\n| Test    | Automate checks to validate every change before it merges.                                      |\n| Deploy  | Ship software with automated deployment workflows and release management.                       |\n| Operate | Monitor applications, manage dependencies, and find and fix security issues.                    |\n\nYou do not need to use every stage at once. Many people start with a repository and a few issues, then expand their use of the platform as their project grows."
+    },
+    {
+      "id": "p003",
+      "source_file": "what-is-github.md",
+      "doc_title": "What is GitHub?",
+      "section": "What is GitHub? > GitHub and Git",
+      "topic": "github_basics",
+      "split": "pilot",
+      "word_count": 91,
+      "text": "[What is GitHub? > GitHub and Git]\nGitHub is based on the open-source software, Git.\n\nGit is a version control system that tracks changes to files. It lets you work on your own copy of a project, record a history of your changes, and merge your work with other people's changes safely.\n\nGitHub builds on Git by hosting your Git projects, called **repositories**, in the cloud, as well as adding planning and collaboration tools that make it easier for teams to work together.\n\nFor more information about Git, see [About Git](/en/get-started/using-git/about-git)."
+    },
+    {
+      "id": "p004",
+      "source_file": "what-is-github.md",
+      "doc_title": "What is GitHub?",
+      "section": "What is GitHub? > Is GitHub right for me?",
+      "topic": "github_basics",
+      "split": "pilot",
+      "word_count": 130,
+      "text": "[What is GitHub? > Is GitHub right for me?]\nGitHub is used by students, developers, project managers, security teams, data scientists, researchers, human resources and legal staff, and many others across organizations of all sizes.\n\nSome of the most common reasons people use GitHub are:\n\n* Store and manage code with version control.\n* Write code, review code, manage security vulnerabilities and updates.\n* Collaborate and socialize on projects.\n* Contribute to open source software.\n* Track and manage projects.\n* Automate software development workflows like CI/CD, testing, and deployments.\n* Showcase and share work.\n* Publish and release software packages.\n* Host documentation and websites.\n* Participate in software development communities and discussions.\n* Use AI-powered tools and agents to help write, understand, review, and automate code development faster."
+    },
+    {
+      "id": "p005",
+      "source_file": "what-is-github.md",
+      "doc_title": "What is GitHub?",
+      "section": "What is GitHub? > Where do I start?",
+      "topic": "github_basics",
+      "split": "pilot",
+      "word_count": 155,
+      "text": "[What is GitHub? > Where do I start?]\nThe best way to learn GitHub is to use it. The hands-on tutorials in [Start your journey](/en/get-started/start-your-journey) walk you through building a small website, called `stargazers-log`, step by step. You don't need to know Git before you start.\n\nAs you work through the tutorials, you'll:\n\n* **Create a repository for your software project** and store the code on GitHub.\n* **Plan your work** by creating issues and tracking your project work.\n* **Connect to your code on your local machine** and use the GitHub Desktop application to manage code changes with Git.\n* **Write and store your code**, optionally pair with an AI assistant, and sync your changes with GitHub.\n* **Review your proposed code changes** by creating pull requests and reviewing your own changes before you merge.\n* **Deploy your website** using automated deployment workflows, allowing you to publish a basic website for your software project."
+    },
+    {
+      "id": "p006",
+      "source_file": "what-is-github.md",
+      "doc_title": "What is GitHub?",
+      "section": "What is GitHub? > Next steps",
+      "topic": "github_basics",
+      "split": "pilot",
+      "word_count": 60,
+      "text": "[What is GitHub? > Next steps]\nTo follow the tutorials, you need an account on GitHub.\n\n* If you don't have a personal account yet, [sign up for GitHub](https://github.com/signup?ref_product=github\\&ref_type=engagement\\&ref_style=text). For help, see [Creating an account on GitHub](/en/account-and-profile/how-tos/account-management/creating-an-account-on-github).\n\n* When you're signed in, create the repository you'll use throughout the series. Continue to [Creating a repository for your project on GitHub](/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github)."
+    },
+    {
+      "id": "p007",
+      "source_file": "forks.md",
+      "doc_title": "About forks",
+      "section": "About forks",
+      "topic": "forks",
+      "split": "pilot",
+      "word_count": 66,
+      "text": "[About forks]\nUse forks to make changes in your own copy of a repository and propose them back to the original project.\n\nA fork is a copy of a repository that you own, connected to the original repository, called the upstream repository. A fork lets you make changes in your own space without affecting the upstream project, and propose those changes back with a pull request."
+    },
+    {
+      "id": "p008",
+      "source_file": "forks.md",
+      "doc_title": "About forks",
+      "section": "About forks > Why use a fork",
+      "topic": "forks",
+      "split": "pilot",
+      "word_count": 74,
+      "text": "[About forks > Why use a fork]\nA fork gives you an independent place to work while staying connected to the original project. Forks are useful when you want to:\n\n* Contribute to a project where you don't have write access.\n* Experiment with changes without affecting the upstream repository.\n* Explore a new direction that might become independent later.\n* Keep your own branches, issues, and pull requests separate from the upstream project."
+    },
+    {
+      "id": "p009",
+      "source_file": "forks.md",
+      "doc_title": "About forks",
+      "section": "About forks > Forks and branches",
+      "topic": "forks",
+      "split": "pilot",
+      "word_count": 109,
+      "text": "[About forks > Forks and branches]\nForks and branches both give you a place to work on changes, but they work differently:\n\n* A **branch** lives inside a single repository. Use a branch when you have write access and collaborate in a shared repository.\n* A **fork** is a separate repository with its own settings, permissions, and collaboration space. Use a fork when you need independence from the upstream repository, or when you don't have write access.\n\nBecause a fork is its own repository, it gives you more independence than a branch. Because it stays connected to the upstream repository, your changes can still flow back through pull requests."
+    },
+    {
+      "id": "p010",
+      "source_file": "forks.md",
+      "doc_title": "About forks",
+      "section": "About forks > How forks connect to the upstream repository",
+      "topic": "forks",
+      "split": "pilot",
+      "word_count": 80,
+      "text": "[About forks > How forks connect to the upstream repository]\nA fork shares its history with the upstream repository, so the two can exchange changes through pull requests. A fork also has its own visibility and permissions, which are tied to the upstream repository and the repository network it belongs to.\n\nFor most contributors, this connection stays in the background: you fork a repository, work in your copy, and open a pull request when you're ready to propose your changes."
+    },
+    {
+      "id": "p011",
+      "source_file": "forks.md",
+      "doc_title": "About forks",
+      "section": "About forks > Further reading",
+      "topic": "forks",
+      "split": "pilot",
+      "word_count": 17,
+      "text": "[About forks > Further reading]\n* [Fork a repository](/en/pull-requests/how-tos/work-with-forks/fork-a-repo)\n* [Writing code for a project](/en/pull-requests/concepts/writing-code-for-a-project)\n* [Forks](/en/pull-requests/reference/forks)"
+    },
+    {
+      "id": "p012",
+      "source_file": "manage-branch.md",
+      "doc_title": "Managing branches within your repository",
+      "section": "Managing branches within your repository",
+      "topic": "branches",
+      "split": "pilot",
+      "word_count": 17,
+      "text": "[Managing branches within your repository]\nCreate new branches for development and delete unused branches directly on GitHub."
+    },
+    {
+      "id": "p013",
+      "source_file": "manage-branch.md",
+      "doc_title": "Managing branches within your repository",
+      "section": "Managing branches within your repository > Creating a branch > Creating a branch via the branches overview",
+      "topic": "branches",
+      "split": "pilot",
+      "word_count": 130,
+      "text": "[Managing branches within your repository > Creating a branch > Creating a branch via the branches overview]\nCreate a branch for a separate place to work on changes before opening a pull request.\n\n> [!NOTE]\n> You can only create a branch in a repository to which you have write access.\n\n1. On GitHub, navigate to the main page of the repository.\n2. From the file tree view on the left, select the [git-branch] branch dropdown menu, then click **View all branches**. You can also find the branch dropdown menu at the top of the integrated file editor.\n\n   \n3. Click **New branch**.\n\n   \n4. Under \"New branch name\", type a name for the branch.\n5. Under \"Source\", choose the branch to base your new branch on.\n6. Click **Create new branch**."
+    },
+    {
+      "id": "p014",
+      "source_file": "manage-branch.md",
+      "doc_title": "Managing branches within your repository",
+      "section": "Managing branches within your repository > Creating a branch > Creating a branch using the branch dropdown",
+      "topic": "branches",
+      "split": "pilot",
+      "word_count": 123,
+      "text": "[Managing branches within your repository > Creating a branch > Creating a branch using the branch dropdown]\n1. On GitHub, navigate to the main page of the repository.\n\n2. Select the [git-branch] branch dropdown menu, in the file tree view or at the top of the integrated file editor.\n\n   \n\n3. Optionally, to create the new branch from a branch other than the default branch of the repository, click another branch. Then, select the branch dropdown menu again.\n\n4. In the \"Find or create a branch...\" text field, type a unique name for your new branch, then click **Create branch**.\n\nYou can create a branch to work on an issue directly from the issue page. See [Creating a branch to work on an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-a-branch-for-an-issue)."
+    },
+    {
+      "id": "p015",
+      "source_file": "manage-branch.md",
+      "doc_title": "Managing branches within your repository",
+      "section": "Managing branches within your repository > Deleting a branch",
+      "topic": "branches",
+      "split": "pilot",
+      "word_count": 233,
+      "text": "[Managing branches within your repository > Deleting a branch]\nDelete branches that you no longer need, such as branches for merged or closed work.\n\nYou can have head branches automatically deleted after pull requests are merged in your repository. See [Managing the automatic deletion of branches](/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-the-automatic-deletion-of-branches).\n\n> [!NOTE]\n> If the branch you want to delete is the repository's default branch, choose a new default branch first. See [Changing the default branch](/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch).\n\nIf the branch is associated with an open pull request, merge or close the pull request before deleting the branch.\n\n1. On GitHub, navigate to the main page of the repository.\n2. From the file tree view on the left, select the [git-branch] branch dropdown menu, then click **View all branches**. You can also find the branch dropdown menu at the top of the integrated file editor.\n\n   \n3. Next to the branch that you want to delete, click [The trash icon] .\n\n   \n4. If the branch is associated with at least one open pull request, deleting the branch closes the pull requests. Read the warning, then click **Delete**.\n\nIf you delete a head branch after its pull request has been merged, GitHub checks for any open pull requests in the same repository that specify the deleted branch as their base branch. GitHub automatically updates any such pull requests, changing their base branch to the merged pull request's base branch.\nSee [Branches](/en/pull-requests/reference/branches)."
+    },
+    {
+      "id": "p016",
+      "source_file": "manage-branch.md",
+      "doc_title": "Managing branches within your repository",
+      "section": "Managing branches within your repository > Further reading",
+      "topic": "branches",
+      "split": "pilot",
+      "word_count": 25,
+      "text": "[Managing branches within your repository > Further reading]\n* [Branches](/en/pull-requests/reference/branches)\n* [Viewing branches in your repository](/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/viewing-branches-in-your-repository)\n* [Deleting and restoring branches in a pull request](/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/deleting-and-restoring-branches-in-a-pull-request)"
+    },
+    {
+      "id": "p017",
+      "source_file": "pull-request.md",
+      "doc_title": "About pull requests",
+      "section": "About pull requests",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 48,
+      "text": "[About pull requests]\nUse pull requests to propose, discuss, and merge changes on GitHub.\n\nA pull request proposes merging code changes from one branch into another. As a collaborative feature, pull requests give you a place to discuss and review work before it becomes part of a project."
+    },
+    {
+      "id": "p018",
+      "source_file": "pull-request.md",
+      "doc_title": "About pull requests",
+      "section": "About pull requests > Why use pull requests",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 84,
+      "text": "[About pull requests > Why use pull requests]\nPull requests turn a set of code changes into a conversation. Instead of merging work directly, you propose it so that collaborators can weigh in. This helps you and your team maintain high quality and secure code, in a few ways:\n\n* Catch bugs and problems early, before they reach the main branch.\n* Discuss and improve changes together, with feedback tied to specific lines.\n* Keep a clear, reviewable history of what changed and why."
+    },
+    {
+      "id": "p019",
+      "source_file": "pull-request.md",
+      "doc_title": "About pull requests",
+      "section": "About pull requests > What you can do with pull requests",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 108,
+      "text": "[About pull requests > What you can do with pull requests]\nPull requests make your changes easy to review and validate. With a pull request, you can:\n\n* Propose changes from a branch or a fork.\n* Use stacked pull requests to break large code changes into a chain of smaller, dependent pull requests that you can review and merge independently.\n* Discuss and review the proposed changes, line by line.\n* Run automated checks, such as tests, builds, and code scanning, against the changes.\n* Respond to feedback and update the pull request as it evolves.\n* Merge the changes once reviews and required checks are satisfied."
+    },
+    {
+      "id": "p020",
+      "source_file": "pull-request.md",
+      "doc_title": "About pull requests",
+      "section": "About pull requests > Key parts of a pull request",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 100,
+      "text": "[About pull requests > Key parts of a pull request]\nA pull request gathers everything you and your reviewers need into one place:\n\n* **Conversation** shows the description, comments, reviews, and a timeline of activity.\n* **Commits** shows how the branch changed over time.\n* **Checks** shows the results of automated tests, builds, and other validations.\n* **Files changed** shows the diff that reviewers comment on.\n* The **merge box** summarizes whether you can merge your changes or not. It shows what may still need to happen, such as required reviews or checks, before a pull request can be merged."
+    },
+    {
+      "id": "p021",
+      "source_file": "pull-request.md",
+      "doc_title": "About pull requests",
+      "section": "About pull requests > How pull requests fit your workflow",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 86,
+      "text": "[About pull requests > How pull requests fit your workflow]\nWhether you're proposing changes or reviewing someone else's, a pull request follows a few stages:\n\n* **Branch or fork** the repository to create an isolated place to work.\n* **Commit** your changes as you go, building up a history of your work.\n* **Open a pull request** to propose merging your changes into the base branch.\n* **Review and discuss** the changes with collaborators, making updates as needed.\n* **Merge** the pull request when it's ready."
+    },
+    {
+      "id": "p022",
+      "source_file": "pull-request.md",
+      "doc_title": "About pull requests",
+      "section": "About pull requests > Next steps",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 23,
+      "text": "[About pull requests > Next steps]\n* [Quickstart for pull requests](/en/pull-requests/get-started/pull-request-quickstart)\n* [Quickstart for reviewing pull requests](/en/pull-requests/get-started/reviewing-pull-requests-quickstart)\n* [Writing code for a project](/en/pull-requests/concepts/writing-code-for-a-project)"
+    },
+    {
+      "id": "p023",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 95,
+      "text": "[Quickstart for pull requests]\nPropose your first change and take it all the way from your first commit to a merged pull request.\n\nA pull request proposes changes on a branch separate from the main code base so others can review the changes before they are merged. This quickstart walks you through the simplest path to a pull request. You'll create a branch, make and commit changes, open a pull request, respond to feedback, and merge.\n\nYou can follow along on the GitHub website or with GitHub CLI by selecting one of the tabs above."
+    },
+    {
+      "id": "p024",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Branch or fork the repository",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 199,
+      "text": "[Quickstart for pull requests > Branch or fork the repository]\nYou'll start by creating an isolated place to work.\n\n**(GitHub Web UI)**\n\n1. On GitHub, navigate to the main page of the repository you want to propose changes for.\n2. Optionally, if you don't have write access, you'll need a fork. Click **Fork** in the top-right corner and follow the steps. Then, continue in your fork of the repository.\n3. Click the branch selector menu at the top of the file list. It probably says **main**. Type a new branch name and click **Create branch *new-branch-name* from main**.\n\n**(GitHub CLI)** \n\n1. To use GitHub CLI, you'll need to install it first. See [GitHub CLI quickstart](/en/github-cli/github-cli/quickstart).\n\n2. Clone the repository. Or, fork the repository and clone it locally at the same time.\n\n* If you have write access to the repository, clone the repository:\n\n  ```shell\n  gh repo clone OWNER/REPO\n  ```\n\n* If you don't have write access, you'll create a **fork** first and clone it all at once.\n\n  ```shell\n  gh repo fork OWNER/REPO --clone\n  ```\n\n1. Change to the cloned repository directory.\n\n   ```shell\n   cd REPO\n   ```\n\n2. Create and switch to a new branch.\n\n   ```shell\n   git checkout -b YOUR-BRANCH-NAME\n   ```"
+    },
+    {
+      "id": "p025",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Author or edit your code",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 74,
+      "text": "[Quickstart for pull requests > Author or edit your code]\nMake your changes on the branch. For your first pull request, keep the change focused and simple. Smaller pull requests are faster to review and easier to merge.\n\nTry one of the following to make your changes:\n\n* Edit files locally in your IDE or a text editor.\n* Edit a file directly on GitHub by browsing to it and clicking [Edit this file]."
+    },
+    {
+      "id": "p026",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Commit frequently",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 109,
+      "text": "[Quickstart for pull requests > Commit frequently]\nSave your work in small, meaningful commits. Each commit records a snapshot and a message describing the change.\n\n**(GitHub CLI)**\n\n```shell\ngit add .\ngit commit -m \"Describe your change\"\ngit push --set-upstream origin YOUR-BRANCH-NAME\n```\n\n**(GitHub Web UI)**\n\nWhen you edit a file on GitHub and are ready to commit, you'll enter a commit message and commit directly to your branch.\n\n1. Click **Commit changes...**.\n2. In the **Commit message** box, enter a short description of the changes you made.\n3. Select the branch you're working on.\n4. Click **Propose changes**.\n\nYour change will be added and committed to the branch."
+    },
+    {
+      "id": "p027",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Open your pull request",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 217,
+      "text": "[Quickstart for pull requests > Open your pull request]\nWhen your branch has the changes you want to propose, open a pull request against the base branch.\n\n**(GitHub Web UI)**\n\n1. On the main page of the repository, click **[The pull request icon] Pull requests**, then click **New pull request**.\n2. For the **base** branch, main is probably already selected and is typically the base branch you'll merge into.\n3. For the **compare** branch, select the branch that contains your changes.\n4. Click **Create pull request**.\n5. Enter a title and a description that explains what you changed and why.\n6. You can create a pull request that's ready to review or one that's in a draft state.\n\n* If it's ready for review, click **Create pull request**.\n* To share a work in progress, use the dropdown and select **Create draft pull request**.\n\n**(GitHub CLI)**\n\nYou can create a pull request that's ready to review or one that's in a draft state.\n\n* If it's ready for review:\n\n  ```shell\n  gh pr create\n  ```\n\n* To share a work in progress\n\n  ```shell\n  gh pr create --draft\n  ```\n\nThen, follow the prompts to set the base branch, title, and description.\n\nIf you make further commits to the same branch, they will be automatically added to your pull request."
+    },
+    {
+      "id": "p028",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Request a review",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 118,
+      "text": "[Quickstart for pull requests > Request a review]\nTo request a review via the **Reviewers** box, you need write access to the repository and you can request a review from a person or team with read access to the repository. If you request a review the person or team will receive a notification. In some cases, you'll see suggested reviewers that you can select from.\n\nIf the **Reviewers** box is unavailable to you, you can:\n\n* Check the readme for the repository for their guidance on pull request reviews and follow their instructions.\n* If you know a person who can do the review for you, reach out to them and share the link to your pull request."
+    },
+    {
+      "id": "p029",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Address review feedback",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 75,
+      "text": "[Quickstart for pull requests > Address review feedback]\nReviewers may comment, suggest changes, or request changes before a pull request can be merged.\n\n* To accept a reviewer's suggestion, click **Commit suggestion** (or batch several and click **Commit suggestions**).\n* To make broader changes, edit your code and push new commits to the same branch. The pull request updates automatically and will re-run any checks.\n* Mark each conversation as **Resolved** once you've addressed it."
+    },
+    {
+      "id": "p030",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Merge and deploy",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 114,
+      "text": "[Quickstart for pull requests > Merge and deploy]\nOnce required reviews and status checks pass, merge the pull request to bring your changes into the base branch. If you decide not to merge the changes, you can close the pull request instead.\n\n> [!TIP]\n> Different repositories may have different requirements for merging. Review any relevant guidance and follow its instructions.\n\n**(GitHub Web UI)**\n\n1. At the bottom of the pull request, click **Merge pull request**.\n2. Click **Confirm** to complete the merge.\n3. (Optional) Delete the head branch to keep the repository tidy.\n\n**(GitHub CLI)**\n\n```shell\ngh pr merge\n```\n\nFollow the prompts to pick a merge method and optionally delete the branch."
+    },
+    {
+      "id": "p031",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Next steps",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 23,
+      "text": "[Quickstart for pull requests > Next steps]\nAfter your first pull request, try reviewing someone else's work. See [Quickstart for reviewing pull requests](/en/pull-requests/get-started/reviewing-pull-requests-quickstart)."
+    },
+    {
+      "id": "p032",
+      "source_file": "quickstart-pr.md",
+      "doc_title": "Quickstart for pull requests",
+      "section": "Quickstart for pull requests > Further reading",
+      "topic": "pull_requests",
+      "split": "pilot",
+      "word_count": 16,
+      "text": "[Quickstart for pull requests > Further reading]\n* [Writing code for a project](/en/pull-requests/concepts/writing-code-for-a-project)\n* [Pull requests](/en/pull-requests/reference/pull-requests)"
+    },
+    {
+      "id": "p033",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 56,
+      "text": "[Creating an issue]\nIssues can be created in a variety of ways, so you can choose the most convenient method for your workflow.\n\nIssues can be used to keep track of bugs, enhancements, or other requests. For more information, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).\n\nRepository administrators can disable issues for a repository. For more information, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues)."
+    },
+    {
+      "id": "p034",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from a repository",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 222,
+      "text": "[Creating an issue > Creating an issue from a repository]\n1. On GitHub, navigate to the main page of the repository.\n\n2. Under your repository name, click **[issue-opened] Issues**.\n\n   \n\n3. Click **New issue**.\n\n4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.\n\n   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.\n\n   \n\n5. In the \"Title\" field, type a title for your issue.\n\n6. In the comment body field, type a description of your issue.\n   To cross-reference a related discussion, paste the discussion's URL into the issue description.\n\n   > [!TIP]\n   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.\n\n7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).\n\n8. When you're finished, click **Submit new issue**."
+    },
+    {
+      "id": "p035",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from a comment",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 142,
+      "text": "[Creating an issue > Creating an issue from a comment]\nYou can open a new issue from a comment in an issue or pull request. When you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted.\n\n1. Navigate to the comment that you would like to open an issue from.\n\n2. In that comment, click [Show options].\n\n   \n\n3. Click **Reference in new issue**.\n\n4. Use the \"Repository\" dropdown menu, and select the repository you want to open the issue in.\n\n5. Type a descriptive title and body for the issue.\n\n6. Click **Create issue**.\n\n7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).\n\n8. When you're finished, click **Submit new issue**."
+    },
+    {
+      "id": "p036",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from code",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 233,
+      "text": "[Creating an issue > Creating an issue from code]\nYou can open a new issue from a specific line or lines of code in a file or pull request. When you open an issue from code, the issue contains a snippet showing the line or range of code you chose. You can only open an issue in the same repository where the code is stored.\n\n1. On GitHub, navigate to the main page of the repository.\n2. Locate the code you want to reference in an issue:\n   * To open an issue about code in a file, navigate to the file.\n   * To open an issue about code in a pull request, navigate to the pull request and click **[diff] Files changed**. Then, browse to the file that contains the code you want included in your comment, and click **View**.\n3. Choose whether to select a single line or a range.\n\n* To select a single line of code, click the line number to highlight the line.\n   * To select a range of code, click the number of the first line in the range to highlight the line of code. Then, hover over the last line of the code range, press <kbd>Shift</kbd>, and click the line number to highlight the range.\n4. To the left of the code range, click [Code line X options]. In the dropdown menu, click **Reference in new issue**."
+    },
+    {
+      "id": "p037",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from code",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 71,
+      "text": "[Creating an issue > Creating an issue from code]\n5. In the \"Title\" field, type a title for your issue.\n6. In the comment body field, type a description of your issue.\n7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).\n8. When you're finished, click **Submit new issue**."
+    },
+    {
+      "id": "p038",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from discussion",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 175,
+      "text": "[Creating an issue > Creating an issue from discussion]\nPeople with triage permission to a repository can create an issue from a discussion.\n\nWhen you create an issue from a discussion, the contents of the discussion post will be automatically included in the issue body, and any labels will be retained. Creating an issue from a discussion does not convert the discussion to an issue or delete the existing discussion. For more information about GitHub Discussions, see [About discussions](/en/discussions/collaborating-with-your-community-using-discussions/about-discussions).\n\n1. Under your repository or organization name, click **[comment-discussion] Discussions**.\n\n   \n\n2. In the list of discussions, click the discussion you want to view.\n\n3. In the right sidebar, click **[issue-opened] Create issue from discussion**.\n\n   \n\n4. In the \"Title\" field, type a title for your issue.\n\n5. In the comment body field, type a description of your issue.\n\n6. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).\n\n7. When you're finished, click **Submit new issue**."
+    },
+    {
+      "id": "p039",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from a project",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 201,
+      "text": "[Creating an issue > Creating an issue from a project]\nYou can quickly create issues without leaving your project. When using a view that is grouped by a field, creating an issue in that group will automatically set the new issue's field to the group's value. For example, if you group your view by \"Status\", when you create an issue in the \"Todo\" group, the new issue's \"Status\" will automatically be set to \"Todo.\" For more information about Projects, see [About Projects](/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects).\n\n1. Navigate to your project.\n\n2. At the bottom of a table, group of items, or a column in board layout, click [plus icon].\n\n   \n\n3. Click **Create new issue**.\n\n4. At the top of the \"Create new issue\" dialog, select the repository where you want the new issue to be created.\n\n   \n\n5. Below the repository dropdown, type a title for the new issue.\n\n6. Optionally, use the fields below the title field to set assignees, labels, and milestones, and add the new issue to other projects.\n\n7. Optionally, type a description for your issue.\n\n8. Optionally, if you want to create more issues, select **Create more** and the dialog will reopen when you create your issue.\n\n9. Click **Create**."
+    },
+    {
+      "id": "p040",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from a task list item",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 75,
+      "text": "[Creating an issue > Creating an issue from a task list item]\nWithin an issue, you can use task lists to break work into smaller tasks and track the full set of work to completion. If a task requires further tracking or discussion, you can convert the task to an issue by hovering over the task and clicking [The issue opened icon] in the upper-right corner of the task. For more information, see [About tasklists](/en/get-started/writing-on-github/working-with-advanced-formatting/about-tasklists)."
+    },
+    {
+      "id": "p041",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from a URL query",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 185,
+      "text": "[Creating an issue > Creating an issue from a URL query]\nYou can use query parameters to open issues. Query parameters are optional parts of a URL you can customize to share a specific web page view, such as search filter results or an issue template on GitHub. To create your own query parameters, you must match the key and value pair.\n\n> [!TIP]\n> You can also create issue templates that open with default labels, assignees, and an issue title. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests).\n\nYou must have the proper permissions for any action to use the equivalent query parameter. For example, you must have permission to add a label to an issue to use the `labels` query parameter. For more information, see [Repository roles for an organization](/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).\n\nIf you create an invalid URL using query parameters, or if you don't have the proper permissions, the URL will return a `404 Not Found` error page. If you create a URL that exceeds the server limit, the URL will return a `414 URI Too Long` error page."
+    },
+    {
+      "id": "p042",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from a URL query",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 219,
+      "text": "[Creating an issue > Creating an issue from a URL query]\n| Query parameter | Example                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |\n| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `title`         | `https://github.com/octo-org/octo-repo/issues/new?labels=bug&title=New+bug+report` creates an issue with the label \"bug\" and title \"New bug report.\"                                                                                                                                                                                                                                                                                                                       |\n| `body`          | `https://github.com/octo-org/octo-repo/issues/new?title=New+bug+report&body=Describe+the+problem.` creates an issue with the title \"New bug report\" and the comment \"Describe the problem\" in the issue body.                                                                                                                                                                                                                                                              |\n| `labels`        | `https://github.com/octo-org/octo-repo/issues/new?labels=help+wanted,bug` creates an issue with the labels \"help wanted\" and \"bug\".                                                                                                                                                                                                                                                                                                                                        |\n| `milestone`     | `https://github.com/octo-org/octo-repo/issues/new?milestone=testing+milestones` creates an issue with the milestone \"testing milestones.\"                                                                                                                                                                                                                                                                                                                                  |\n| `assignees`     | `https://github.com/octo-org/octo-repo/issues/new?assignees=octocat` creates an issue and assigns it to @octocat.                                                                                                                                                                                                                                                                                                                                                          |\n| `projects`      | `https://github.com/octo-org/octo-repo/issues/new?title=Bug+fix&projects=octo-org/1` creates an issue with the title \"Bug fix\" and adds it to the organization's project 1.                                                                                                                                                                                                                                                                                                |\n| `template`      | `https://github.com/octo-org/octo-repo/issues/new?template=issue_template.md` creates an issue with a template in the issue body. The `template` query parameter works with templates stored in an `ISSUE_TEMPLATE` subdirectory within the root, `docs/` or `.github/` directory in a repository. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests). |\n\nYou can also use URL query parameters to fill custom text fields that you have defined in issue form templates. Query parameters for issue form fields can also be passed to the issue template chooser. For more information, see [Syntax for GitHub's form schema](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema#keys)."
+    },
+    {
+      "id": "p043",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue with GitHub CLI",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 200,
+      "text": "[Creating an issue > Creating an issue with GitHub CLI]\nGitHub CLI is an open source tool for using GitHub from your computer's command line. When you're working from the command line, you can use the GitHub CLI to save time and avoid switching context. To learn more about GitHub CLI, see [About GitHub CLI](/en/github-cli/github-cli/about-github-cli).\n\nTo create an issue, use the `gh issue create` subcommand. To skip the interactive prompts, include the `--body` and the `--title` flags.\n\n```shell\ngh issue create --title \"TITLE\" --body \"ISSUE-DESCRIPTION\"\n```\n\nYou can also specify assignees, labels, milestones, and projects.\n\n```shell\ngh issue create --title \"TITLE\" --body \"ISSUE-DESCRIPTION\" --assignee @me,USERNAME --label \"LABEL-1,LABEL-2\" --project PROJECT-NAME --milestone \"MILESTONE-NAME\"\n```\n\nTo set the issue type, use the `--type` flag.\n\n```shell\ngh issue create --title \"TITLE\" --body \"ISSUE-DESCRIPTION\" --type \"ISSUE-TYPE\"\n```\n\nTo create the issue as a sub-issue of an existing parent, use the `--parent` flag with an issue number or URL.\n\n```shell\ngh issue create --title \"TITLE\" --body \"ISSUE-DESCRIPTION\" --parent PARENT-ISSUE-NUMBER\n```\n\nTo create dependencies at the same time, use the `--blocked-by` and `--blocking` flags. Both accept a comma-separated list of issue numbers or URLs.\n\n```shell\ngh issue create --title \"TITLE\" --body \"ISSUE-DESCRIPTION\" --blocked-by BLOCKED-BY-ISSUE-NUMBER --blocking BLOCKING-ISSUE-NUMBER\n```"
+    },
+    {
+      "id": "p044",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue with Copilot Chat on GitHub",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 76,
+      "text": "[Creating an issue > Creating an issue with Copilot Chat on GitHub]\n> [!NOTE]\n> This feature is in public preview and subject to change.\n\nCreating issues manually can be repetitive and time-consuming. With Copilot, you can create issues faster by prompting in natural language, or even by uploading a screenshot. Copilot fills out the title, body, labels, assignees, and more, using your repository’s templates and structure. See [Using GitHub Copilot to create or update issues](/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/use-copilot-to-create-or-update-issues)."
+    },
+    {
+      "id": "p045",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Creating an issue from Copilot Chat in VS Code",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 43,
+      "text": "[Creating an issue > Creating an issue from Copilot Chat in VS Code]\nYou can also create an issue directly from Copilot Chat in VS Code, using the Model Context Protocol (MCP). See [Extending GitHub Copilot Chat with Model Context Protocol (MCP) servers](/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/extend-copilot-chat-with-mcp)."
+    },
+    {
+      "id": "p046",
+      "source_file": "create-issue.md",
+      "doc_title": "Creating an issue",
+      "section": "Creating an issue > Further reading",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 10,
+      "text": "[Creating an issue > Further reading]\n* [Writing on GitHub](/en/get-started/writing-on-github)"
+    },
+    {
+      "id": "p047",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 14,
+      "text": "[Quickstart for GitHub Issues]\nFollow this brief interactive guide to learn about GitHub Issues."
+    },
+    {
+      "id": "p048",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Introduction",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 56,
+      "text": "[Quickstart for GitHub Issues > Introduction]\nThis guide demonstrates how to use GitHub Issues to plan and track a piece of work. In this guide, you will create a new issue and break it down into sub-issues. You'll also learn how to add labels, issue types, milestones, assignees, and projects to communicate metadata about your issue."
+    },
+    {
+      "id": "p049",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Prerequisites",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 67,
+      "text": "[Quickstart for GitHub Issues > Prerequisites]\nTo create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository.  The repository must have issues enabled. For more information about creating a repository, see [Creating a new repository](/en/repositories/creating-and-managing-repositories/creating-a-new-repository). For more information about enabling issues if they are disabled in your repository, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues)."
+    },
+    {
+      "id": "p050",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Opening a blank issue",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 113,
+      "text": "[Quickstart for GitHub Issues > Opening a blank issue]\nFirst, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. For more information about other ways to create an issue, see [Creating an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue).\n\n1. On GitHub, navigate to the main page of the repository.\n2. Under your repository name, click **[issue-opened] Issues**.\n\n   \n3. Click **New issue**.\n4. In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click **Open a blank issue**."
+    },
+    {
+      "id": "p051",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Filling in information",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 85,
+      "text": "[Quickstart for GitHub Issues > Filling in information]\nGive your issue a descriptive title. The title should convey at a glance what the issue is about.\n\nAdd a description that explains the purpose of the issue, including any details that might help resolve the issue. For example, if this is a bug report, describe the steps to reproduce the bug, the expected result, and the actual result.\n\nYou can use markdown to add formatting, links, emojis, and more. For more information, see [Writing on GitHub](/en/get-started/writing-on-github)."
+    },
+    {
+      "id": "p052",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Adding a task list",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 36,
+      "text": "[Quickstart for GitHub Issues > Adding a task list]\nYou can also use plain text to track tasks that don't have a corresponding issue and convert them to issues later. For more information, see [About tasklists](/en/get-started/writing-on-github/working-with-advanced-formatting/about-tasklists)."
+    },
+    {
+      "id": "p053",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Assigning the issue",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 32,
+      "text": "[Quickstart for GitHub Issues > Assigning the issue]\nTo communicate responsibility, you can assign the issue to a member of your organization. See [Assigning issues and pull requests to other GitHub users](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users)."
+    },
+    {
+      "id": "p054",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Adding labels",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 77,
+      "text": "[Quickstart for GitHub Issues > Adding labels]\nAdd a label to categorize your issue. For example, you might use a `question` label and a `good first issue` label to indicate that an issue is a question that a first-time contributor could pick up. Users can filter issues by label to find all issues that have a specific label.\n\nYou can use the default labels, or you can create a new label. For more information, see [Managing labels](/en/issues/using-labels-and-milestones-to-track-work/managing-labels)."
+    },
+    {
+      "id": "p055",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Adding issue types",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 24,
+      "text": "[Quickstart for GitHub Issues > Adding issue types]\nYou can add an issue type to classify work across the organization. See [Managing issue types](/en/issues/tracking-your-work-with-issues/using-issues/managing-issue-types-in-an-organization)."
+    },
+    {
+      "id": "p056",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Adding the issue to a project",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 34,
+      "text": "[Quickstart for GitHub Issues > Adding the issue to a project]\nYou can add the issue to an existing project and populate metadata for the project. For more information about projects, see [About Projects](/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)."
+    },
+    {
+      "id": "p057",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Adding milestones",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 39,
+      "text": "[Quickstart for GitHub Issues > Adding milestones]\nYou can add a milestone to track the issue as part of a date based target. A milestone shows the progress of the issues as the target date approaches. See [About milestones](/en/issues/using-labels-and-milestones-to-track-work/about-milestones)."
+    },
+    {
+      "id": "p058",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Submitting your issue",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 49,
+      "text": "[Quickstart for GitHub Issues > Submitting your issue]\nClick **Submit new issue** to create your issue. You can edit any of the above fields after creating the issue. Your issue has a unique URL that you can share with team members, or reference in other issues or pull requests."
+    },
+    {
+      "id": "p059",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Adding sub-issues",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 74,
+      "text": "[Quickstart for GitHub Issues > Adding sub-issues]\nYou can add sub-issues to an issue to quickly break down larger pieces of work into smaller issues. Sub-issues add support for hierarchies of issues on GitHub by creating relationships between your issues. You can create multiple levels of sub-issues that accurately represent your project by breaking down tasks into exactly the amount of detail that you and your team require. See [Adding sub-issues](/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues) and [Browsing sub-issues](/en/issues/tracking-your-work-with-issues/using-issues/browsing-sub-issues)."
+    },
+    {
+      "id": "p060",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Adding issue dependencies",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 36,
+      "text": "[Quickstart for GitHub Issues > Adding issue dependencies]\nYou can define blocking relationships between issues using issue dependencies. Issue dependencies let you identify issues that are blocked by, or blocking, other work. See [Creating issue dependencies](/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies)."
+    },
+    {
+      "id": "p061",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Communicating",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 69,
+      "text": "[Quickstart for GitHub Issues > Communicating]\nAfter your issue is created, continue the conversation by adding comments to the issue. You can @mention collaborators or teams to draw their attention to a comment. To link related issues in the same repository, you can type `#` followed by part of the issue title and then clicking the issue that you want to link. For more information, see [Writing on GitHub](/en/get-started/writing-on-github)."
+    },
+    {
+      "id": "p062",
+      "source_file": "issues-sq.md",
+      "doc_title": "Quickstart for GitHub Issues",
+      "section": "Quickstart for GitHub Issues > Next steps",
+      "topic": "issues",
+      "split": "held_out",
+      "word_count": 141,
+      "text": "[Quickstart for GitHub Issues > Next steps]\nYou can use issues for a wide range of purposes. For example:\n\n* Tracking ideas\n* Collecting feedback\n* Planning tasks\n* Reporting bugs\n\nTo break your issue down into more manageable tasks, you can add multiple levels of sub-issues. See [Adding sub-issues](/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues).\n\nHere are some helpful resources for taking your next steps with GitHub Issues:\n\n* To learn more about issues, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).\n* To learn about the essentials for using GitHub's planning and tracking tools, see [Planning and tracking work for your team or project](/en/issues/tracking-your-work-with-issues/learning-about-issues/planning-and-tracking-work-for-your-team-or-project).\n* To learn more about how projects can help you with planning and tracking, see [Learning about Projects](/en/issues/planning-and-tracking-with-projects/learning-about-projects).\n* To learn more about using issue templates and issue forms to encourage contributors to provide specific information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests)."
+    },
+    {
+      "id": "p063",
+      "source_file": "create-project.md",
+      "doc_title": "Creating a project",
+      "section": "Creating a project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 80,
+      "text": "[Creating a project]\nLearn how to create an organization or user project.\n\nProjects are an adaptable collection of items that stay up-to-date with GitHub data. Your projects can track issues, pull requests, and ideas that you note down. You can add custom fields and create views for specific purposes.\n\nYou can also choose to use an existing project as a template and copy the views and custom fields to a new project. For more information, see [Copying an existing project](/en/issues/planning-and-tracking-with-projects/creating-projects/copying-an-existing-project)."
+    },
+    {
+      "id": "p064",
+      "source_file": "create-project.md",
+      "doc_title": "Creating a project",
+      "section": "Creating a project > Creating a project > Creating an organization project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 248,
+      "text": "[Creating a project > Creating a project > Creating an organization project]\nOrganization projects can track issues and pull requests from the organization's repositories. You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).\n\n1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.\n2. Click the name of your organization.\n3. Under your organization name, click **[table] Projects**.\n\n   \n4. Click **New project**.\n5. Select which type of project or template you want to use.\n   * To create a blank project, under \"Start from scratch,\" click **Table**, **Roadmap**, or **Board**.\n   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.\n6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.\n7. In the text box under \"Project name,\" type a name for your new project.\n8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.\n9. Click **Create project**."
+    },
+    {
+      "id": "p065",
+      "source_file": "create-project.md",
+      "doc_title": "Creating a project",
+      "section": "Creating a project > Creating a project > Creating a user project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 136,
+      "text": "[Creating a project > Creating a project > Creating a user project]\nUser projects can track issues and pull requests from the repositories owned by your personal account.\n\n1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.\n\n   \n\n2. On your profile, click **[table] Projects**.\n\n   \n\n3. Click **New project**.\n\n4. Select which type of project or template you want to use.\n   * To create a blank project, under \"Start from scratch\", click **Table**, **Roadmap**, or **Board**.\n   * To create a project from a template, click the built-in template that you want to use.\n\n5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.\n\n6. In the text box under \"Project name\", type a name for your new project.\n\n7. Click **Create project**."
+    },
+    {
+      "id": "p066",
+      "source_file": "create-project.md",
+      "doc_title": "Creating a project",
+      "section": "Creating a project > Updating your project description and README",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 178,
+      "text": "[Creating a project > Updating your project description and README]\nYou can set your project's description and README to share the purpose of your project, provide instructions on how to use the project, and include any relevant links.\n\n1. Navigate to your project.\n\n2. In the top-right, click [More options] to open the menu.\n\n   \n\n3. In the menu, click **[gear] Settings** to access the project settings.\n\n4. To add a short description to your project, under \"Add a description\", type your description in the text box and click **Save**.\n\n5. To update your project's README, under \"README\", type your content in the text box.\n   * You can format your README using Markdown. For more information, see [Basic writing and formatting syntax](/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).\n   * To toggle between the text box and a preview of your changes, click [The preview icon] or [The edit icon].\n\n6. To save changes to your README, click **Save**.\n\nYou can view and make quick changes to your project description and README by navigating to your project and clicking [The sidebar icon] in the top right."
+    },
+    {
+      "id": "p067",
+      "source_file": "create-project.md",
+      "doc_title": "Creating a project",
+      "section": "Creating a project > Further reading",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 26,
+      "text": "[Creating a project > Further reading]\n* [Adding your project to a repository](/en/issues/planning-and-tracking-with-projects/managing-your-project/adding-your-project-to-a-repository)\n* [Adding items to your project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project)\n* [Changing the layout of a view](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/changing-the-layout-of-a-view)"
+    },
+    {
+      "id": "p068",
+      "source_file": "copy-project.md",
+      "doc_title": "Copying an existing project",
+      "section": "Copying an existing project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 16,
+      "text": "[Copying an existing project]\nYou can use an existing project as a template by copying it."
+    },
+    {
+      "id": "p069",
+      "source_file": "copy-project.md",
+      "doc_title": "Copying an existing project",
+      "section": "Copying an existing project > About copying projects",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 118,
+      "text": "[Copying an existing project > About copying projects]\nYou can copy an existing project and use it as a template to save time configuring your views and custom fields.\n\nWhen you copy a project, the new project will contain the same views, custom fields, draft issues and associated field values, configured workflows (except any auto-add workflows), and insights. The new project will not contain the original project's items, collaborators, or team and repository links.\n\nYou can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization)."
+    },
+    {
+      "id": "p070",
+      "source_file": "copy-project.md",
+      "doc_title": "Copying an existing project",
+      "section": "Copying an existing project > Copying an existing project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 99,
+      "text": "[Copying an existing project > Copying an existing project]\n1. Navigate to the project you want to copy.\n\n2. In the top-right, click [More options] to open the menu.\n\n   \n\n3. In the menu, click **[copy] Make a copy**.\n\n4. Optionally, if you want all draft issues to be copied with the project, in the \"Make a copy\" dialog, select **Draft issues will be copied if selected**.\n\n5. Under \"Owner\", select either the organization that will own the new project or your personal account.\n\n6. Under \"New project name\", type the name of the new project.\n\n7. Click **Copy project**."
+    },
+    {
+      "id": "p071",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 19,
+      "text": "[Quickstart for Projects]\nExperience the speed, flexibility, and customization of Projects by creating a project in this interactive guide."
+    },
+    {
+      "id": "p072",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Introduction",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 73,
+      "text": "[Quickstart for Projects > Introduction]\nThis guide demonstrates how to use Projects to plan and track work. In this guide, you will create a new project, customize views, and add custom fields to manage a team backlog, iteration planning, and a team roadmap to communicate priorities and progress with your collaborators. You'll also set up built-in workflows to automatically manage the items in your project and charts to visualize items in your project."
+    },
+    {
+      "id": "p073",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Prerequisites",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 76,
+      "text": "[Quickstart for Projects > Prerequisites]\nYou can either create an organization project or a user project. To create an organization project, you need a GitHub organization. For more information about creating an organization, see [Creating a new organization from scratch](/en/organizations/collaborating-with-groups-in-organizations/creating-a-new-organization-from-scratch).\n\nIn this guide, you will add issues from repositories owned by your organization (for organization projects) or by you (for user projects) to your new project. For more information about creating issues, see [Creating an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue)."
+    },
+    {
+      "id": "p074",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Creating a project > Creating an organization project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 201,
+      "text": "[Quickstart for Projects > Creating a project > Creating an organization project]\nFirst, create an organization project or a user project.\n\n1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.\n2. Click the name of your organization.\n3. Under your organization name, click **[table] Projects**.\n\n   \n4. Click **New project**.\n5. Select which type of project or template you want to use.\n   * To create a blank project, under \"Start from scratch,\" click **Table**, **Roadmap**, or **Board**.\n   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.\n6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.\n7. In the text box under \"Project name,\" type a name for your new project.\n8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.\n9. Click **Create project**."
+    },
+    {
+      "id": "p075",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Creating a project > Creating a user project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 120,
+      "text": "[Quickstart for Projects > Creating a project > Creating a user project]\n1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.\n\n   \n\n2. On your profile, click **[table] Projects**.\n\n   \n\n3. Click **New project**.\n\n4. Select which type of project or template you want to use.\n   * To create a blank project, under \"Start from scratch\", click **Table**, **Roadmap**, or **Board**.\n   * To create a project from a template, click the built-in template that you want to use.\n\n5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.\n\n6. In the text box under \"Project name\", type a name for your new project.\n\n7. Click **Create project**."
+    },
+    {
+      "id": "p076",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Setting your project description and README",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 178,
+      "text": "[Quickstart for Projects > Setting your project description and README]\nYou can set your project's description and README to share the purpose of your project, provide instructions on how to use the project, and include any relevant links.\n\n1. Navigate to your project.\n\n2. In the top-right, click [More options] to open the menu.\n\n   \n\n3. In the menu, click **[gear] Settings** to access the project settings.\n\n4. To add a short description to your project, under \"Add a description\", type your description in the text box and click **Save**.\n\n5. To update your project's README, under \"README\", type your content in the text box.\n   * You can format your README using Markdown. For more information, see [Basic writing and formatting syntax](/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).\n   * To toggle between the text box and a preview of your changes, click [The preview icon] or [The edit icon].\n\n6. To save changes to your README, click **Save**.\n\nYou can view and make quick changes to your project description and README by navigating to your project and clicking [The sidebar icon] in the top right."
+    },
+    {
+      "id": "p077",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Adding items to your project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 100,
+      "text": "[Quickstart for Projects > Adding items to your project]\nNext, add a few items to your project.\n\n1. Place your cursor in the bottom row of the project, next to the [Create new item or add existing item].\n\n   \n2. Paste the URL of the issue or pull request.\n3. To add the issue or pull request, press <kbd>Return</kbd>.\n\nRepeat the above steps a few times to add multiple items to your project.\n\nFor more information and other ways to add issues to your project, or about other items you can add to your project, see [Adding items to your project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project)."
+    },
+    {
+      "id": "p078",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Adding draft issues to your project",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 77,
+      "text": "[Quickstart for Projects > Adding draft issues to your project]\nNext, add a draft issue to your project.\n\n1. Place your cursor in the bottom row of the project, next to the [Create new item or add existing item].\n\n   \n2. Type your idea, then press **Enter**.\n3. To add body text, click on the title of the draft issue. In the markdown input box that appears, enter the text for the draft issue body, then click **Save**."
+    },
+    {
+      "id": "p079",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Adding fields > Creating an iteration field",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 131,
+      "text": "[Quickstart for Projects > Adding fields > Creating an iteration field]\nNext, create custom fields to manage the iteration, priority, and estimates for your project items.\n\nCreate an iteration field so you can plan and track your work over repeating blocks of time. Iterations can be configured to suit how you and your team works, with customizable lengths and the ability to insert breaks.\n\n1. In table view, in the rightmost field header, click [Add field].\n   \n2. Click **New field**.\n3. At the top of the dropdown, type the name of your new field.\n4. Select **Iteration**\n5. To change the duration of each iteration, type a new number, then select the dropdown and click either **days** or **weeks**.\n6. Click **Save**.\n\nSpecify an iteration for all items in your project."
+    },
+    {
+      "id": "p080",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Adding fields > Creating a priority field",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 92,
+      "text": "[Quickstart for Projects > Adding fields > Creating a priority field]\nNow, create a custom field named `Priority` and containing the values: `High`, `Medium`, or `Low`.\n\n1. In table view, in the rightmost field header, click [Add field].\n   \n2. Click **New field**.\n3. At the top of the dropdown, type the name of your new field.\n4. Select **Single select**\n5. Below \"Options,\" type the first option, \"High.\"\n6. To add additional fields, for \"Medium\" and \"Low,\" click **Add option**.\n7. Click **Save**.\n\nSpecify a priority for all items in your project."
+    },
+    {
+      "id": "p081",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Adding fields > Creating an estimate field",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 69,
+      "text": "[Quickstart for Projects > Adding fields > Creating an estimate field]\nCreate a custom field named `Estimate` to track the complexity for each item.\n\n1. In table view, in the rightmost field header, click [Add field].\n   \n2. Click **New field**.\n3. At the top of the dropdown, type the name of your new field.\n4. Select **Number**\n5. Click **Save**.\n\nSpecify an estimate for all items in your project."
+    },
+    {
+      "id": "p082",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Creating views > Creating a team backlog",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 270,
+      "text": "[Quickstart for Projects > Creating views > Creating a team backlog]\nCreate views to visualize your items in a table, board, and roadmap.\n\nFor more information on customizing views, see [Customizing views in your project](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project).\n\nYou can use a table layout to visualize your team backlog as a spreadsheet, allowing you to view many fields and make edits.\n\nSelect visible fields for your view to communicate the priority and progress of your team backlog.\n\n1. In table view, in the rightmost field header, click [the plus icon].\n\n2. Under \"Hidden fields,\" click **Type**, **Status**, **Sub-issues progress**, **Assignees**, **Linked pull requests**, **Priority**, and **Estimate**.\n\nNext, group all of the items in your project by priority to make it easier to focus on the high priority items.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **[rows] Group**.\n3. Click **Priority**.\n\nNow, move items between groups to change their priority.\n\n1. Choose an item.\n2. Drag and drop the item into a different priority group. When you do this, the priority of the item will change to be the priority of its new group.\n\nYou can also show the sum of the `Estimate` field for each priority group.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **[number] Field sum**.\n3. Select **Estimate**.\n\nWhen you grouped your items by priority and added a field sum in the previous steps, your project displayed an indicator to show that the view was modified. Save these changes so that your collaborators will also see the tasks grouped by priority."
+    },
+    {
+      "id": "p083",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Creating views > Creating a team backlog",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 146,
+      "text": "[Quickstart for Projects > Creating views > Creating a team backlog]\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **Save changes**.\n\nYou can share the URL with your team to keep everyone aligned on the project priorities. When a view is saved, anyone who opens the project will see the saved view. Here, you grouped by priority, but you can also add other modifiers such as sort, filter, or layout.\n\nFinally, to indicate the purpose of the view, give it a descriptive name.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **[pencil] Rename view**.\n3. Type the new name for your view.\n4. To save changes, press <kbd>Return</kbd>.\n\nNext, you will create new views with different layouts.\n\nFor more information on customizing tables, see [Customizing the table layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-table-layout)."
+    },
+    {
+      "id": "p084",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Creating views > Creating a weekly iteration board view",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 251,
+      "text": "[Quickstart for Projects > Creating views > Creating a weekly iteration board view]\nTo view the progress of your project's items in a kanban board, you can use the board layout. The board layout is based on the status field by default, so specify a status for each item in your project.\n\nFirst, create a new view.\n\n1. To the right of your existing views, click **New view**\n\nNext, switch to the board layout.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Under \"Layout,\" click **Board**.\n\nTo indicate the purpose of the view, give it a descriptive name.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **[pencil] Rename view**.\n3. Type the new name for your view.\n4. To save changes, press <kbd>Return</kbd>.\n\nAdd a filter for `iteration:@current` to only includes items from the current iteration.\n\nYou can also show the sum of the `Estimate` field for each status column.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **[number] Field sum**.\n3. Select **Estimate**.\n\nWhen you added a filter and added a field sum in the previous steps, your project displayed an indicator to show that the view was modified. Save this view so that you and your collaborators can easily access it in the future.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **Save changes**."
+    },
+    {
+      "id": "p085",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Creating views > Creating a weekly iteration board view",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 260,
+      "text": "[Quickstart for Projects > Creating views > Creating a weekly iteration board view]\nFor more information on customizing boards, see [Customizing the board layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout).\n\nTo view your project items on a timeline, you can use the roadmap layout. Roadmaps use custom date and iteration fields to position your issues, pull requests, and draft items on a timeline, allowing you to track work over time and watch progress.\n\nFirst, create a new view.\n\n1. To the right of your existing views, click **New view**\n   \n\nNext, switch to the roadmap layout.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Under \"Layout,\" click **Roadmap**.\n\nYou can add vertical markers on a roadmap to show the milestones associated with items in your project.\n\n1. In the top right of your roadmap, click **[location] Markers**.\n\n   \n\n2. In the menu, select which markers you want to display on your roadmap.\n\nWhen you added markers, your project displayed an indicator to show that the view was modified. Save this view so that you and your collaborators can easily access it in the future.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **Save changes**.\n\nTo indicate the purpose of the view, give it a descriptive name.\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **[pencil] Rename view**.\n3. Type the new name for your view.\n4. To save changes, press <kbd>Return</kbd>.\n\nFor more information on customizing roadmaps, see [Customizing the roadmap layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout)."
+    },
+    {
+      "id": "p086",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Configuring built-in automation",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 239,
+      "text": "[Quickstart for Projects > Configuring built-in automation]\nNext, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project.\n\n1. Navigate to your project.\n\n2. In the top-right, click [The menu icon] to open the menu.\n\n   \n\n3. In the menu, click **[workflow] Workflows**.\n\n4. In the \"Default workflows\" list, click **Auto-add to project**.\n\n5. To start editing the workflow, in the top right, click **Edit**.\n\n   \n\n6. Under \"Filters,\" select the repository you want to add items from.\n\n7. Next to the repository selection, type the filter criteria you want items to match before they are automatically added to your project. For example, to catch all issues and pull requests opened with the label \"question,\" use `is:issue,pr label:question`.\n\n8. To enable the new workflow, click **Save and turn on workflow**.\n\nFinally, add a built in workflow to set the status to **Todo** when an item is added to your project.\n\n1. In the top-right, click [The menu icon] to open the menu.\n   \n2. In the menu, click **[workflow] Workflows**.\n3. Under **Default workflows**, click **Item added to project**.\n4. Next to **When**, ensure that both `issues` and `pull requests` are selected.\n5. Next to **Set**, select **Status:Todo**.\n6. Click the **Disabled** toggle to enable the workflow.\n\nFor more information on automating your project and other default workflows you can configure to keep your project items up to date, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project)."
+    },
+    {
+      "id": "p087",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Viewing charts and insights",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 140,
+      "text": "[Quickstart for Projects > Viewing charts and insights]\nYou can use insights for Projects to view, create, and customize charts that use the items added to your project as their source data. You can apply filters to the default chart and also create your own charts by choosing the grouping, layout, X-axis, and Y-axis configuration.\n\n1. Navigate to your project.\n2. In the top-right, to access insights, click [Navigate to insights].\n   \n3. In the menu on the left, click **New chart**.\n4. Optionally, to change the name of the new chart, click [The triangle icon], type a new name, and press <kbd>Return</kbd>.\n5. Above the chart, type filters to change the data used to build the chart. See [Filtering projects](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/filtering-projects).\n6. To the right of the filter text box, click **Save changes**.\n\nFor more information, see [About insights for Projects](/en/issues/planning-and-tracking-with-projects/viewing-insights-from-your-project/about-insights-for-projects)."
+    },
+    {
+      "id": "p088",
+      "source_file": "projects.md",
+      "doc_title": "Quickstart for Projects",
+      "section": "Quickstart for Projects > Further reading",
+      "topic": "projects",
+      "split": "held_out",
+      "word_count": 20,
+      "text": "[Quickstart for Projects > Further reading]\n* [Best practices for Projects](/en/issues/planning-and-tracking-with-projects/learning-about-projects/best-practices-for-projects)\n* [Managing items in your project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project)\n* [Understanding fields](/en/issues/planning-and-tracking-with-projects/understanding-fields)"
+    }
+  ]
+}

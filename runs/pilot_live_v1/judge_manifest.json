@@ -1,0 +1,76 @@
+{
+  "run_dir": "runs\\pilot_live_v1",
+  "created_at_utc": "2026-12-04T19:38:51.708731+00:00",
+  "mode": "live",
+  "judge_model_requested": "deepseek-reasoner",
+  "observed_judge_models": [
+    "deepseek-flash",
+    "deepseek-reasoner"
+  ],
+  "rubric_version": "rubric_v1",
+  "pricing_version": "2026-12-deepseek-v1",
+  "total_expected": 60,
+  "total_completed": 57,
+  "incomplete": true,
+  "status_counts": {
+    "completed": 57,
+    "invalid_response": 3
+  },
+  "cache_hits": 0,
+  "uncertain_routed_total": 0,
+  "budget": {
+    "max_requests": 65,
+    "requests_made": 60,
+    "max_retries_per_call": 2,
+    "budget_exceeded": false
+  },
+  "judge_latency_ms": {
+    "p50": 2397.8,
+    "p95": 18431.73
+  },
+  "judge_usage_new_calls": {
+    "prompt_tokens": 105978,
+    "completion_tokens": 34777,
+    "cached_tokens": 41216
+  },
+  "judge_estimated_cost_usd": 0.061408,
+  "cost_is_estimate": true,
+  "per_version_judge_summary": {
+    "v1_baseline": {
+      "judged_count": 29,
+      "behavior_pass": 25,
+      "behavior_fail": 4,
+      "correctness_pass": 16,
+      "correctness_fail": 6,
+      "correctness_na": 7,
+      "groundedness_pass": 29,
+      "groundedness_fail": 0,
+      "uncertain_routed": 0,
+      "failure_attributions": {
+        "both": 0,
+        "generation_failure": 5,
+        "none": 22,
+        "retrieval_failure": 2,
+        "uncertain": 0
+      }
+    },
+    "v2_candidate": {
+      "judged_count": 28,
+      "behavior_pass": 15,
+      "behavior_fail": 13,
+      "correctness_pass": 15,
+      "correctness_fail": 13,
+      "correctness_na": 0,
+      "groundedness_pass": 16,
+      "groundedness_fail": 12,
+      "uncertain_routed": 0,
+      "failure_attributions": {
+        "both": 3,
+        "generation_failure": 12,
+        "none": 13,
+        "retrieval_failure": 0,
+        "uncertain": 0
+      }
+    }
+  }
+}

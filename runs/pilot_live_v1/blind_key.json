@@ -1,0 +1,133 @@
+{
+  "run_dir": "runs\\pilot_live_v1",
+  "seed": 42,
+  "slice_size": 18,
+  "items": [
+    {
+      "blind_id": "blind_01",
+      "case_id": "pilot_024",
+      "target_version": "v1_baseline",
+      "expected_behavior": "abstain",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_02",
+      "case_id": "pilot_018",
+      "target_version": "v1_baseline",
+      "expected_behavior": "clarify",
+      "topic": "branches"
+    },
+    {
+      "blind_id": "blind_03",
+      "case_id": "pilot_015",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "pull_requests"
+    },
+    {
+      "blind_id": "blind_04",
+      "case_id": "pilot_016",
+      "target_version": "v2_candidate",
+      "expected_behavior": "clarify",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_05",
+      "case_id": "pilot_015",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "pull_requests"
+    },
+    {
+      "blind_id": "blind_06",
+      "case_id": "pilot_001",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_07",
+      "case_id": "pilot_025",
+      "target_version": "v2_candidate",
+      "expected_behavior": "abstain",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_08",
+      "case_id": "pilot_001",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_09",
+      "case_id": "pilot_017",
+      "target_version": "v1_baseline",
+      "expected_behavior": "clarify",
+      "topic": "forks"
+    },
+    {
+      "blind_id": "blind_10",
+      "case_id": "pilot_025",
+      "target_version": "v1_baseline",
+      "expected_behavior": "abstain",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_11",
+      "case_id": "pilot_003",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_12",
+      "case_id": "pilot_017",
+      "target_version": "v2_candidate",
+      "expected_behavior": "clarify",
+      "topic": "forks"
+    },
+    {
+      "blind_id": "blind_13",
+      "case_id": "pilot_005",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "forks"
+    },
+    {
+      "blind_id": "blind_14",
+      "case_id": "pilot_024",
+      "target_version": "v2_candidate",
+      "expected_behavior": "abstain",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_15",
+      "case_id": "pilot_026",
+      "target_version": "v2_candidate",
+      "expected_behavior": "abstain",
+      "topic": "forks"
+    },
+    {
+      "blind_id": "blind_16",
+      "case_id": "pilot_016",
+      "target_version": "v1_baseline",
+      "expected_behavior": "clarify",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_17",
+      "case_id": "pilot_003",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "github_basics"
+    },
+    {
+      "blind_id": "blind_18",
+      "case_id": "pilot_005",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "forks"
+    }
+  ]
+}

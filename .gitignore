@@ -1,0 +1,21 @@
+# Secrets (never commit API keys)
+.env
+
+# Local IDE / agent folders
+.qodo/
+
+# Temporary / scratch eval runs (keep frozen milestone runs like pilot_live_v1)
+runs/pilot_dryrun_verify/
+runs/pilot_live_smoke/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+.DS_Store
