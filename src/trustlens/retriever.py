@@ -11,6 +11,7 @@ import re
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Iterable
 
 TOKEN_RE = re.compile(r"[a-z0-9]+")
 
@@ -57,11 +58,18 @@ class BM25Retriever:
         corpus_version: str = "corpus_v1",
         k1: float = 1.5,
         b: float = 0.75,
+        allowed_splits: tuple[str, ...] | None = None,
+        total_corpus_passages: int | None = None,
     ) -> None:
         self.passages = passages
         self.corpus_version = corpus_version
         self.k1 = k1
         self.b = b
+        self.allowed_splits = allowed_splits
+        self.total_corpus_passages = (
+            total_corpus_passages if total_corpus_passages is not None else len(passages)
+        )
+        self.active_passage_ids: tuple[str, ...] = tuple(p.id for p in passages)
 
         self._doc_tokens: list[list[str]] = [tokenize(p.text) for p in passages]
         self._doc_freqs: list[Counter[str]] = [Counter(toks) for toks in self._doc_tokens]
@@ -82,8 +90,15 @@ class BM25Retriever:
         }
 
     @classmethod
-    def from_json(cls, path: str | Path) -> "BM25Retriever":
+    def from_json(
+        cls,
+        path: str | Path,
+        *,
+        allowed_splits: Iterable[str] | None = None,
+    ) -> "BM25Retriever":
         data = json.loads(Path(path).read_text(encoding="utf-8"))
+        raw_passages = data["passages"]
+        split_filter = tuple(sorted(set(allowed_splits))) if allowed_splits is not None else None
         passages = [
             Passage(
                 id=p["id"],
@@ -94,9 +109,19 @@ class BM25Retriever:
                 split=p["split"],
                 text=p["text"],
             )
-            for p in data["passages"]
+            for p in raw_passages
+            if split_filter is None or p["split"] in split_filter
         ]
-        return cls(passages=passages, corpus_version=data.get("corpus_version", "unknown"))
+        if not passages:
+            raise ValueError(
+                f"No passages matched allowed_splits={split_filter} in {path}."
+            )
+        return cls(
+            passages=passages,
+            corpus_version=data.get("corpus_version", "unknown"),
+            allowed_splits=split_filter,
+            total_corpus_passages=len(raw_passages),
+        )
 
     def retrieve(self, query: str, top_k: int = 5) -> list[RetrievedPassage]:
         query_terms = tokenize(query)

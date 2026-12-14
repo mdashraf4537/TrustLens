@@ -1,0 +1,12 @@
+# Enforce consistent LF line endings across OSes so frozen corpus and dataset
+# SHA-256 fingerprints remain byte-identical on Windows, macOS, and Linux.
+* text=auto eol=lf
+
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+
+*.pdf binary

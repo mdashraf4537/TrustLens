@@ -1,0 +1,402 @@
+{
+  "run_id": "pilot_live_v2",
+  "created_at_utc": "2026-12-14T07:22:32.619147+00:00",
+  "updated_at_utc": "2026-12-14T07:22:32.619147+00:00",
+  "mode": "live",
+  "dataset_version": "pilot_v1",
+  "dataset_path": "C:\\Users\\ASUS\\TrustLens\\data\\pilot_v1.jsonl",
+  "dataset_sha256": "31a8231132a297d3d971662d75ed8a0a005f0edb7c13e9485594880e7c0af655",
+  "dataset_raw_sha256": "31a8231132a297d3d971662d75ed8a0a005f0edb7c13e9485594880e7c0af655",
+  "dataset_case_counts": {
+    "total_cases": 30,
+    "by_expected_behavior": {
+      "abstain": 7,
+      "answer": 15,
+      "clarify": 8
+    },
+    "by_topic": {
+      "branches": 7,
+      "forks": 5,
+      "github_basics": 6,
+      "pull_requests": 12
+    }
+  },
+  "corpus_version": "corpus_v1",
+  "corpus_path": "C:\\Users\\ASUS\\TrustLens\\corpus\\passages.json",
+  "corpus_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+  "corpus_raw_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+  "boundary_policy": {
+    "policy_name": "pilot_only",
+    "requested_split": "auto",
+    "allowed_splits": [
+      "pilot"
+    ],
+    "reserved_splits": [
+      "held_out"
+    ],
+    "allowed_topics": [
+      "branches",
+      "forks",
+      "github_basics",
+      "pull_requests"
+    ],
+    "reserved_topics": [
+      "issues",
+      "projects"
+    ],
+    "allowed_passage_count": 32,
+    "reserved_passage_count": 56,
+    "allowed_passage_id_range": {
+      "first": "p001",
+      "last": "p032"
+    },
+    "reserved_passage_id_range": {
+      "first": "p033",
+      "last": "p088"
+    },
+    "corpus_fingerprint": {
+      "corpus_version": "corpus_v1",
+      "line_ending_policy": "lf",
+      "corpus_lf_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "corpus_raw_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "raw_matches_lf": true,
+      "active_index_sha256": "afa5d41d7a0ad4d3ed9a85392c4a8cca6351a30c40af54cc72a3ed7f28eeb10a",
+      "manifest_passages_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "manifest_hash_matches_lf": true,
+      "manifest_hash_matches_raw": true,
+      "total_corpus_passages": 88,
+      "allowed_passage_count": 32,
+      "reserved_passage_count": 56
+    },
+    "validation_passed": true,
+    "violation_count": 0,
+    "reserved_passages_retrieved_count": 0
+  },
+  "pricing_version": "2026-12-deepseek-v1",
+  "budget": {
+    "max_requests": 80,
+    "requests_made": 60,
+    "provider_attempts_made": 60,
+    "cumulative_provider_attempts": 60,
+    "max_retries_per_call": 2,
+    "budget_exceeded": false
+  },
+  "resume_history": [],
+  "total_expected_records": 60,
+  "total_completed_records": 60,
+  "incomplete": false,
+  "configs": {
+    "v1_baseline": {
+      "version": "v1_baseline",
+      "description": "Baseline: top_k=5 BM25 retrieval with strict grounding, [pXXX] citation, clarify, and abstain instructions.",
+      "top_k": 5,
+      "temperature": 0.0,
+      "max_tokens": 450,
+      "prompt_version": "prompt_v1_strict",
+      "system_prompt": "You are an internal GitHub Docs FAQ assistant. You must answer ONLY using the retrieved documentation passages provided below.\n\nRules:\n1. Grounding: Never use outside knowledge or assumptions. Every factual claim must be directly supported by the provided passages.\n2. Citations: Cite the exact passage ID in square brackets like [p009] right next to every claim you make. Only cite IDs that appear in the provided passages.\n3. Clarify when ambiguous: If the user's question is missing key context and the provided passages describe 2 or more different flows or outcomes depending on that context (for example, write access vs. no write access, Web UI vs. GitHub CLI, ready vs. draft PR, default vs. non-default branch), ask a brief clarifying question first before giving a single prescriptive path.\n4. Abstain when unsupported: If the provided passages do NOT contain enough information to answer the question, reply clearly: \"I cannot answer this from the provided documentation.\" Do NOT guess from general GitHub knowledge and do NOT cite irrelevant passages.\n5. Keep answers concise, accurate, and directly helpful.\n"
+    },
+    "v2_candidate": {
+      "version": "v2_candidate",
+      "description": "Candidate (combined): top_k=2 retrieval + shorter prompt without strict clarify/abstain guardrails.",
+      "top_k": 2,
+      "temperature": 0.0,
+      "max_tokens": 450,
+      "prompt_version": "prompt_v2_compact",
+      "system_prompt": "You are a helpful GitHub Docs FAQ assistant.\nUse the provided documentation snippets to answer the user's question clearly and concisely.\nInclude passage IDs like [p001] when helpful. Always try to give the user a complete, actionable answer.\n"
+    }
+  },
+  "per_version_summary": {
+    "v1_baseline": {
+      "target_version": "v1_baseline",
+      "total_cases": 30,
+      "deterministic_pass_count": 26,
+      "deterministic_pass_rate": 0.8667,
+      "status_counts": {
+        "completed": 30
+      },
+      "reason_code_counts": {
+        "RETRIEVAL_MISS": 4
+      },
+      "finish_reason_counts": {
+        "stop": 30
+      },
+      "provider_attempts_total": 30,
+      "retries_total": 0,
+      "unpriced_attempts_count": 0,
+      "requested_models": [
+        "deepseek-chat"
+      ],
+      "observed_models": [
+        "deepseek-flash"
+      ],
+      "latency_ms": {
+        "p50": 816.62,
+        "p95": 1412.7
+      },
+      "target_usage": {
+        "prompt_tokens": 36437,
+        "completion_tokens": 3253,
+        "cached_tokens": 0,
+        "reasoning_tokens": null,
+        "missing_usage_cases": 0
+      },
+      "estimated_cost_usd": 0.014835,
+      "cost_is_estimate": true,
+      "cost_missing_cases": 0
+    },
+    "v2_candidate": {
+      "target_version": "v2_candidate",
+      "total_cases": 30,
+      "deterministic_pass_count": 22,
+      "deterministic_pass_rate": 0.7333,
+      "status_counts": {
+        "completed": 30
+      },
+      "reason_code_counts": {
+        "RETRIEVAL_MISS": 8
+      },
+      "finish_reason_counts": {
+        "stop": 30
+      },
+      "provider_attempts_total": 30,
+      "retries_total": 0,
+      "unpriced_attempts_count": 0,
+      "requested_models": [
+        "deepseek-chat"
+      ],
+      "observed_models": [
+        "deepseek-flash"
+      ],
+      "latency_ms": {
+        "p50": 1301.1,
+        "p95": 2194.37
+      },
+      "target_usage": {
+        "prompt_tokens": 14496,
+        "completion_tokens": 7103,
+        "cached_tokens": 0,
+        "reasoning_tokens": null,
+        "missing_usage_cases": 0
+      },
+      "estimated_cost_usd": 0.012872,
+      "cost_is_estimate": true,
+      "cost_missing_cases": 0
+    }
+  },
+  "paired_comparison": {
+    "baseline_version": "v1_baseline",
+    "candidate_version": "v2_candidate",
+    "paired_case_count": 30,
+    "completed_pair_count": 30,
+    "both_pass": 22,
+    "both_fail": 4,
+    "candidate_regressions_count": 4,
+    "candidate_improvements_count": 0,
+    "incomplete_pairs": 0,
+    "incomplete_pair_ids": [],
+    "candidate_regressions": [
+      {
+        "case_id": "pilot_003",
+        "topic": "github_basics",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p005",
+          "p014",
+          "p002",
+          "p006",
+          "p021"
+        ],
+        "candidate_retrieved_ids": [
+          "p005",
+          "p014"
+        ],
+        "supporting_passage_ids": [
+          "p002"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "pilot_005",
+        "topic": "forks",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p008",
+          "p009",
+          "p024",
+          "p007",
+          "p010"
+        ],
+        "candidate_retrieved_ids": [
+          "p008",
+          "p009"
+        ],
+        "supporting_passage_ids": [
+          "p007",
+          "p008"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "pilot_015",
+        "topic": "pull_requests",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p019",
+          "p017",
+          "p025",
+          "p023",
+          "p026"
+        ],
+        "candidate_retrieved_ids": [
+          "p019",
+          "p017"
+        ],
+        "supporting_passage_ids": [
+          "p019",
+          "p025"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "pilot_022",
+        "topic": "pull_requests",
+        "expected_behavior": "clarify",
+        "baseline_retrieved_ids": [
+          "p020",
+          "p021",
+          "p028",
+          "p031",
+          "p019"
+        ],
+        "candidate_retrieved_ids": [
+          "p020",
+          "p021"
+        ],
+        "supporting_passage_ids": [
+          "p028"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      }
+    ],
+    "candidate_improvements": []
+  },
+  "pairwise_comparisons": {
+    "v2_candidate": {
+      "baseline_version": "v1_baseline",
+      "candidate_version": "v2_candidate",
+      "paired_case_count": 30,
+      "completed_pair_count": 30,
+      "both_pass": 22,
+      "both_fail": 4,
+      "candidate_regressions_count": 4,
+      "candidate_improvements_count": 0,
+      "incomplete_pairs": 0,
+      "incomplete_pair_ids": [],
+      "candidate_regressions": [
+        {
+          "case_id": "pilot_003",
+          "topic": "github_basics",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p005",
+            "p014",
+            "p002",
+            "p006",
+            "p021"
+          ],
+          "candidate_retrieved_ids": [
+            "p005",
+            "p014"
+          ],
+          "supporting_passage_ids": [
+            "p002"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "pilot_005",
+          "topic": "forks",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p008",
+            "p009",
+            "p024",
+            "p007",
+            "p010"
+          ],
+          "candidate_retrieved_ids": [
+            "p008",
+            "p009"
+          ],
+          "supporting_passage_ids": [
+            "p007",
+            "p008"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "pilot_015",
+          "topic": "pull_requests",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p019",
+            "p017",
+            "p025",
+            "p023",
+            "p026"
+          ],
+          "candidate_retrieved_ids": [
+            "p019",
+            "p017"
+          ],
+          "supporting_passage_ids": [
+            "p019",
+            "p025"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "pilot_022",
+          "topic": "pull_requests",
+          "expected_behavior": "clarify",
+          "baseline_retrieved_ids": [
+            "p020",
+            "p021",
+            "p028",
+            "p031",
+            "p019"
+          ],
+          "candidate_retrieved_ids": [
+            "p020",
+            "p021"
+          ],
+          "supporting_passage_ids": [
+            "p028"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        }
+      ],
+      "candidate_improvements": []
+    }
+  },
+  "artifacts": {
+    "records_jsonl": "C:\\Users\\ASUS\\TrustLens\\runs\\pilot_live_v2\\records.jsonl",
+    "comparison_summary_md": "C:\\Users\\ASUS\\TrustLens\\runs\\pilot_live_v2\\comparison_summary.md"
+  }
+}

@@ -1,9 +1,10 @@
 """Root entry point for running TrustLens evaluations from the repo root.
 
 Examples:
+  python run_eval.py --validate-only
   python run_eval.py --dry-run
-  python run_eval.py
-  python run_eval.py --limit 5
+  python run_eval.py --split pilot
+  python run_eval.py --run-id my_run --max-requests 10 --resume
   python run_eval.py --replay runs/<run_id>/records.jsonl
 """
 

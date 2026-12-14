@@ -335,7 +335,7 @@ def main() -> None:
         "passages": passages,
     }
     passages_json = json.dumps(passages_payload, indent=2, ensure_ascii=False) + "\n"
-    PASSAGES_PATH.write_text(passages_json, encoding="utf-8")
+    PASSAGES_PATH.write_text(passages_json, encoding="utf-8", newline="\n")
 
     manifest_payload = {
         "corpus_version": CORPUS_VERSION,
@@ -369,7 +369,7 @@ def main() -> None:
         "files": file_records,
     }
     manifest_json = json.dumps(manifest_payload, indent=2, ensure_ascii=False) + "\n"
-    MANIFEST_PATH.write_text(manifest_json, encoding="utf-8")
+    MANIFEST_PATH.write_text(manifest_json, encoding="utf-8", newline="\n")
 
     print(
         f"Built {CORPUS_VERSION}: {len(file_records)} files -> "

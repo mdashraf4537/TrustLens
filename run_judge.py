@@ -2,6 +2,7 @@
 
 Examples:
   python run_judge.py --run-dir runs/pilot_live_v1 --dry-run
+  python run_judge.py --run-dir runs/pilot_live_v1 --resume
   python run_judge.py --run-dir runs/pilot_live_v1
 """
 

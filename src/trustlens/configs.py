@@ -1,9 +1,10 @@
-"""Target FAQ assistant configurations: Baseline (v1) vs. Candidate (v2).
+"""Target FAQ assistant configurations: Baseline (v1), Combined Candidate (v2),
+and single-variable ablation variants (v2a_depth_only, v2b_prompt_only).
 
-Candidate v2 represents a realistic "cost & speed optimization" PR:
-- Cuts retrieval from top_k=5 to top_k=2 (introduces retrieval misses on multi-passage queries).
-- Uses a shorter, looser prompt without strict citation/clarify/abstain guardrails
-  (introduces citation & abstention regressions for TrustLens to catch).
+- v1_baseline:     top_k=5 + strict grounding/citation/clarify/abstain prompt
+- v2a_depth_only:  top_k=2 + strict prompt  (isolates retrieval-depth impact)
+- v2b_prompt_only: top_k=5 + compact prompt (isolates prompt-softening impact)
+- v2_candidate:    top_k=2 + compact prompt (combined change)
 """
 
 from __future__ import annotations
@@ -53,9 +54,27 @@ TARGET_CONFIGS: dict[str, TargetConfig] = {
         prompt_version="prompt_v1_strict",
         system_prompt=BASELINE_PROMPT,
     ),
+    "v2a_depth_only": TargetConfig(
+        version="v2a_depth_only",
+        description="Ablation (depth-only): cuts retrieval from top_k=5 to top_k=2 while keeping the strict baseline prompt unchanged.",
+        top_k=2,
+        temperature=0.0,
+        max_tokens=450,
+        prompt_version="prompt_v1_strict",
+        system_prompt=BASELINE_PROMPT,
+    ),
+    "v2b_prompt_only": TargetConfig(
+        version="v2b_prompt_only",
+        description="Ablation (prompt-only): keeps top_k=5 retrieval unchanged while switching to the shorter, softer candidate prompt.",
+        top_k=5,
+        temperature=0.0,
+        max_tokens=450,
+        prompt_version="prompt_v2_compact",
+        system_prompt=CANDIDATE_PROMPT,
+    ),
     "v2_candidate": TargetConfig(
         version="v2_candidate",
-        description="Candidate: cost/speed tweak (top_k=2 retrieval + shorter prompt without strict clarify/abstain guardrails).",
+        description="Candidate (combined): top_k=2 retrieval + shorter prompt without strict clarify/abstain guardrails.",
         top_k=2,
         temperature=0.0,
         max_tokens=450,
@@ -63,3 +82,10 @@ TARGET_CONFIGS: dict[str, TargetConfig] = {
         system_prompt=CANDIDATE_PROMPT,
     ),
 }
+
+ABLATION_VERSIONS: list[str] = [
+    "v1_baseline",
+    "v2a_depth_only",
+    "v2b_prompt_only",
+    "v2_candidate",
+]
