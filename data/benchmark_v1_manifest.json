@@ -1,0 +1,99 @@
+{
+  "dataset_version": "benchmark_v1",
+  "status": "FROZEN_BEFORE_SCORING",
+  "frozen_at_utc": "2026-12-14T08:32:46.131085+00:00",
+  "approved_by": "Md Ashraf",
+  "dataset_path": "data/benchmark_v1.jsonl",
+  "bytes": 48637,
+  "line_ending_policy": "lf",
+  "dataset_lf_sha256": "8a3eed955cb54f51c664f9b4d7f35a0df2d461f0fef28e5482009b1a737c4f90",
+  "dataset_raw_sha256": "8a3eed955cb54f51c664f9b4d7f35a0df2d461f0fef28e5482009b1a737c4f90",
+  "raw_matches_lf": true,
+  "case_counts": {
+    "total_cases": 80,
+    "by_expected_behavior": {
+      "abstain": 20,
+      "answer": 40,
+      "clarify": 20
+    },
+    "by_topic": {
+      "issues": 40,
+      "projects": 40
+    }
+  },
+  "boundary_policy": {
+    "policy_name": "held_out_only",
+    "requested_split": "held_out",
+    "allowed_splits": [
+      "held_out"
+    ],
+    "reserved_splits": [
+      "pilot"
+    ],
+    "allowed_topics": [
+      "issues",
+      "projects"
+    ],
+    "reserved_topics": [
+      "branches",
+      "forks",
+      "github_basics",
+      "pull_requests"
+    ],
+    "allowed_passage_count": 56,
+    "reserved_passage_count": 32,
+    "allowed_passage_id_range": {
+      "first": "p033",
+      "last": "p088"
+    },
+    "reserved_passage_id_range": {
+      "first": "p001",
+      "last": "p032"
+    },
+    "corpus_fingerprint": {
+      "corpus_version": "corpus_v1",
+      "line_ending_policy": "lf",
+      "corpus_lf_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "corpus_raw_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "raw_matches_lf": true,
+      "active_index_sha256": "31a3019b8f6deb930c9cf3c6050813bcb9e0b4b6cd6a71238ab283d2ade17047",
+      "manifest_passages_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "manifest_hash_matches_lf": true,
+      "manifest_hash_matches_raw": true,
+      "total_corpus_passages": 88,
+      "allowed_passage_count": 56,
+      "reserved_passage_count": 32
+    },
+    "validation_passed": true,
+    "violation_count": 0
+  },
+  "rubric_frozen_before_scoring": {
+    "rubric_version": "rubric_v2",
+    "guide_path": "docs/milestone_02/rubric_v2_and_reviewer_guide.md",
+    "guide_sha256": "1f0d8d26828a33524676011f7406ef574f226e3475bc68d928527edab459a5aa"
+  },
+  "overlap_verification": {
+    "compared_against": "data/pilot_v1.jsonl",
+    "pilot_sha256": "31a8231132a297d3d971662d75ed8a0a005f0edb7c13e9485594880e7c0af655",
+    "exact_matches_vs_pilot": 0,
+    "exact_matches_internal": 0,
+    "max_unigram_jaccard_vs_pilot": 0.2778,
+    "max_bigram_jaccard_vs_pilot": 0.0667,
+    "max_unigram_jaccard_internal": 0.375,
+    "max_bigram_jaccard_internal": 0.1,
+    "topic_and_passage_overlap": 0
+  },
+  "audit_sheet": {
+    "path": "docs/milestone_02/benchmark_v1_audit.md",
+    "sha256": "5a5b40b090f8a884a5ea56473dadfcb16261db4ec66b9ed15f88524eacb8da6f"
+  },
+  "pre_scoring_attestation": {
+    "benchmark_runs_present_at_freeze": [],
+    "existing_runs_at_freeze": [
+      "pilot_boundary_dryrun",
+      "pilot_live_v1",
+      "pilot_live_v2"
+    ],
+    "statement": "benchmark_v1.jsonl and its ground-truth labels were frozen prior to running any target or judge model on the held-out benchmark."
+  }
+}
