@@ -1,4 +1,4 @@
-"""Export TrustLens Milestone 01 Submission Markdown to a clean, styled PDF.
+"""Export TrustLens Submission Markdown to a clean, styled PDF.
 
 Uses pure Python Markdown -> styled HTML conversion + headless Chrome/Edge
 (--print-to-pdf) for crisp typography, clean tables, and clickable links.
@@ -6,6 +6,7 @@ Uses pure Python Markdown -> styled HTML conversion + headless Chrome/Edge
 
 from __future__ import annotations
 
+import argparse
 import html
 import re
 import subprocess
@@ -90,6 +91,17 @@ code {
   padding: 1px 4px;
   border-radius: 3px;
   overflow-wrap: break-word;
+}
+pre {
+  font-family: "Cascadia Code", Consolas, "Courier New", monospace;
+  font-size: 7.9pt;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 8px 10px;
+  border-radius: 5px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 6px 0 9px 0;
 }
 th code {
   background: rgba(255, 255, 255, 0.16);
@@ -188,7 +200,12 @@ def render_inline(text: str) -> str:
     return text
 
 
-def markdown_to_html(md_text: str) -> str:
+def markdown_to_html(
+    md_text: str,
+    *,
+    doc_title: str = "TrustLens — Milestone 01 Submission",
+    footer_label: str = "TrustLens V1 · Milestone 01 Progress Submission · Md Ashraf",
+) -> str:
     lines = md_text.replace("\r\n", "\n").split("\n")
     out: list[str] = []
     i = 0
@@ -255,6 +272,19 @@ def markdown_to_html(md_text: str) -> str:
             close_lists()
             out.append(f"<h3>{render_inline(stripped[4:].strip())}</h3>")
             i += 1
+            continue
+
+        # Fenced code block
+        if stripped.startswith("```"):
+            close_lists()
+            i += 1
+            code_lines: list[str] = []
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                code_lines.append(lines[i])
+                i += 1
+            if i < len(lines):
+                i += 1
+            out.append(f"<pre>{html.escape(chr(10).join(code_lines))}</pre>")
             continue
 
         # Blockquote
@@ -339,9 +369,9 @@ def markdown_to_html(md_text: str) -> str:
     body = "\n".join(out)
     return (
         "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>"
-        "<title>TrustLens — Milestone 01 Submission</title>"
+        f"<title>{html.escape(doc_title)}</title>"
         f"<style>{CSS}</style></head><body>{body}"
-        '<div class="footer-note">TrustLens V1 · Milestone 01 Progress Submission · Md Ashraf · '
+        f'<div class="footer-note">{html.escape(footer_label)} · '
         '<a href="https://github.com/mdashraf4537/TrustLens">github.com/mdashraf4537/TrustLens</a></div>'
         "</body></html>"
     )
@@ -355,8 +385,22 @@ def find_browser() -> Path:
 
 
 def main() -> None:
-    md_text = MD_PATH.read_text(encoding="utf-8")
-    html_doc = markdown_to_html(md_text)
+    parser = argparse.ArgumentParser(description="Export TrustLens submission Markdown to styled PDF.")
+    parser.add_argument("--md", type=Path, default=MD_PATH, help="Source Markdown file.")
+    parser.add_argument("--pdf", type=Path, default=PDF_PATH, help="Destination PDF file.")
+    parser.add_argument("--title", type=str, default="TrustLens — Milestone 01 Submission")
+    parser.add_argument(
+        "--footer",
+        type=str,
+        default="TrustLens V1 · Milestone 01 Progress Submission · Md Ashraf",
+    )
+    args = parser.parse_args()
+
+    md_path = args.md.resolve()
+    pdf_path = args.pdf.resolve()
+    pdf_path.parent.mkdir(parents=True, exist_ok=True)
+    md_text = md_path.read_text(encoding="utf-8")
+    html_doc = markdown_to_html(md_text, doc_title=args.title, footer_label=args.footer)
     browser = find_browser()
 
     with tempfile.TemporaryDirectory() as tmpdir:
@@ -368,12 +412,12 @@ def main() -> None:
             "--headless=new",
             "--disable-gpu",
             "--no-pdf-header-footer",
-            f"--print-to-pdf={PDF_PATH}",
+            f"--print-to-pdf={pdf_path}",
             html_path.as_uri(),
         ]
         subprocess.run(cmd, check=True)
 
-    print(f"Exported PDF -> {PDF_PATH} ({PDF_PATH.stat().st_size} bytes)")
+    print(f"Exported PDF -> {pdf_path} ({pdf_path.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":

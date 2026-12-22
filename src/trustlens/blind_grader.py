@@ -96,24 +96,51 @@ def select_stratified_slice(
         if len(abstain_cases) >= 3:
             chosen_pairs.append((abstain_cases[2], v2))
     else:
-        # Proportional stratification (~50% answer, ~25% clarify, ~25% abstain) balanced across v1/v2.
+        # Interleave cases round-robin by topic so held-out slices stay balanced
+        # across all topics (e.g., issues AND projects), versions, and behaviors.
+        topic_by_case = {r["case_id"]: r.get("topic", "unknown") for r in completed}
+
+        def _interleave_by_topic(case_ids: list[str], prioritize_diff: bool = False) -> list[str]:
+            buckets: dict[str, list[str]] = {}
+            for cid in case_ids:
+                buckets.setdefault(topic_by_case[cid], []).append(cid)
+            for t in buckets:
+                if prioritize_diff:
+                    buckets[t].sort(key=lambda cid: (-_is_det_diff(cid), cid))
+                else:
+                    buckets[t].sort()
+            ordered: list[str] = []
+            topics = sorted(buckets)
+            idx = 0
+            while any(idx < len(buckets[t]) for t in topics):
+                for t in topics:
+                    if idx < len(buckets[t]):
+                        ordered.append(buckets[t][idx])
+                idx += 1
+            return ordered
+
+        bal_answers = _interleave_by_topic(answer_cases, prioritize_diff=True)
+        bal_clarify = _interleave_by_topic(clarify_cases)
+        bal_abstain = _interleave_by_topic(abstain_cases)
+
+        # Proportional stratification (~50% answer, ~25% clarify, ~25% abstain) balanced across v1/v2 & topics.
         n_ans_pairs = max(1, round(slice_size * 0.50 / 2))
         n_cla_pairs = max(1, round(slice_size * 0.25 / 2))
         n_abs_pairs = max(1, (slice_size - 2 * n_ans_pairs - 2 * n_cla_pairs) // 2)
 
-        for cid in prioritized_answers[:n_ans_pairs]:
+        for cid in bal_answers[:n_ans_pairs]:
             chosen_pairs.extend([(cid, v1), (cid, v2)])
-        for cid in clarify_cases[:n_cla_pairs]:
+        for cid in bal_clarify[:n_cla_pairs]:
             chosen_pairs.extend([(cid, v1), (cid, v2)])
-        for cid in abstain_cases[:n_abs_pairs]:
+        for cid in bal_abstain[:n_abs_pairs]:
             chosen_pairs.extend([(cid, v1), (cid, v2)])
 
         # Fill any remainder up to slice_size cleanly without duplicates.
         chosen_set = set(chosen_pairs)
         fallback_pool = (
-            [(cid, v) for cid in prioritized_answers for v in (v1, v2)]
-            + [(cid, v) for cid in clarify_cases for v in (v1, v2)]
-            + [(cid, v) for cid in abstain_cases for v in (v1, v2)]
+            [(cid, v) for cid in bal_answers for v in (v1, v2)]
+            + [(cid, v) for cid in bal_clarify for v in (v1, v2)]
+            + [(cid, v) for cid in bal_abstain for v in (v1, v2)]
         )
         for pair in fallback_pool:
             if len(chosen_pairs) >= slice_size:

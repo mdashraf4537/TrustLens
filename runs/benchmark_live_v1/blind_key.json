@@ -1,0 +1,248 @@
+{
+  "run_id": "benchmark_live_v1",
+  "run_dir": "runs\\benchmark_live_v1",
+  "seed": 42,
+  "slice_size": 30,
+  "items": [
+    {
+      "blind_id": "blind_01",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_061",
+      "target_version": "v2_candidate",
+      "expected_behavior": "clarify",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_02",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_041",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_03",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_054",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_04",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_071",
+      "target_version": "v1_baseline",
+      "expected_behavior": "abstain",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_05",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_062",
+      "target_version": "v1_baseline",
+      "expected_behavior": "clarify",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_06",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_044",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_07",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_005",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_08",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_002",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_09",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_054",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_10",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_041",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_11",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_001",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_12",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_031",
+      "target_version": "v2_candidate",
+      "expected_behavior": "abstain",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_13",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_032",
+      "target_version": "v2_candidate",
+      "expected_behavior": "abstain",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_14",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_022",
+      "target_version": "v2_candidate",
+      "expected_behavior": "clarify",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_15",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_021",
+      "target_version": "v1_baseline",
+      "expected_behavior": "clarify",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_16",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_071",
+      "target_version": "v2_candidate",
+      "expected_behavior": "abstain",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_17",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_003",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_18",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_002",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_19",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_061",
+      "target_version": "v1_baseline",
+      "expected_behavior": "clarify",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_20",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_043",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_21",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_021",
+      "target_version": "v2_candidate",
+      "expected_behavior": "clarify",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_22",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_032",
+      "target_version": "v1_baseline",
+      "expected_behavior": "abstain",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_23",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_005",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_24",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_031",
+      "target_version": "v1_baseline",
+      "expected_behavior": "abstain",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_25",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_044",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_26",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_001",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_27",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_062",
+      "target_version": "v2_candidate",
+      "expected_behavior": "clarify",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_28",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_003",
+      "target_version": "v1_baseline",
+      "expected_behavior": "answer",
+      "topic": "issues"
+    },
+    {
+      "blind_id": "blind_29",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_043",
+      "target_version": "v2_candidate",
+      "expected_behavior": "answer",
+      "topic": "projects"
+    },
+    {
+      "blind_id": "blind_30",
+      "run_id": "benchmark_live_v1",
+      "case_id": "bench_022",
+      "target_version": "v1_baseline",
+      "expected_behavior": "clarify",
+      "topic": "issues"
+    }
+  ]
+}

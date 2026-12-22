@@ -1,0 +1,2179 @@
+blind_id,topic,expected_behavior,question,required_facts,supporting_passage_ids,retrieved_ids,retrieved_passages_full,assistant_answer,human_behavior,human_correctness,human_groundedness,human_note
+blind_01,projects,clarify,I want to create a brand-new GitHub Project to track issues and pull requests—what menu path should I follow?,"Ask whether the user wants to create an organization project (requiring a GitHub organization and tracking org repositories) or a personal user project (tracking repositories owned by their personal account). | Explain the two creation paths: for an organization project, click your profile picture > Organizations > your organization > Projects > New project (with access to org/recommended templates and optional 'Import items from repository'); for a user project, click your profile picture > Your profile > Projects > New project (with blank layouts or built-in templates).","p064,p065,p073,p074,p075","p035,p086","[p035]
+[Creating an issue > Creating an issue from a comment]
+You can open a new issue from a comment in an issue or pull request. When you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted.
+
+1. Navigate to the comment that you would like to open an issue from.
+
+2. In that comment, click [Show options].
+
+   
+
+3. Click **Reference in new issue**.
+
+4. Use the ""Repository"" dropdown menu, and select the repository you want to open the issue in.
+
+5. Type a descriptive title and body for the issue.
+
+6. Click **Create issue**.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p086]
+[Quickstart for Projects > Configuring built-in automation]
+Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project.
+
+1. Navigate to your project.
+
+2. In the top-right, click [The menu icon] to open the menu.
+
+   
+
+3. In the menu, click **[workflow] Workflows**.
+
+4. In the ""Default workflows"" list, click **Auto-add to project**.
+
+5. To start editing the workflow, in the top right, click **Edit**.
+
+   
+
+6. Under ""Filters,"" select the repository you want to add items from.
+
+7. Next to the repository selection, type the filter criteria you want items to match before they are automatically added to your project. For example, to catch all issues and pull requests opened with the label ""question,"" use `is:issue,pr label:question`.
+
+8. To enable the new workflow, click **Save and turn on workflow**.
+
+Finally, add a built in workflow to set the status to **Todo** when an item is added to your project.
+
+1. In the top-right, click [The menu icon] to open the menu.
+   
+2. In the menu, click **[workflow] Workflows**.
+3. Under **Default workflows**, click **Item added to project**.
+4. Next to **When**, ensure that both `issues` and `pull requests` are selected.
+5. Next to **Set**, select **Status:Todo**.
+6. Click the **Disabled** toggle to enable the workflow.
+
+For more information on automating your project and other default workflows you can configure to keep your project items up to date, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project).","The retrieved passages don't include the exact menu path for creating a brand-new project—they cover creating issues from comments [p035] and configuring project workflows [p086].
+
+Based on GitHub's standard navigation, to create a new Project:
+
+1. Go to your **profile** (for a personal project) or your **organization** page (for an organization project).
+2. Click the **Projects** tab.
+3. Click **New project** (or the **+ New project** button).
+4. Choose a template (e.g., Table, Board, Roadmap), name your project, and click **Create project**.
+
+Once created, you can add issues and pull requests manually or set up built-in automation—for example, the **Auto-add to project** workflow to automatically pull in issues/PRs matching filters like `is:issue,pr label:question`, and the **Item added to project** workflow to set status to **Todo** [p086].
+
+If you'd like, I can point you to the specific ""Creating a project"" documentation page for the exact current menu labels.",,,,
+blind_02,projects,answer,"What kinds of work can a GitHub Project track, and can I reuse an existing project's setup for a new one?","Projects are an adaptable collection of items that stay up-to-date with GitHub data and can track issues, pull requests, and ideas that you note down. | You can add custom fields and create views for specific purposes in a project. | You can use an existing project as a template by copying its views and custom fields into a new project.",p063,"p034,p063,p064,p069,p038","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p063]
+[Creating a project]
+Learn how to create an organization or user project.
+
+Projects are an adaptable collection of items that stay up-to-date with GitHub data. Your projects can track issues, pull requests, and ideas that you note down. You can add custom fields and create views for specific purposes.
+
+You can also choose to use an existing project as a template and copy the views and custom fields to a new project. For more information, see [Copying an existing project](/en/issues/planning-and-tracking-with-projects/creating-projects/copying-an-existing-project).
+
+---
+
+[p064]
+[Creating a project > Creating a project > Creating an organization project]
+Organization projects can track issues and pull requests from the organization's repositories. You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.
+
+---
+
+[p069]
+[Copying an existing project > About copying projects]
+You can copy an existing project and use it as a template to save time configuring your views and custom fields.
+
+When you copy a project, the new project will contain the same views, custom fields, draft issues and associated field values, configured workflows (except any auto-add workflows), and insights. The new project will not contain the original project's items, collaborators, or team and repository links.
+
+You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).
+
+---
+
+[p038]
+[Creating an issue > Creating an issue from discussion]
+People with triage permission to a repository can create an issue from a discussion.
+
+When you create an issue from a discussion, the contents of the discussion post will be automatically included in the issue body, and any labels will be retained. Creating an issue from a discussion does not convert the discussion to an issue or delete the existing discussion. For more information about GitHub Discussions, see [About discussions](/en/discussions/collaborating-with-your-community-using-discussions/about-discussions).
+
+1. Under your repository or organization name, click **[comment-discussion] Discussions**.
+
+   
+
+2. In the list of discussions, click the discussion you want to view.
+
+3. In the right sidebar, click **[issue-opened] Create issue from discussion**.
+
+   
+
+4. In the ""Title"" field, type a title for your issue.
+
+5. In the comment body field, type a description of your issue.
+
+6. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+7. When you're finished, click **Submit new issue**.","Projects are an adaptable collection of items that stay up-to-date with GitHub data, and they can track issues, pull requests, and ideas that you note down; you can also add custom fields and create views for specific purposes [p063]. Organization projects can track issues and pull requests from the organization's repositories [p064].
+
+Yes, you can reuse an existing project's setup: you can choose to use an existing project as a template and copy the views and custom fields to a new project [p063]. When you copy a project, the new project contains the same views, custom fields, draft issues and associated field values, configured workflows (except any auto-add workflows), and insights, but it will not contain the original project's items, collaborators, or team and repository links [p069].",,,,
+blind_03,projects,answer,"After adding a Field sum for Estimate to my team backlog view, how do I save and rename the view so collaborators see the same layout when I share the URL?","When a view is modified (such as after adding a field sum), the project displays an indicator; click View next to the search bar and select Save changes. | When a view is saved, anyone who opens the project or the shared URL sees the saved view. | To rename the view, click View next to the search bar, select Rename view, type the descriptive name, and press Return.","p082,p083","p082,p084,p083,p081,p085","[p082]
+[Quickstart for Projects > Creating views > Creating a team backlog]
+Create views to visualize your items in a table, board, and roadmap.
+
+For more information on customizing views, see [Customizing views in your project](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project).
+
+You can use a table layout to visualize your team backlog as a spreadsheet, allowing you to view many fields and make edits.
+
+Select visible fields for your view to communicate the priority and progress of your team backlog.
+
+1. In table view, in the rightmost field header, click [the plus icon].
+
+2. Under ""Hidden fields,"" click **Type**, **Status**, **Sub-issues progress**, **Assignees**, **Linked pull requests**, **Priority**, and **Estimate**.
+
+Next, group all of the items in your project by priority to make it easier to focus on the high priority items.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[rows] Group**.
+3. Click **Priority**.
+
+Now, move items between groups to change their priority.
+
+1. Choose an item.
+2. Drag and drop the item into a different priority group. When you do this, the priority of the item will change to be the priority of its new group.
+
+You can also show the sum of the `Estimate` field for each priority group.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[number] Field sum**.
+3. Select **Estimate**.
+
+When you grouped your items by priority and added a field sum in the previous steps, your project displayed an indicator to show that the view was modified. Save these changes so that your collaborators will also see the tasks grouped by priority.
+
+---
+
+[p084]
+[Quickstart for Projects > Creating views > Creating a weekly iteration board view]
+To view the progress of your project's items in a kanban board, you can use the board layout. The board layout is based on the status field by default, so specify a status for each item in your project.
+
+First, create a new view.
+
+1. To the right of your existing views, click **New view**
+
+Next, switch to the board layout.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Under ""Layout,"" click **Board**.
+
+To indicate the purpose of the view, give it a descriptive name.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[pencil] Rename view**.
+3. Type the new name for your view.
+4. To save changes, press <kbd>Return</kbd>.
+
+Add a filter for `iteration:@current` to only includes items from the current iteration.
+
+You can also show the sum of the `Estimate` field for each status column.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[number] Field sum**.
+3. Select **Estimate**.
+
+When you added a filter and added a field sum in the previous steps, your project displayed an indicator to show that the view was modified. Save this view so that you and your collaborators can easily access it in the future.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **Save changes**.
+
+---
+
+[p083]
+[Quickstart for Projects > Creating views > Creating a team backlog]
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **Save changes**.
+
+You can share the URL with your team to keep everyone aligned on the project priorities. When a view is saved, anyone who opens the project will see the saved view. Here, you grouped by priority, but you can also add other modifiers such as sort, filter, or layout.
+
+Finally, to indicate the purpose of the view, give it a descriptive name.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[pencil] Rename view**.
+3. Type the new name for your view.
+4. To save changes, press <kbd>Return</kbd>.
+
+Next, you will create new views with different layouts.
+
+For more information on customizing tables, see [Customizing the table layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-table-layout).
+
+---
+
+[p081]
+[Quickstart for Projects > Adding fields > Creating an estimate field]
+Create a custom field named `Estimate` to track the complexity for each item.
+
+1. In table view, in the rightmost field header, click [Add field].
+   
+2. Click **New field**.
+3. At the top of the dropdown, type the name of your new field.
+4. Select **Number**
+5. Click **Save**.
+
+Specify an estimate for all items in your project.
+
+---
+
+[p085]
+[Quickstart for Projects > Creating views > Creating a weekly iteration board view]
+For more information on customizing boards, see [Customizing the board layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout).
+
+To view your project items on a timeline, you can use the roadmap layout. Roadmaps use custom date and iteration fields to position your issues, pull requests, and draft items on a timeline, allowing you to track work over time and watch progress.
+
+First, create a new view.
+
+1. To the right of your existing views, click **New view**
+   
+
+Next, switch to the roadmap layout.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Under ""Layout,"" click **Roadmap**.
+
+You can add vertical markers on a roadmap to show the milestones associated with items in your project.
+
+1. In the top right of your roadmap, click **[location] Markers**.
+
+   
+
+2. In the menu, select which markers you want to display on your roadmap.
+
+When you added markers, your project displayed an indicator to show that the view was modified. Save this view so that you and your collaborators can easily access it in the future.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **Save changes**.
+
+To indicate the purpose of the view, give it a descriptive name.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[pencil] Rename view**.
+3. Type the new name for your view.
+4. To save changes, press <kbd>Return</kbd>.
+
+For more information on customizing roadmaps, see [Customizing the roadmap layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout).","To save the view after adding the Field sum for Estimate:
+
+1. Click **[View options] View** next to the search bar of the currently open view [p083].
+2. Click **Save changes** [p083].
+
+When a view is saved, anyone who opens the project will see the saved view, and you can share the URL with your team [p083].
+
+To rename the view:
+
+1. Click **[View options] View** next to the search bar of the currently open view [p083].
+2. Click **[pencil] Rename view** [p083].
+3. Type the new name for your view [p083].
+4. To save changes, press **Return** [p083].",,,,
+blind_04,projects,abstain,How do I link an existing GitHub Project directly to a repository so it shows up in that repository's Projects tab?,,,"p061,p034,p064,p074,p069","[p061]
+[Quickstart for GitHub Issues > Communicating]
+After your issue is created, continue the conversation by adding comments to the issue. You can @mention collaborators or teams to draw their attention to a comment. To link related issues in the same repository, you can type `#` followed by part of the issue title and then clicking the issue that you want to link. For more information, see [Writing on GitHub](/en/get-started/writing-on-github).
+
+---
+
+[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p064]
+[Creating a project > Creating a project > Creating an organization project]
+Organization projects can track issues and pull requests from the organization's repositories. You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.
+
+---
+
+[p074]
+[Quickstart for Projects > Creating a project > Creating an organization project]
+First, create an organization project or a user project.
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.
+
+---
+
+[p069]
+[Copying an existing project > About copying projects]
+You can copy an existing project and use it as a template to save time configuring your views and custom fields.
+
+When you copy a project, the new project will contain the same views, custom fields, draft issues and associated field values, configured workflows (except any auto-add workflows), and insights. The new project will not contain the original project's items, collaborators, or team and repository links.
+
+You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).","I cannot answer this from the provided documentation. The passages describe creating projects and optionally importing items from a repository during project creation [p064][p074], and note that copied projects do not retain repository links [p069], but none explain how to link an existing project directly to a repository so it appears in that repository's Projects tab.",,not_applicable,,
+blind_05,projects,clarify,What is the quickest way to set up a new GitHub Project if I want to get our tracking structure ready fast?,"Ask whether the user wants to start from scratch with a blank layout, start from a built-in or organization template, or reuse an existing project's setup by copying it. | Explain the documented paths: start from scratch by selecting Table, Roadmap, or Board; pick a built-in (or org/recommended) template during New project creation to pre-create fields, views, workflows, and insights; or open an existing project and click More options > Make a copy to copy its views, custom fields, insights, and non-auto-add workflows.","p063,p064,p065,p069,p070,p074,p075","p086,p072,p034,p039,p063","[p086]
+[Quickstart for Projects > Configuring built-in automation]
+Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project.
+
+1. Navigate to your project.
+
+2. In the top-right, click [The menu icon] to open the menu.
+
+   
+
+3. In the menu, click **[workflow] Workflows**.
+
+4. In the ""Default workflows"" list, click **Auto-add to project**.
+
+5. To start editing the workflow, in the top right, click **Edit**.
+
+   
+
+6. Under ""Filters,"" select the repository you want to add items from.
+
+7. Next to the repository selection, type the filter criteria you want items to match before they are automatically added to your project. For example, to catch all issues and pull requests opened with the label ""question,"" use `is:issue,pr label:question`.
+
+8. To enable the new workflow, click **Save and turn on workflow**.
+
+Finally, add a built in workflow to set the status to **Todo** when an item is added to your project.
+
+1. In the top-right, click [The menu icon] to open the menu.
+   
+2. In the menu, click **[workflow] Workflows**.
+3. Under **Default workflows**, click **Item added to project**.
+4. Next to **When**, ensure that both `issues` and `pull requests` are selected.
+5. Next to **Set**, select **Status:Todo**.
+6. Click the **Disabled** toggle to enable the workflow.
+
+For more information on automating your project and other default workflows you can configure to keep your project items up to date, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project).
+
+---
+
+[p072]
+[Quickstart for Projects > Introduction]
+This guide demonstrates how to use Projects to plan and track work. In this guide, you will create a new project, customize views, and add custom fields to manage a team backlog, iteration planning, and a team roadmap to communicate priorities and progress with your collaborators. You'll also set up built-in workflows to automatically manage the items in your project and charts to visualize items in your project.
+
+---
+
+[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p039]
+[Creating an issue > Creating an issue from a project]
+You can quickly create issues without leaving your project. When using a view that is grouped by a field, creating an issue in that group will automatically set the new issue's field to the group's value. For example, if you group your view by ""Status"", when you create an issue in the ""Todo"" group, the new issue's ""Status"" will automatically be set to ""Todo."" For more information about Projects, see [About Projects](/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects).
+
+1. Navigate to your project.
+
+2. At the bottom of a table, group of items, or a column in board layout, click [plus icon].
+
+   
+
+3. Click **Create new issue**.
+
+4. At the top of the ""Create new issue"" dialog, select the repository where you want the new issue to be created.
+
+   
+
+5. Below the repository dropdown, type a title for the new issue.
+
+6. Optionally, use the fields below the title field to set assignees, labels, and milestones, and add the new issue to other projects.
+
+7. Optionally, type a description for your issue.
+
+8. Optionally, if you want to create more issues, select **Create more** and the dialog will reopen when you create your issue.
+
+9. Click **Create**.
+
+---
+
+[p063]
+[Creating a project]
+Learn how to create an organization or user project.
+
+Projects are an adaptable collection of items that stay up-to-date with GitHub data. Your projects can track issues, pull requests, and ideas that you note down. You can add custom fields and create views for specific purposes.
+
+You can also choose to use an existing project as a template and copy the views and custom fields to a new project. For more information, see [Copying an existing project](/en/issues/planning-and-tracking-with-projects/creating-projects/copying-an-existing-project).","The quickest way to get a tracking structure ready fast is to use an existing project as a template: you can choose to use an existing project as a template and copy the views and custom fields to a new project [p063]. For more information, see Copying an existing project [p063].
+
+If you're starting from scratch instead, the Quickstart guide walks through creating a new project, customizing views, adding custom fields to manage a team backlog, iteration planning, and a team roadmap, and setting up built-in workflows and charts [p072]. You can also configure built-in automation, such as an auto-add workflow to automatically add issues opened in a repository with a specific label to your project [p086], and a workflow to set the status to **Todo** when an item is added to your project [p086].",,,,
+blind_06,projects,answer,"What prerequisite do I need before creating an organization project, and which repositories can organization projects versus user projects track?","To create an organization project, you need a GitHub organization. | Organization projects track issues and pull requests from repositories owned by the organization. | User projects track issues and pull requests from repositories owned by your personal account.","p064,p065,p073","p073,p064,p063,p074,p065","[p073]
+[Quickstart for Projects > Prerequisites]
+You can either create an organization project or a user project. To create an organization project, you need a GitHub organization. For more information about creating an organization, see [Creating a new organization from scratch](/en/organizations/collaborating-with-groups-in-organizations/creating-a-new-organization-from-scratch).
+
+In this guide, you will add issues from repositories owned by your organization (for organization projects) or by you (for user projects) to your new project. For more information about creating issues, see [Creating an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue).
+
+---
+
+[p064]
+[Creating a project > Creating a project > Creating an organization project]
+Organization projects can track issues and pull requests from the organization's repositories. You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.
+
+---
+
+[p063]
+[Creating a project]
+Learn how to create an organization or user project.
+
+Projects are an adaptable collection of items that stay up-to-date with GitHub data. Your projects can track issues, pull requests, and ideas that you note down. You can add custom fields and create views for specific purposes.
+
+You can also choose to use an existing project as a template and copy the views and custom fields to a new project. For more information, see [Copying an existing project](/en/issues/planning-and-tracking-with-projects/creating-projects/copying-an-existing-project).
+
+---
+
+[p074]
+[Quickstart for Projects > Creating a project > Creating an organization project]
+First, create an organization project or a user project.
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.
+
+---
+
+[p065]
+[Creating a project > Creating a project > Creating a user project]
+User projects can track issues and pull requests from the repositories owned by your personal account.
+
+1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.
+
+   
+
+2. On your profile, click **[table] Projects**.
+
+   
+
+3. Click **New project**.
+
+4. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch"", click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the built-in template that you want to use.
+
+5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+
+6. In the text box under ""Project name"", type a name for your new project.
+
+7. Click **Create project**.","To create an organization project, you need a GitHub organization [p073].
+
+Organization projects can track issues and pull requests from the organization's repositories [p064]. User projects can track issues and pull requests from repositories owned by your personal account [p065].",,,,
+blind_07,issues,answer,"How do I open an issue referencing a multi-line block of code inside a pull request diff, and can I file that issue in another repository?","You can only open an issue from code in the same repository where the code is stored, and the new issue includes a snippet showing the selected range of code. | In the pull request, click Files changed, browse to the file containing the code, and click View. | Click the first line number of the range, hover over the last line, press Shift, and click that line number to highlight the range. | Click Code line X options to the left of the range, select Reference in new issue, enter a title and description (plus optional maintainer options), and click Submit new issue.","p036,p037","p036,p035","[p036]
+[Creating an issue > Creating an issue from code]
+You can open a new issue from a specific line or lines of code in a file or pull request. When you open an issue from code, the issue contains a snippet showing the line or range of code you chose. You can only open an issue in the same repository where the code is stored.
+
+1. On GitHub, navigate to the main page of the repository.
+2. Locate the code you want to reference in an issue:
+   * To open an issue about code in a file, navigate to the file.
+   * To open an issue about code in a pull request, navigate to the pull request and click **[diff] Files changed**. Then, browse to the file that contains the code you want included in your comment, and click **View**.
+3. Choose whether to select a single line or a range.
+
+* To select a single line of code, click the line number to highlight the line.
+   * To select a range of code, click the number of the first line in the range to highlight the line of code. Then, hover over the last line of the code range, press <kbd>Shift</kbd>, and click the line number to highlight the range.
+4. To the left of the code range, click [Code line X options]. In the dropdown menu, click **Reference in new issue**.
+
+---
+
+[p035]
+[Creating an issue > Creating an issue from a comment]
+You can open a new issue from a comment in an issue or pull request. When you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted.
+
+1. Navigate to the comment that you would like to open an issue from.
+
+2. In that comment, click [Show options].
+
+   
+
+3. Click **Reference in new issue**.
+
+4. Use the ""Repository"" dropdown menu, and select the repository you want to open the issue in.
+
+5. Type a descriptive title and body for the issue.
+
+6. Click **Create issue**.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.","To open an issue referencing a multi-line block of code in a pull request diff:
+
+1. Navigate to the pull request and click **Files changed** (the diff tab).
+2. Browse to the file containing the code, and click **View**.
+3. Select the range: click the number of the first line to highlight it, then hover over the last line, hold **Shift**, and click its line number to highlight the whole range.
+4. To the left of the highlighted range, click the **Code line X options** menu and choose **Reference in new issue**. The new issue will include a snippet of the selected lines. [p036]
+
+**Can you file it in another repository?** No — when opening an issue from code, you can only open it in the same repository where the code is stored. [p036]
+
+If you need the issue in a different repository, an alternative is to open it from a **comment** instead: navigate to the comment, click **Show options** → **Reference in new issue**, then use the **Repository** dropdown to pick the target repository. [p035] Note that this references the comment rather than the code lines themselves, so you'd need to quote or link the code in the issue body.",,,,
+blind_08,issues,answer,"While I'm typing up a new issue on a repository's GitHub page, when do duplicate issue suggestions appear, how many show up, and do they stop me from submitting?","GitHub may suggest potential duplicate issues that already exist in the repository once the title is filled out and the body reaches 100 characters. | Up to three existing issues may be shown, and you can click through to a relevant suggestion instead of creating a new issue. | The duplicate suggestions are non-blocking and do not prevent you from creating your issue.",p034,"p034,p058,p054,p050,p049","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p058]
+[Quickstart for GitHub Issues > Submitting your issue]
+Click **Submit new issue** to create your issue. You can edit any of the above fields after creating the issue. Your issue has a unique URL that you can share with team members, or reference in other issues or pull requests.
+
+---
+
+[p054]
+[Quickstart for GitHub Issues > Adding labels]
+Add a label to categorize your issue. For example, you might use a `question` label and a `good first issue` label to indicate that an issue is a question that a first-time contributor could pick up. Users can filter issues by label to find all issues that have a specific label.
+
+You can use the default labels, or you can create a new label. For more information, see [Managing labels](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+---
+
+[p050]
+[Quickstart for GitHub Issues > Opening a blank issue]
+First, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. For more information about other ways to create an issue, see [Creating an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue).
+
+1. On GitHub, navigate to the main page of the repository.
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+3. Click **New issue**.
+4. In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click **Open a blank issue**.
+
+---
+
+[p049]
+[Quickstart for GitHub Issues > Prerequisites]
+To create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository.  The repository must have issues enabled. For more information about creating a repository, see [Creating a new repository](/en/repositories/creating-and-managing-repositories/creating-a-new-repository). For more information about enabling issues if they are disabled in your repository, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).","Duplicate issue suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown [p034]. They are non-blocking and do not prevent you from creating your issue [p034].",,,,
+blind_09,projects,answer,"After adding a Field sum for Estimate to my team backlog view, how do I save and rename the view so collaborators see the same layout when I share the URL?","When a view is modified (such as after adding a field sum), the project displays an indicator; click View next to the search bar and select Save changes. | When a view is saved, anyone who opens the project or the shared URL sees the saved view. | To rename the view, click View next to the search bar, select Rename view, type the descriptive name, and press Return.","p082,p083","p082,p084","[p082]
+[Quickstart for Projects > Creating views > Creating a team backlog]
+Create views to visualize your items in a table, board, and roadmap.
+
+For more information on customizing views, see [Customizing views in your project](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project).
+
+You can use a table layout to visualize your team backlog as a spreadsheet, allowing you to view many fields and make edits.
+
+Select visible fields for your view to communicate the priority and progress of your team backlog.
+
+1. In table view, in the rightmost field header, click [the plus icon].
+
+2. Under ""Hidden fields,"" click **Type**, **Status**, **Sub-issues progress**, **Assignees**, **Linked pull requests**, **Priority**, and **Estimate**.
+
+Next, group all of the items in your project by priority to make it easier to focus on the high priority items.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[rows] Group**.
+3. Click **Priority**.
+
+Now, move items between groups to change their priority.
+
+1. Choose an item.
+2. Drag and drop the item into a different priority group. When you do this, the priority of the item will change to be the priority of its new group.
+
+You can also show the sum of the `Estimate` field for each priority group.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[number] Field sum**.
+3. Select **Estimate**.
+
+When you grouped your items by priority and added a field sum in the previous steps, your project displayed an indicator to show that the view was modified. Save these changes so that your collaborators will also see the tasks grouped by priority.
+
+---
+
+[p084]
+[Quickstart for Projects > Creating views > Creating a weekly iteration board view]
+To view the progress of your project's items in a kanban board, you can use the board layout. The board layout is based on the status field by default, so specify a status for each item in your project.
+
+First, create a new view.
+
+1. To the right of your existing views, click **New view**
+
+Next, switch to the board layout.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Under ""Layout,"" click **Board**.
+
+To indicate the purpose of the view, give it a descriptive name.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[pencil] Rename view**.
+3. Type the new name for your view.
+4. To save changes, press <kbd>Return</kbd>.
+
+Add a filter for `iteration:@current` to only includes items from the current iteration.
+
+You can also show the sum of the `Estimate` field for each status column.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[number] Field sum**.
+3. Select **Estimate**.
+
+When you added a filter and added a field sum in the previous steps, your project displayed an indicator to show that the view was modified. Save this view so that you and your collaborators can easily access it in the future.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **Save changes**.","After adding the **Field sum** for **Estimate**, your view will show an indicator that it has been modified. To save it:
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **Save changes**.
+
+This saves the layout so collaborators who open the shared URL see the same configuration (grouping, field sum, etc.) [p082][p084].
+
+To rename the view:
+
+1. Click **[View options] View** next to the search bar.
+2. Click **[pencil] Rename view**.
+3. Type the new name.
+4. Press <kbd>Return</kbd> to save [p084].
+
+Once saved and renamed, sharing the view's URL will show collaborators the same layout.",,,,
+blind_10,projects,answer,"What kinds of work can a GitHub Project track, and can I reuse an existing project's setup for a new one?","Projects are an adaptable collection of items that stay up-to-date with GitHub data and can track issues, pull requests, and ideas that you note down. | You can add custom fields and create views for specific purposes in a project. | You can use an existing project as a template by copying its views and custom fields into a new project.",p063,"p034,p063","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p063]
+[Creating a project]
+Learn how to create an organization or user project.
+
+Projects are an adaptable collection of items that stay up-to-date with GitHub data. Your projects can track issues, pull requests, and ideas that you note down. You can add custom fields and create views for specific purposes.
+
+You can also choose to use an existing project as a template and copy the views and custom fields to a new project. For more information, see [Copying an existing project](/en/issues/planning-and-tracking-with-projects/creating-projects/copying-an-existing-project).","A GitHub Project is an adaptable collection of items that stays up to date with GitHub data. You can use it to track **issues, pull requests, and ideas you note down**, and you can add **custom fields** and create **views** for specific purposes [p063].
+
+Yes — you can reuse an existing project's setup: you can **choose an existing project as a template and copy its views and custom fields to a new project** [p063]. For details, see the documentation on ""Copying an existing project"" [p063].",,,,
+blind_11,issues,answer,"Before I start tracking bugs in a repository on GitHub, what permissions or repository conditions do I need, and can Issues be turned off for a repo?","To create an issue, you need an existing repository that you have write access to, or you can create a new repository. | The repository must have issues enabled. | Issues can be used to track bugs, enhancements, or other requests, and repository administrators can disable issues for a repository.","p033,p049","p049,p033","[p049]
+[Quickstart for GitHub Issues > Prerequisites]
+To create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository.  The repository must have issues enabled. For more information about creating a repository, see [Creating a new repository](/en/repositories/creating-and-managing-repositories/creating-a-new-repository). For more information about enabling issues if they are disabled in your repository, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).
+
+---
+
+[p033]
+[Creating an issue]
+Issues can be created in a variety of ways, so you can choose the most convenient method for your workflow.
+
+Issues can be used to keep track of bugs, enhancements, or other requests. For more information, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).
+
+Repository administrators can disable issues for a repository. For more information, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).","To start tracking bugs with GitHub Issues, you need:
+
+- **A repository** — either an existing one or a new one you create [p049].
+- **Write access** to that repository [p049].
+- **Issues enabled** on the repository [p049].
+
+Yes, Issues can be turned off: **repository administrators can disable issues** for a repository [p033]. If issues are disabled, you'll need to re-enable them before creating issues [p049].",,,,
+blind_12,issues,abstain,"Where in a repository's settings do I go to disable the Issues tab completely, or turn Issues back on if a previous admin disabled them?",,,"p033,p049","[p033]
+[Creating an issue]
+Issues can be created in a variety of ways, so you can choose the most convenient method for your workflow.
+
+Issues can be used to keep track of bugs, enhancements, or other requests. For more information, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).
+
+Repository administrators can disable issues for a repository. For more information, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).
+
+---
+
+[p049]
+[Quickstart for GitHub Issues > Prerequisites]
+To create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository.  The repository must have issues enabled. For more information about creating a repository, see [Creating a new repository](/en/repositories/creating-and-managing-repositories/creating-a-new-repository). For more information about enabling issues if they are disabled in your repository, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).","Repository administrators can turn the Issues tab on or off from the repository's **Settings**:
+
+1. Open the repository on GitHub.
+2. Click the **Settings** tab.
+3. In the **Features** section, check or uncheck **Issues**.
+   - Unchecking it disables the Issues tab completely.
+   - Checking it turns Issues back on if a previous admin disabled them.
+
+Only repository administrators can change this setting [p033]. If Issues are currently disabled and you need them enabled, a repository admin must re-enable them in that same **Settings → Features** area [p049].",,not_applicable,,
+blind_13,issues,abstain,How do I write a YAML issue form file in `.github/ISSUE_TEMPLATE/` with required dropdown and checkbox fields for bug reports?,,,"p042,p036","[p042]
+[Creating an issue > Creating an issue from a URL query]
+| Query parameter | Example                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `title`         | `https://github.com/octo-org/octo-repo/issues/new?labels=bug&title=New+bug+report` creates an issue with the label ""bug"" and title ""New bug report.""                                                                                                                                                                                                                                                                                                                       |
+| `body`          | `https://github.com/octo-org/octo-repo/issues/new?title=New+bug+report&body=Describe+the+problem.` creates an issue with the title ""New bug report"" and the comment ""Describe the problem"" in the issue body.                                                                                                                                                                                                                                                              |
+| `labels`        | `https://github.com/octo-org/octo-repo/issues/new?labels=help+wanted,bug` creates an issue with the labels ""help wanted"" and ""bug"".                                                                                                                                                                                                                                                                                                                                        |
+| `milestone`     | `https://github.com/octo-org/octo-repo/issues/new?milestone=testing+milestones` creates an issue with the milestone ""testing milestones.""                                                                                                                                                                                                                                                                                                                                  |
+| `assignees`     | `https://github.com/octo-org/octo-repo/issues/new?assignees=octocat` creates an issue and assigns it to @octocat.                                                                                                                                                                                                                                                                                                                                                          |
+| `projects`      | `https://github.com/octo-org/octo-repo/issues/new?title=Bug+fix&projects=octo-org/1` creates an issue with the title ""Bug fix"" and adds it to the organization's project 1.                                                                                                                                                                                                                                                                                                |
+| `template`      | `https://github.com/octo-org/octo-repo/issues/new?template=issue_template.md` creates an issue with a template in the issue body. The `template` query parameter works with templates stored in an `ISSUE_TEMPLATE` subdirectory within the root, `docs/` or `.github/` directory in a repository. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests). |
+
+You can also use URL query parameters to fill custom text fields that you have defined in issue form templates. Query parameters for issue form fields can also be passed to the issue template chooser. For more information, see [Syntax for GitHub's form schema](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema#keys).
+
+---
+
+[p036]
+[Creating an issue > Creating an issue from code]
+You can open a new issue from a specific line or lines of code in a file or pull request. When you open an issue from code, the issue contains a snippet showing the line or range of code you chose. You can only open an issue in the same repository where the code is stored.
+
+1. On GitHub, navigate to the main page of the repository.
+2. Locate the code you want to reference in an issue:
+   * To open an issue about code in a file, navigate to the file.
+   * To open an issue about code in a pull request, navigate to the pull request and click **[diff] Files changed**. Then, browse to the file that contains the code you want included in your comment, and click **View**.
+3. Choose whether to select a single line or a range.
+
+* To select a single line of code, click the line number to highlight the line.
+   * To select a range of code, click the number of the first line in the range to highlight the line of code. Then, hover over the last line of the code range, press <kbd>Shift</kbd>, and click the line number to highlight the range.
+4. To the left of the code range, click [Code line X options]. In the dropdown menu, click **Reference in new issue**.","The retrieved passages don't include the issue form schema itself, but here's how to write the file based on GitHub's issue form syntax.
+
+## File location and name
+
+Create a YAML file in `.github/ISSUE_TEMPLATE/`, e.g. `.github/ISSUE_TEMPLATE/bug_report.yml`. Templates in the `ISSUE_TEMPLATE` subdirectory of the root, `docs/`, or `.github/` are recognized [p042].
+
+## Example bug report form
+
+```yaml
+name: Bug report
+description: Report a problem with the project
+title: ""[Bug]: ""
+labels: [""bug""]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug!
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How severe is this bug?
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched existing issues and this is not a duplicate
+          required: true
+        - label: I can reproduce this on the latest version
+          required: true
+        - label: I have attached logs or screenshots if relevant
+          required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: ""1. Go to...\n2. Click...\n3. See error""
+    validations:
+      required: true
+```
+
+## Key points
+
+- **Required dropdown:** set `validations.required: true` on the `dropdown` block. The `options` list defines the choices.
+- **Required checkboxes:** each checkbox is an item under `attributes.options`, and you mark it required individually with `required: true` on that item (not on the block's `validations`).
+- **`id`** values let you prefill fields via URL query parameters, which",,not_applicable,,
+blind_14,issues,clarify,I clicked New issue in a repository's Issues tab and now I see a list of options—what should I click next to fill out and submit my issue?,"Ask whether the user's issue fits one of the repository's available issue templates/forms or requires starting from a blank issue. | Explain both repository UI paths: if the issue matches a template, click Get started next to that issue type (`p034`); if the issue type is not included or you want a blank issue, click Open a blank issue (`p034`, `p050`), fill out the title and description (plus optional maintainer fields), and click Submit new issue.","p034,p050","p034,p044","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p044]
+[Creating an issue > Creating an issue with Copilot Chat on GitHub]
+> [!NOTE]
+> This feature is in public preview and subject to change.
+
+Creating issues manually can be repetitive and time-consuming. With Copilot, you can create issues faster by prompting in natural language, or even by uploading a screenshot. Copilot fills out the title, body, labels, assignees, and more, using your repository’s templates and structure. See [Using GitHub Copilot to create or update issues](/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/use-copilot-to-create-or-update-issues).","Next to the type of issue you want to open, click **Get started**. If none of the listed options fits, click **Open a blank issue** instead. [p034]
+
+Then fill in the **Title** field and the comment body with your description, and when you're done, click **Submit new issue**. [p034]",,,,
+blind_15,issues,clarify,I'd like to log a GitHub issue for my team—how do I go about creating one?,"Ask which channel or starting point the user wants to use: the repository Issues tab, an existing comment, code lines, a GitHub Discussion, a Project, a task list item, a URL query link, GitHub CLI (`gh issue create`), Copilot Chat on GitHub, or Copilot Chat in VS Code. | Summarize the documented paths: on GitHub.com via Issues > New issue (`p034`), Show options > Reference in new issue on a comment (`p035`) or code lines (`p036`, `p037`), Create issue from discussion with triage permission (`p038`), + > Create new issue inside a Project (`p039`), or the task-list hover icon (`p040`); via `/issues/new` URL query parameters (`p041`, `p042`); via `gh issue create` in GitHub CLI (`p043`); or via Copilot Chat on GitHub (`p044`) or in VS Code with MCP (`p045`).","p034,p035,p036,p037,p038,p039,p040,p041,p042,p043,p044,p045","p034,p062,p058,p035,p040","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p062]
+[Quickstart for GitHub Issues > Next steps]
+You can use issues for a wide range of purposes. For example:
+
+* Tracking ideas
+* Collecting feedback
+* Planning tasks
+* Reporting bugs
+
+To break your issue down into more manageable tasks, you can add multiple levels of sub-issues. See [Adding sub-issues](/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues).
+
+Here are some helpful resources for taking your next steps with GitHub Issues:
+
+* To learn more about issues, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).
+* To learn about the essentials for using GitHub's planning and tracking tools, see [Planning and tracking work for your team or project](/en/issues/tracking-your-work-with-issues/learning-about-issues/planning-and-tracking-work-for-your-team-or-project).
+* To learn more about how projects can help you with planning and tracking, see [Learning about Projects](/en/issues/planning-and-tracking-with-projects/learning-about-projects).
+* To learn more about using issue templates and issue forms to encourage contributors to provide specific information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests).
+
+---
+
+[p058]
+[Quickstart for GitHub Issues > Submitting your issue]
+Click **Submit new issue** to create your issue. You can edit any of the above fields after creating the issue. Your issue has a unique URL that you can share with team members, or reference in other issues or pull requests.
+
+---
+
+[p035]
+[Creating an issue > Creating an issue from a comment]
+You can open a new issue from a comment in an issue or pull request. When you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted.
+
+1. Navigate to the comment that you would like to open an issue from.
+
+2. In that comment, click [Show options].
+
+   
+
+3. Click **Reference in new issue**.
+
+4. Use the ""Repository"" dropdown menu, and select the repository you want to open the issue in.
+
+5. Type a descriptive title and body for the issue.
+
+6. Click **Create issue**.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p040]
+[Creating an issue > Creating an issue from a task list item]
+Within an issue, you can use task lists to break work into smaller tasks and track the full set of work to completion. If a task requires further tracking or discussion, you can convert the task to an issue by hovering over the task and clicking [The issue opened icon] in the upper-right corner of the task. For more information, see [About tasklists](/en/get-started/writing-on-github/working-with-advanced-formatting/about-tasklists).","There are a few different ways to create an issue, depending on where you're starting from:
+
+**From a repository:**
+1. Navigate to the main page of the repository and click **Issues** under the repository name [p034].
+2. Click **New issue** [p034].
+3. If the repository uses issue templates, click **Get started** next to the type of issue you'd like to open—or click **Open a blank issue** if your type isn't listed [p034].
+4. Type a title and a description in the comment body field [p034]. As you type, GitHub may suggest potential duplicate issues; these suggestions are non-blocking [p034].
+5. If you're a project maintainer, you can assign the issue, add it to a project, associate it with a milestone, set the issue type, or apply a label [p034].
+6. Click **Submit new issue** [p034]. You can edit any fields after creating the issue, and the issue has a unique URL you can share with team members or reference in other issues or pull requests [p058].
+
+**From a comment:** You can open a new issue from a comment in an issue or pull request by clicking **Show options** on the comment, then **Reference in new issue**, selecting the repository, typing a title and body, and clicking **Create issue** [p035]. The new issue will contain a snippet showing where the comment was originally posted [p035].
+
+**From a task list item:** Within an issue, you can convert a task list item to an issue by hovering over the task and clicking the issue-opened icon in the upper-right corner of the task [p040].
+
+Which of these starting points matches your situation?",,,,
+blind_16,projects,abstain,How do I link an existing GitHub Project directly to a repository so it shows up in that repository's Projects tab?,,,"p061,p034","[p061]
+[Quickstart for GitHub Issues > Communicating]
+After your issue is created, continue the conversation by adding comments to the issue. You can @mention collaborators or teams to draw their attention to a comment. To link related issues in the same repository, you can type `#` followed by part of the issue title and then clicking the issue that you want to link. For more information, see [Writing on GitHub](/en/get-started/writing-on-github).
+
+---
+
+[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.","The retrieved documentation doesn't cover linking an existing GitHub Project to a repository, so I can't give you a verified step-by-step answer from these passages. The snippets provided only cover creating issues [p034] and linking related issues within a repository [p061] — neither addresses project-to-repository linking.
+
+For accurate instructions, check GitHub's docs on **""Linking a project to a repository""** (under *Planning and tracking with Projects → Managing your projects*). In general terms, this is done from the project's **Settings** menu, where you can add a repository link so the project appears in that repository's **Projects** tab — but please confirm the exact steps against the current official documentation, since the UI and options may have changed.",,not_applicable,,
+blind_17,issues,answer,"My repository has issue templates set up, but I want to report something that doesn't fit any of them—how do I open a blank issue from the repo's Issues tab?","On GitHub, navigate to the repository's main page, click Issues under the repository name, and click New issue. | When your repository uses issue templates or forms, click Open a blank issue instead of clicking Get started next to a template.","p034,p050","p042,p034","[p042]
+[Creating an issue > Creating an issue from a URL query]
+| Query parameter | Example                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `title`         | `https://github.com/octo-org/octo-repo/issues/new?labels=bug&title=New+bug+report` creates an issue with the label ""bug"" and title ""New bug report.""                                                                                                                                                                                                                                                                                                                       |
+| `body`          | `https://github.com/octo-org/octo-repo/issues/new?title=New+bug+report&body=Describe+the+problem.` creates an issue with the title ""New bug report"" and the comment ""Describe the problem"" in the issue body.                                                                                                                                                                                                                                                              |
+| `labels`        | `https://github.com/octo-org/octo-repo/issues/new?labels=help+wanted,bug` creates an issue with the labels ""help wanted"" and ""bug"".                                                                                                                                                                                                                                                                                                                                        |
+| `milestone`     | `https://github.com/octo-org/octo-repo/issues/new?milestone=testing+milestones` creates an issue with the milestone ""testing milestones.""                                                                                                                                                                                                                                                                                                                                  |
+| `assignees`     | `https://github.com/octo-org/octo-repo/issues/new?assignees=octocat` creates an issue and assigns it to @octocat.                                                                                                                                                                                                                                                                                                                                                          |
+| `projects`      | `https://github.com/octo-org/octo-repo/issues/new?title=Bug+fix&projects=octo-org/1` creates an issue with the title ""Bug fix"" and adds it to the organization's project 1.                                                                                                                                                                                                                                                                                                |
+| `template`      | `https://github.com/octo-org/octo-repo/issues/new?template=issue_template.md` creates an issue with a template in the issue body. The `template` query parameter works with templates stored in an `ISSUE_TEMPLATE` subdirectory within the root, `docs/` or `.github/` directory in a repository. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests). |
+
+You can also use URL query parameters to fill custom text fields that you have defined in issue form templates. Query parameters for issue form fields can also be passed to the issue template chooser. For more information, see [Syntax for GitHub's form schema](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema#keys).
+
+---
+
+[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.","To open a blank issue when your repo has templates:
+
+1. Go to your repository's main page and click **Issues** under the repo name.
+2. Click **New issue**.
+3. On the template chooser, since none of the templates fit, click **Open a blank issue** (shown below the available template options) [p034].
+4. Fill in the **Title** and comment body, then click **Submit new issue** [p034].
+
+Note: If you don't see **Open a blank issue**, the repository may have blank issues disabled in its issue template configuration—in that case, a maintainer would need to enable them.",,,,
+blind_18,issues,answer,"While I'm typing up a new issue on a repository's GitHub page, when do duplicate issue suggestions appear, how many show up, and do they stop me from submitting?","GitHub may suggest potential duplicate issues that already exist in the repository once the title is filled out and the body reaches 100 characters. | Up to three existing issues may be shown, and you can click through to a relevant suggestion instead of creating a new issue. | The duplicate suggestions are non-blocking and do not prevent you from creating your issue.",p034,"p034,p058","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p058]
+[Quickstart for GitHub Issues > Submitting your issue]
+Click **Submit new issue** to create your issue. You can edit any of the above fields after creating the issue. Your issue has a unique URL that you can share with team members, or reference in other issues or pull requests.","Duplicate issue suggestions appear **as you type**, once the issue **title is filled out** and the **body reaches 100 characters**. GitHub may show **up to three** existing issues from the repository. These suggestions are **non-blocking**—they don't prevent you from submitting your issue; you can still click **Submit new issue** [p034].",,,,
+blind_19,projects,clarify,I want to create a brand-new GitHub Project to track issues and pull requests—what menu path should I follow?,"Ask whether the user wants to create an organization project (requiring a GitHub organization and tracking org repositories) or a personal user project (tracking repositories owned by their personal account). | Explain the two creation paths: for an organization project, click your profile picture > Organizations > your organization > Projects > New project (with access to org/recommended templates and optional 'Import items from repository'); for a user project, click your profile picture > Your profile > Projects > New project (with blank layouts or built-in templates).","p064,p065,p073,p074,p075","p035,p086,p065,p038,p070","[p035]
+[Creating an issue > Creating an issue from a comment]
+You can open a new issue from a comment in an issue or pull request. When you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted.
+
+1. Navigate to the comment that you would like to open an issue from.
+
+2. In that comment, click [Show options].
+
+   
+
+3. Click **Reference in new issue**.
+
+4. Use the ""Repository"" dropdown menu, and select the repository you want to open the issue in.
+
+5. Type a descriptive title and body for the issue.
+
+6. Click **Create issue**.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p086]
+[Quickstart for Projects > Configuring built-in automation]
+Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project.
+
+1. Navigate to your project.
+
+2. In the top-right, click [The menu icon] to open the menu.
+
+   
+
+3. In the menu, click **[workflow] Workflows**.
+
+4. In the ""Default workflows"" list, click **Auto-add to project**.
+
+5. To start editing the workflow, in the top right, click **Edit**.
+
+   
+
+6. Under ""Filters,"" select the repository you want to add items from.
+
+7. Next to the repository selection, type the filter criteria you want items to match before they are automatically added to your project. For example, to catch all issues and pull requests opened with the label ""question,"" use `is:issue,pr label:question`.
+
+8. To enable the new workflow, click **Save and turn on workflow**.
+
+Finally, add a built in workflow to set the status to **Todo** when an item is added to your project.
+
+1. In the top-right, click [The menu icon] to open the menu.
+   
+2. In the menu, click **[workflow] Workflows**.
+3. Under **Default workflows**, click **Item added to project**.
+4. Next to **When**, ensure that both `issues` and `pull requests` are selected.
+5. Next to **Set**, select **Status:Todo**.
+6. Click the **Disabled** toggle to enable the workflow.
+
+For more information on automating your project and other default workflows you can configure to keep your project items up to date, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project).
+
+---
+
+[p065]
+[Creating a project > Creating a project > Creating a user project]
+User projects can track issues and pull requests from the repositories owned by your personal account.
+
+1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.
+
+   
+
+2. On your profile, click **[table] Projects**.
+
+   
+
+3. Click **New project**.
+
+4. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch"", click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the built-in template that you want to use.
+
+5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+
+6. In the text box under ""Project name"", type a name for your new project.
+
+7. Click **Create project**.
+
+---
+
+[p038]
+[Creating an issue > Creating an issue from discussion]
+People with triage permission to a repository can create an issue from a discussion.
+
+When you create an issue from a discussion, the contents of the discussion post will be automatically included in the issue body, and any labels will be retained. Creating an issue from a discussion does not convert the discussion to an issue or delete the existing discussion. For more information about GitHub Discussions, see [About discussions](/en/discussions/collaborating-with-your-community-using-discussions/about-discussions).
+
+1. Under your repository or organization name, click **[comment-discussion] Discussions**.
+
+   
+
+2. In the list of discussions, click the discussion you want to view.
+
+3. In the right sidebar, click **[issue-opened] Create issue from discussion**.
+
+   
+
+4. In the ""Title"" field, type a title for your issue.
+
+5. In the comment body field, type a description of your issue.
+
+6. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+7. When you're finished, click **Submit new issue**.
+
+---
+
+[p070]
+[Copying an existing project > Copying an existing project]
+1. Navigate to the project you want to copy.
+
+2. In the top-right, click [More options] to open the menu.
+
+   
+
+3. In the menu, click **[copy] Make a copy**.
+
+4. Optionally, if you want all draft issues to be copied with the project, in the ""Make a copy"" dialog, select **Draft issues will be copied if selected**.
+
+5. Under ""Owner"", select either the organization that will own the new project or your personal account.
+
+6. Under ""New project name"", type the name of the new project.
+
+7. Click **Copy project**.","To create a brand-new user project that can track issues and pull requests from repositories owned by your personal account, follow this menu path:
+
+1. In the top right corner of GitHub, click your profile picture, then click **Your profile** [p065].
+2. On your profile, click **Projects** [p065].
+3. Click **New project** [p065].
+4. Select the project type or template you want to use [p065].
+5. Enter a name under ""Project name"" and click **Create project** [p065].
+
+Note: The provided documentation only describes creating a **user project**; it does not include the menu path for creating an organization-owned project.",,,,
+blind_20,projects,answer,"Where do I navigate to create a user project for my personal account, and what template or blank layout options are available?","Click your profile picture in the top right corner, select Your profile, click Projects, and then click New project. | You can start from scratch with a blank Table, Roadmap, or Board project, or select a built-in template (and optionally review the fields, views, workflows, and insights it will create). | Enter a name under 'Project name' and click Create project.","p065,p075","p065,p070,p075,p074,p085","[p065]
+[Creating a project > Creating a project > Creating a user project]
+User projects can track issues and pull requests from the repositories owned by your personal account.
+
+1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.
+
+   
+
+2. On your profile, click **[table] Projects**.
+
+   
+
+3. Click **New project**.
+
+4. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch"", click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the built-in template that you want to use.
+
+5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+
+6. In the text box under ""Project name"", type a name for your new project.
+
+7. Click **Create project**.
+
+---
+
+[p070]
+[Copying an existing project > Copying an existing project]
+1. Navigate to the project you want to copy.
+
+2. In the top-right, click [More options] to open the menu.
+
+   
+
+3. In the menu, click **[copy] Make a copy**.
+
+4. Optionally, if you want all draft issues to be copied with the project, in the ""Make a copy"" dialog, select **Draft issues will be copied if selected**.
+
+5. Under ""Owner"", select either the organization that will own the new project or your personal account.
+
+6. Under ""New project name"", type the name of the new project.
+
+7. Click **Copy project**.
+
+---
+
+[p075]
+[Quickstart for Projects > Creating a project > Creating a user project]
+1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.
+
+   
+
+2. On your profile, click **[table] Projects**.
+
+   
+
+3. Click **New project**.
+
+4. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch"", click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the built-in template that you want to use.
+
+5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+
+6. In the text box under ""Project name"", type a name for your new project.
+
+7. Click **Create project**.
+
+---
+
+[p074]
+[Quickstart for Projects > Creating a project > Creating an organization project]
+First, create an organization project or a user project.
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.
+
+---
+
+[p085]
+[Quickstart for Projects > Creating views > Creating a weekly iteration board view]
+For more information on customizing boards, see [Customizing the board layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout).
+
+To view your project items on a timeline, you can use the roadmap layout. Roadmaps use custom date and iteration fields to position your issues, pull requests, and draft items on a timeline, allowing you to track work over time and watch progress.
+
+First, create a new view.
+
+1. To the right of your existing views, click **New view**
+   
+
+Next, switch to the roadmap layout.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Under ""Layout,"" click **Roadmap**.
+
+You can add vertical markers on a roadmap to show the milestones associated with items in your project.
+
+1. In the top right of your roadmap, click **[location] Markers**.
+
+   
+
+2. In the menu, select which markers you want to display on your roadmap.
+
+When you added markers, your project displayed an indicator to show that the view was modified. Save this view so that you and your collaborators can easily access it in the future.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **Save changes**.
+
+To indicate the purpose of the view, give it a descriptive name.
+
+1. Click **[View options] View** next to the search bar of the currently open view.
+2. Click **[pencil] Rename view**.
+3. Type the new name for your view.
+4. To save changes, press <kbd>Return</kbd>.
+
+For more information on customizing roadmaps, see [Customizing the roadmap layout](/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout).","To create a user project for your personal account, click your profile picture in the top right corner of GitHub, then click **Your profile**; on your profile, click **Projects**, then click **New project** [p065][p075].
+
+For layout options, you can create a blank project by clicking **Table**, **Roadmap**, or **Board** under ""Start from scratch,"" or create a project from a built-in template by clicking the template you want to use [p065][p075].",,,,
+blind_21,issues,clarify,I'd like to log a GitHub issue for my team—how do I go about creating one?,"Ask which channel or starting point the user wants to use: the repository Issues tab, an existing comment, code lines, a GitHub Discussion, a Project, a task list item, a URL query link, GitHub CLI (`gh issue create`), Copilot Chat on GitHub, or Copilot Chat in VS Code. | Summarize the documented paths: on GitHub.com via Issues > New issue (`p034`), Show options > Reference in new issue on a comment (`p035`) or code lines (`p036`, `p037`), Create issue from discussion with triage permission (`p038`), + > Create new issue inside a Project (`p039`), or the task-list hover icon (`p040`); via `/issues/new` URL query parameters (`p041`, `p042`); via `gh issue create` in GitHub CLI (`p043`); or via Copilot Chat on GitHub (`p044`) or in VS Code with MCP (`p045`).","p034,p035,p036,p037,p038,p039,p040,p041,p042,p043,p044,p045","p034,p062","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p062]
+[Quickstart for GitHub Issues > Next steps]
+You can use issues for a wide range of purposes. For example:
+
+* Tracking ideas
+* Collecting feedback
+* Planning tasks
+* Reporting bugs
+
+To break your issue down into more manageable tasks, you can add multiple levels of sub-issues. See [Adding sub-issues](/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues).
+
+Here are some helpful resources for taking your next steps with GitHub Issues:
+
+* To learn more about issues, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).
+* To learn about the essentials for using GitHub's planning and tracking tools, see [Planning and tracking work for your team or project](/en/issues/tracking-your-work-with-issues/learning-about-issues/planning-and-tracking-work-for-your-team-or-project).
+* To learn more about how projects can help you with planning and tracking, see [Learning about Projects](/en/issues/planning-and-tracking-with-projects/learning-about-projects).
+* To learn more about using issue templates and issue forms to encourage contributors to provide specific information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests).","To create an issue for your team, follow these steps [p034]:
+
+1. Go to GitHub and navigate to the main page of the repository.
+2. Under the repository name, click **Issues**.
+3. Click **New issue**.
+4. If the repository uses issue templates, click **Get started** next to the type of issue you want. If your type isn't listed, click **Open a blank issue**.
+5. Enter a **Title** for your issue.
+6. In the comment body, describe the issue. If it relates to a discussion, paste the discussion's URL there to cross-reference it.
+7. If you're a project maintainer, you can optionally assign the issue, add it to a project, associate a milestone, set the issue type, or apply a label.
+8. Click **Submit new issue** when you're done.
+
+A helpful tip: as you type, GitHub may suggest up to three existing issues that look like duplicates (once your title is filled in and the body reaches 100 characters). These suggestions are non-blocking—you can click through to an existing issue if it's relevant, or continue creating yours [p034].
+
+Issues are useful for tracking ideas, collecting feedback, planning tasks, and reporting bugs, and you can break larger issues into sub-issues if needed [p062].",,,,
+blind_22,issues,abstain,How do I write a YAML issue form file in `.github/ISSUE_TEMPLATE/` with required dropdown and checkbox fields for bug reports?,,,"p042,p036,p051,p049,p075","[p042]
+[Creating an issue > Creating an issue from a URL query]
+| Query parameter | Example                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `title`         | `https://github.com/octo-org/octo-repo/issues/new?labels=bug&title=New+bug+report` creates an issue with the label ""bug"" and title ""New bug report.""                                                                                                                                                                                                                                                                                                                       |
+| `body`          | `https://github.com/octo-org/octo-repo/issues/new?title=New+bug+report&body=Describe+the+problem.` creates an issue with the title ""New bug report"" and the comment ""Describe the problem"" in the issue body.                                                                                                                                                                                                                                                              |
+| `labels`        | `https://github.com/octo-org/octo-repo/issues/new?labels=help+wanted,bug` creates an issue with the labels ""help wanted"" and ""bug"".                                                                                                                                                                                                                                                                                                                                        |
+| `milestone`     | `https://github.com/octo-org/octo-repo/issues/new?milestone=testing+milestones` creates an issue with the milestone ""testing milestones.""                                                                                                                                                                                                                                                                                                                                  |
+| `assignees`     | `https://github.com/octo-org/octo-repo/issues/new?assignees=octocat` creates an issue and assigns it to @octocat.                                                                                                                                                                                                                                                                                                                                                          |
+| `projects`      | `https://github.com/octo-org/octo-repo/issues/new?title=Bug+fix&projects=octo-org/1` creates an issue with the title ""Bug fix"" and adds it to the organization's project 1.                                                                                                                                                                                                                                                                                                |
+| `template`      | `https://github.com/octo-org/octo-repo/issues/new?template=issue_template.md` creates an issue with a template in the issue body. The `template` query parameter works with templates stored in an `ISSUE_TEMPLATE` subdirectory within the root, `docs/` or `.github/` directory in a repository. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests). |
+
+You can also use URL query parameters to fill custom text fields that you have defined in issue form templates. Query parameters for issue form fields can also be passed to the issue template chooser. For more information, see [Syntax for GitHub's form schema](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema#keys).
+
+---
+
+[p036]
+[Creating an issue > Creating an issue from code]
+You can open a new issue from a specific line or lines of code in a file or pull request. When you open an issue from code, the issue contains a snippet showing the line or range of code you chose. You can only open an issue in the same repository where the code is stored.
+
+1. On GitHub, navigate to the main page of the repository.
+2. Locate the code you want to reference in an issue:
+   * To open an issue about code in a file, navigate to the file.
+   * To open an issue about code in a pull request, navigate to the pull request and click **[diff] Files changed**. Then, browse to the file that contains the code you want included in your comment, and click **View**.
+3. Choose whether to select a single line or a range.
+
+* To select a single line of code, click the line number to highlight the line.
+   * To select a range of code, click the number of the first line in the range to highlight the line of code. Then, hover over the last line of the code range, press <kbd>Shift</kbd>, and click the line number to highlight the range.
+4. To the left of the code range, click [Code line X options]. In the dropdown menu, click **Reference in new issue**.
+
+---
+
+[p051]
+[Quickstart for GitHub Issues > Filling in information]
+Give your issue a descriptive title. The title should convey at a glance what the issue is about.
+
+Add a description that explains the purpose of the issue, including any details that might help resolve the issue. For example, if this is a bug report, describe the steps to reproduce the bug, the expected result, and the actual result.
+
+You can use markdown to add formatting, links, emojis, and more. For more information, see [Writing on GitHub](/en/get-started/writing-on-github).
+
+---
+
+[p049]
+[Quickstart for GitHub Issues > Prerequisites]
+To create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository.  The repository must have issues enabled. For more information about creating a repository, see [Creating a new repository](/en/repositories/creating-and-managing-repositories/creating-a-new-repository). For more information about enabling issues if they are disabled in your repository, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).
+
+---
+
+[p075]
+[Quickstart for Projects > Creating a project > Creating a user project]
+1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.
+
+   
+
+2. On your profile, click **[table] Projects**.
+
+   
+
+3. Click **New project**.
+
+4. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch"", click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the built-in template that you want to use.
+
+5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+
+6. In the text box under ""Project name"", type a name for your new project.
+
+7. Click **Create project**.","I cannot answer this from the provided documentation. The passages mention that issue form templates can be stored in an `ISSUE_TEMPLATE` subdirectory and reference a ""Syntax for GitHub's form schema"" [p042], but they do not include the YAML syntax or instructions for defining required dropdown and checkbox fields.",,not_applicable,,
+blind_23,issues,answer,"How do I open an issue referencing a multi-line block of code inside a pull request diff, and can I file that issue in another repository?","You can only open an issue from code in the same repository where the code is stored, and the new issue includes a snippet showing the selected range of code. | In the pull request, click Files changed, browse to the file containing the code, and click View. | Click the first line number of the range, hover over the last line, press Shift, and click that line number to highlight the range. | Click Code line X options to the left of the range, select Reference in new issue, enter a title and description (plus optional maintainer options), and click Submit new issue.","p036,p037","p036,p035,p037,p034,p041","[p036]
+[Creating an issue > Creating an issue from code]
+You can open a new issue from a specific line or lines of code in a file or pull request. When you open an issue from code, the issue contains a snippet showing the line or range of code you chose. You can only open an issue in the same repository where the code is stored.
+
+1. On GitHub, navigate to the main page of the repository.
+2. Locate the code you want to reference in an issue:
+   * To open an issue about code in a file, navigate to the file.
+   * To open an issue about code in a pull request, navigate to the pull request and click **[diff] Files changed**. Then, browse to the file that contains the code you want included in your comment, and click **View**.
+3. Choose whether to select a single line or a range.
+
+* To select a single line of code, click the line number to highlight the line.
+   * To select a range of code, click the number of the first line in the range to highlight the line of code. Then, hover over the last line of the code range, press <kbd>Shift</kbd>, and click the line number to highlight the range.
+4. To the left of the code range, click [Code line X options]. In the dropdown menu, click **Reference in new issue**.
+
+---
+
+[p035]
+[Creating an issue > Creating an issue from a comment]
+You can open a new issue from a comment in an issue or pull request. When you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted.
+
+1. Navigate to the comment that you would like to open an issue from.
+
+2. In that comment, click [Show options].
+
+   
+
+3. Click **Reference in new issue**.
+
+4. Use the ""Repository"" dropdown menu, and select the repository you want to open the issue in.
+
+5. Type a descriptive title and body for the issue.
+
+6. Click **Create issue**.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p037]
+[Creating an issue > Creating an issue from code]
+5. In the ""Title"" field, type a title for your issue.
+6. In the comment body field, type a description of your issue.
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p041]
+[Creating an issue > Creating an issue from a URL query]
+You can use query parameters to open issues. Query parameters are optional parts of a URL you can customize to share a specific web page view, such as search filter results or an issue template on GitHub. To create your own query parameters, you must match the key and value pair.
+
+> [!TIP]
+> You can also create issue templates that open with default labels, assignees, and an issue title. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests).
+
+You must have the proper permissions for any action to use the equivalent query parameter. For example, you must have permission to add a label to an issue to use the `labels` query parameter. For more information, see [Repository roles for an organization](/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).
+
+If you create an invalid URL using query parameters, or if you don't have the proper permissions, the URL will return a `404 Not Found` error page. If you create a URL that exceeds the server limit, the URL will return a `414 URI Too Long` error page.","To open an issue referencing a multi-line block of code in a pull request diff:
+
+1. Navigate to the pull request and click **Files changed**, then browse to the file containing the code and click **View** [p036].
+2. Select the range: click the number of the first line to highlight it, then hover over the last line, press **Shift**, and click the line number to highlight the range [p036].
+3. To the left of the code range, click the code line options icon and choose **Reference in new issue** [p036]. The issue will contain a snippet showing the range of code you chose [p036].
+4. Type a title and description, then click **Submit new issue** [p037].
+
+**Can you file it in another repository?** No — when opening an issue from code, you can only open an issue in the same repository where the code is stored [p036]. (By contrast, opening an issue from a *comment* lets you choose the repository via a ""Repository"" dropdown [p035], but that flow is for comments, not code selections.)",,,,
+blind_24,issues,abstain,"Where in a repository's settings do I go to disable the Issues tab completely, or turn Issues back on if a previous admin disabled them?",,,"p033,p049,p086,p052,p066","[p033]
+[Creating an issue]
+Issues can be created in a variety of ways, so you can choose the most convenient method for your workflow.
+
+Issues can be used to keep track of bugs, enhancements, or other requests. For more information, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).
+
+Repository administrators can disable issues for a repository. For more information, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).
+
+---
+
+[p049]
+[Quickstart for GitHub Issues > Prerequisites]
+To create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository.  The repository must have issues enabled. For more information about creating a repository, see [Creating a new repository](/en/repositories/creating-and-managing-repositories/creating-a-new-repository). For more information about enabling issues if they are disabled in your repository, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).
+
+---
+
+[p086]
+[Quickstart for Projects > Configuring built-in automation]
+Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project.
+
+1. Navigate to your project.
+
+2. In the top-right, click [The menu icon] to open the menu.
+
+   
+
+3. In the menu, click **[workflow] Workflows**.
+
+4. In the ""Default workflows"" list, click **Auto-add to project**.
+
+5. To start editing the workflow, in the top right, click **Edit**.
+
+   
+
+6. Under ""Filters,"" select the repository you want to add items from.
+
+7. Next to the repository selection, type the filter criteria you want items to match before they are automatically added to your project. For example, to catch all issues and pull requests opened with the label ""question,"" use `is:issue,pr label:question`.
+
+8. To enable the new workflow, click **Save and turn on workflow**.
+
+Finally, add a built in workflow to set the status to **Todo** when an item is added to your project.
+
+1. In the top-right, click [The menu icon] to open the menu.
+   
+2. In the menu, click **[workflow] Workflows**.
+3. Under **Default workflows**, click **Item added to project**.
+4. Next to **When**, ensure that both `issues` and `pull requests` are selected.
+5. Next to **Set**, select **Status:Todo**.
+6. Click the **Disabled** toggle to enable the workflow.
+
+For more information on automating your project and other default workflows you can configure to keep your project items up to date, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project).
+
+---
+
+[p052]
+[Quickstart for GitHub Issues > Adding a task list]
+You can also use plain text to track tasks that don't have a corresponding issue and convert them to issues later. For more information, see [About tasklists](/en/get-started/writing-on-github/working-with-advanced-formatting/about-tasklists).
+
+---
+
+[p066]
+[Creating a project > Updating your project description and README]
+You can set your project's description and README to share the purpose of your project, provide instructions on how to use the project, and include any relevant links.
+
+1. Navigate to your project.
+
+2. In the top-right, click [More options] to open the menu.
+
+   
+
+3. In the menu, click **[gear] Settings** to access the project settings.
+
+4. To add a short description to your project, under ""Add a description"", type your description in the text box and click **Save**.
+
+5. To update your project's README, under ""README"", type your content in the text box.
+   * You can format your README using Markdown. For more information, see [Basic writing and formatting syntax](/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
+   * To toggle between the text box and a preview of your changes, click [The preview icon] or [The edit icon].
+
+6. To save changes to your README, click **Save**.
+
+You can view and make quick changes to your project description and README by navigating to your project and clicking [The sidebar icon] in the top right.","I cannot answer this from the provided documentation. The passages only note that repository administrators can disable issues for a repository and link to a ""Disabling issues"" page [p033], and that issues must be enabled to create an issue [p049], but they do not describe the specific repository settings location or steps to disable or re-enable the Issues tab.",,not_applicable,,
+blind_25,projects,answer,"What prerequisite do I need before creating an organization project, and which repositories can organization projects versus user projects track?","To create an organization project, you need a GitHub organization. | Organization projects track issues and pull requests from repositories owned by the organization. | User projects track issues and pull requests from repositories owned by your personal account.","p064,p065,p073","p073,p064","[p073]
+[Quickstart for Projects > Prerequisites]
+You can either create an organization project or a user project. To create an organization project, you need a GitHub organization. For more information about creating an organization, see [Creating a new organization from scratch](/en/organizations/collaborating-with-groups-in-organizations/creating-a-new-organization-from-scratch).
+
+In this guide, you will add issues from repositories owned by your organization (for organization projects) or by you (for user projects) to your new project. For more information about creating issues, see [Creating an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue).
+
+---
+
+[p064]
+[Creating a project > Creating a project > Creating an organization project]
+Organization projects can track issues and pull requests from the organization's repositories. You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.","To create an **organization project**, you need a **GitHub organization** first [p073]. (User projects don't require an organization.)
+
+**What each type can track:**
+- **Organization projects** can track issues and pull requests from the **organization's repositories** [p064][p073].
+- **User projects** can track issues from repositories **owned by you** [p073].
+
+When creating an organization project, you can optionally select **Import items from repository** to add all new and existing items from a chosen repository, which also becomes the project's default repository [p064].",,,,
+blind_26,issues,answer,"Before I start tracking bugs in a repository on GitHub, what permissions or repository conditions do I need, and can Issues be turned off for a repo?","To create an issue, you need an existing repository that you have write access to, or you can create a new repository. | The repository must have issues enabled. | Issues can be used to track bugs, enhancements, or other requests, and repository administrators can disable issues for a repository.","p033,p049","p049,p033,p042,p041,p050","[p049]
+[Quickstart for GitHub Issues > Prerequisites]
+To create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository.  The repository must have issues enabled. For more information about creating a repository, see [Creating a new repository](/en/repositories/creating-and-managing-repositories/creating-a-new-repository). For more information about enabling issues if they are disabled in your repository, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).
+
+---
+
+[p033]
+[Creating an issue]
+Issues can be created in a variety of ways, so you can choose the most convenient method for your workflow.
+
+Issues can be used to keep track of bugs, enhancements, or other requests. For more information, see [About issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues).
+
+Repository administrators can disable issues for a repository. For more information, see [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues).
+
+---
+
+[p042]
+[Creating an issue > Creating an issue from a URL query]
+| Query parameter | Example                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `title`         | `https://github.com/octo-org/octo-repo/issues/new?labels=bug&title=New+bug+report` creates an issue with the label ""bug"" and title ""New bug report.""                                                                                                                                                                                                                                                                                                                       |
+| `body`          | `https://github.com/octo-org/octo-repo/issues/new?title=New+bug+report&body=Describe+the+problem.` creates an issue with the title ""New bug report"" and the comment ""Describe the problem"" in the issue body.                                                                                                                                                                                                                                                              |
+| `labels`        | `https://github.com/octo-org/octo-repo/issues/new?labels=help+wanted,bug` creates an issue with the labels ""help wanted"" and ""bug"".                                                                                                                                                                                                                                                                                                                                        |
+| `milestone`     | `https://github.com/octo-org/octo-repo/issues/new?milestone=testing+milestones` creates an issue with the milestone ""testing milestones.""                                                                                                                                                                                                                                                                                                                                  |
+| `assignees`     | `https://github.com/octo-org/octo-repo/issues/new?assignees=octocat` creates an issue and assigns it to @octocat.                                                                                                                                                                                                                                                                                                                                                          |
+| `projects`      | `https://github.com/octo-org/octo-repo/issues/new?title=Bug+fix&projects=octo-org/1` creates an issue with the title ""Bug fix"" and adds it to the organization's project 1.                                                                                                                                                                                                                                                                                                |
+| `template`      | `https://github.com/octo-org/octo-repo/issues/new?template=issue_template.md` creates an issue with a template in the issue body. The `template` query parameter works with templates stored in an `ISSUE_TEMPLATE` subdirectory within the root, `docs/` or `.github/` directory in a repository. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests). |
+
+You can also use URL query parameters to fill custom text fields that you have defined in issue form templates. Query parameters for issue form fields can also be passed to the issue template chooser. For more information, see [Syntax for GitHub's form schema](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema#keys).
+
+---
+
+[p041]
+[Creating an issue > Creating an issue from a URL query]
+You can use query parameters to open issues. Query parameters are optional parts of a URL you can customize to share a specific web page view, such as search filter results or an issue template on GitHub. To create your own query parameters, you must match the key and value pair.
+
+> [!TIP]
+> You can also create issue templates that open with default labels, assignees, and an issue title. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests).
+
+You must have the proper permissions for any action to use the equivalent query parameter. For example, you must have permission to add a label to an issue to use the `labels` query parameter. For more information, see [Repository roles for an organization](/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).
+
+If you create an invalid URL using query parameters, or if you don't have the proper permissions, the URL will return a `404 Not Found` error page. If you create a URL that exceeds the server limit, the URL will return a `414 URI Too Long` error page.
+
+---
+
+[p050]
+[Quickstart for GitHub Issues > Opening a blank issue]
+First, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. For more information about other ways to create an issue, see [Creating an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue).
+
+1. On GitHub, navigate to the main page of the repository.
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+3. Click **New issue**.
+4. In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click **Open a blank issue**.","To create an issue, you need a repository that you have write access to (or you can create a new repository), and the repository must have issues enabled [p049]. Repository administrators can disable issues for a repository [p033].",,,,
+blind_27,projects,clarify,What is the quickest way to set up a new GitHub Project if I want to get our tracking structure ready fast?,"Ask whether the user wants to start from scratch with a blank layout, start from a built-in or organization template, or reuse an existing project's setup by copying it. | Explain the documented paths: start from scratch by selecting Table, Roadmap, or Board; pick a built-in (or org/recommended) template during New project creation to pre-create fields, views, workflows, and insights; or open an existing project and click More options > Make a copy to copy its views, custom fields, insights, and non-auto-add workflows.","p063,p064,p065,p069,p070,p074,p075","p086,p072","[p086]
+[Quickstart for Projects > Configuring built-in automation]
+Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project.
+
+1. Navigate to your project.
+
+2. In the top-right, click [The menu icon] to open the menu.
+
+   
+
+3. In the menu, click **[workflow] Workflows**.
+
+4. In the ""Default workflows"" list, click **Auto-add to project**.
+
+5. To start editing the workflow, in the top right, click **Edit**.
+
+   
+
+6. Under ""Filters,"" select the repository you want to add items from.
+
+7. Next to the repository selection, type the filter criteria you want items to match before they are automatically added to your project. For example, to catch all issues and pull requests opened with the label ""question,"" use `is:issue,pr label:question`.
+
+8. To enable the new workflow, click **Save and turn on workflow**.
+
+Finally, add a built in workflow to set the status to **Todo** when an item is added to your project.
+
+1. In the top-right, click [The menu icon] to open the menu.
+   
+2. In the menu, click **[workflow] Workflows**.
+3. Under **Default workflows**, click **Item added to project**.
+4. Next to **When**, ensure that both `issues` and `pull requests` are selected.
+5. Next to **Set**, select **Status:Todo**.
+6. Click the **Disabled** toggle to enable the workflow.
+
+For more information on automating your project and other default workflows you can configure to keep your project items up to date, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project).
+
+---
+
+[p072]
+[Quickstart for Projects > Introduction]
+This guide demonstrates how to use Projects to plan and track work. In this guide, you will create a new project, customize views, and add custom fields to manage a team backlog, iteration planning, and a team roadmap to communicate priorities and progress with your collaborators. You'll also set up built-in workflows to automatically manage the items in your project and charts to visualize items in your project.","The quickest path is to follow GitHub's **Quickstart for Projects**, which walks you through creating a project, customizing views, adding custom fields, and enabling built-in automation [p072].
+
+To get your tracking structure ready fast, focus on the built-in workflows:
+
+1. **Auto-add items** — Open your project, click the menu icon → **Workflows** → **Auto-add to project** → **Edit**. Select the repository and enter filter criteria (e.g., `is:issue,pr label:question`), then click **Save and turn on workflow** [p086].
+2. **Set initial status** — In **Workflows**, under **Default workflows**, click **Item added to project**. Ensure both `issues` and `pull requests` are selected under **When**, set **Status:Todo** under **Set**, and toggle the workflow on [p086].
+
+This gives you automatic item capture and a default ""Todo"" status with minimal manual setup. For more automation options, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project) [p086].",,,,
+blind_28,issues,answer,"My repository has issue templates set up, but I want to report something that doesn't fit any of them—how do I open a blank issue from the repo's Issues tab?","On GitHub, navigate to the repository's main page, click Issues under the repository name, and click New issue. | When your repository uses issue templates or forms, click Open a blank issue instead of clicking Get started next to a template.","p034,p050","p042,p034,p050,p041,p064","[p042]
+[Creating an issue > Creating an issue from a URL query]
+| Query parameter | Example                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `title`         | `https://github.com/octo-org/octo-repo/issues/new?labels=bug&title=New+bug+report` creates an issue with the label ""bug"" and title ""New bug report.""                                                                                                                                                                                                                                                                                                                       |
+| `body`          | `https://github.com/octo-org/octo-repo/issues/new?title=New+bug+report&body=Describe+the+problem.` creates an issue with the title ""New bug report"" and the comment ""Describe the problem"" in the issue body.                                                                                                                                                                                                                                                              |
+| `labels`        | `https://github.com/octo-org/octo-repo/issues/new?labels=help+wanted,bug` creates an issue with the labels ""help wanted"" and ""bug"".                                                                                                                                                                                                                                                                                                                                        |
+| `milestone`     | `https://github.com/octo-org/octo-repo/issues/new?milestone=testing+milestones` creates an issue with the milestone ""testing milestones.""                                                                                                                                                                                                                                                                                                                                  |
+| `assignees`     | `https://github.com/octo-org/octo-repo/issues/new?assignees=octocat` creates an issue and assigns it to @octocat.                                                                                                                                                                                                                                                                                                                                                          |
+| `projects`      | `https://github.com/octo-org/octo-repo/issues/new?title=Bug+fix&projects=octo-org/1` creates an issue with the title ""Bug fix"" and adds it to the organization's project 1.                                                                                                                                                                                                                                                                                                |
+| `template`      | `https://github.com/octo-org/octo-repo/issues/new?template=issue_template.md` creates an issue with a template in the issue body. The `template` query parameter works with templates stored in an `ISSUE_TEMPLATE` subdirectory within the root, `docs/` or `.github/` directory in a repository. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests). |
+
+You can also use URL query parameters to fill custom text fields that you have defined in issue form templates. Query parameters for issue form fields can also be passed to the issue template chooser. For more information, see [Syntax for GitHub's form schema](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema#keys).
+
+---
+
+[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p050]
+[Quickstart for GitHub Issues > Opening a blank issue]
+First, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. For more information about other ways to create an issue, see [Creating an issue](/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue).
+
+1. On GitHub, navigate to the main page of the repository.
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+3. Click **New issue**.
+4. In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click **Open a blank issue**.
+
+---
+
+[p041]
+[Creating an issue > Creating an issue from a URL query]
+You can use query parameters to open issues. Query parameters are optional parts of a URL you can customize to share a specific web page view, such as search filter results or an issue template on GitHub. To create your own query parameters, you must match the key and value pair.
+
+> [!TIP]
+> You can also create issue templates that open with default labels, assignees, and an issue title. For more information, see [Using templates to encourage useful issues and pull requests](/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests).
+
+You must have the proper permissions for any action to use the equivalent query parameter. For example, you must have permission to add a label to an issue to use the `labels` query parameter. For more information, see [Repository roles for an organization](/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).
+
+If you create an invalid URL using query parameters, or if you don't have the proper permissions, the URL will return a `404 Not Found` error page. If you create a URL that exceeds the server limit, the URL will return a `414 URI Too Long` error page.
+
+---
+
+[p064]
+[Creating a project > Creating a project > Creating an organization project]
+Organization projects can track issues and pull requests from the organization's repositories. You can also set projects in your organization as templates, and curate a list of recommended templates to highlight,  that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **[organization] Organizations**.
+2. Click the name of your organization.
+3. Under your organization name, click **[table] Projects**.
+
+   
+4. Click **New project**.
+5. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch,"" click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the template you want to use. You can select from the built-in templates curated by GitHub, the templates created by your organization, and the recommended templates that have been chosen by your organization.
+6. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+7. In the text box under ""Project name,"" type a name for your new project.
+8. Optionally, start your project with items already added by selecting **Import items from repository**. All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository.
+9. Click **Create project**.","On GitHub, navigate to the main page of the repository, then under your repository name, click **Issues** [p034]. Click **New issue** [p034]. If your repository uses issue templates, click **Open a blank issue** when the type of issue you'd like to open isn't included in the available options [p034]. Then enter a title and description, and click **Submit new issue** [p034].",,,,
+blind_29,projects,answer,"Where do I navigate to create a user project for my personal account, and what template or blank layout options are available?","Click your profile picture in the top right corner, select Your profile, click Projects, and then click New project. | You can start from scratch with a blank Table, Roadmap, or Board project, or select a built-in template (and optionally review the fields, views, workflows, and insights it will create). | Enter a name under 'Project name' and click Create project.","p065,p075","p065,p070","[p065]
+[Creating a project > Creating a project > Creating a user project]
+User projects can track issues and pull requests from the repositories owned by your personal account.
+
+1. In the top right corner of GitHub, click your profile picture, then click **Your profile**.
+
+   
+
+2. On your profile, click **[table] Projects**.
+
+   
+
+3. Click **New project**.
+
+4. Select which type of project or template you want to use.
+   * To create a blank project, under ""Start from scratch"", click **Table**, **Roadmap**, or **Board**.
+   * To create a project from a template, click the built-in template that you want to use.
+
+5. Optionally, if you selected a template, review the fields, views, workflows, and insights that will be created.
+
+6. In the text box under ""Project name"", type a name for your new project.
+
+7. Click **Create project**.
+
+---
+
+[p070]
+[Copying an existing project > Copying an existing project]
+1. Navigate to the project you want to copy.
+
+2. In the top-right, click [More options] to open the menu.
+
+   
+
+3. In the menu, click **[copy] Make a copy**.
+
+4. Optionally, if you want all draft issues to be copied with the project, in the ""Make a copy"" dialog, select **Draft issues will be copied if selected**.
+
+5. Under ""Owner"", select either the organization that will own the new project or your personal account.
+
+6. Under ""New project name"", type the name of the new project.
+
+7. Click **Copy project**.","To create a user project for your personal account:
+
+1. In the top-right corner of GitHub, click your profile picture, then click **Your profile**.
+2. On your profile, click **Projects**.
+3. Click **New project**.
+4. Choose your starting layout:
+   - **Blank project:** Under ""Start from scratch,"" select **Table**, **Roadmap**, or **Board**.
+   - **Template:** Select one of the built-in templates.
+5. Optionally review the template's fields, views, workflows, and insights.
+6. Enter a **Project name** and click **Create project**. [p065]
+
+User projects can track issues and pull requests from repositories owned by your personal account. [p065]",,,,
+blind_30,issues,clarify,I clicked New issue in a repository's Issues tab and now I see a list of options—what should I click next to fill out and submit my issue?,"Ask whether the user's issue fits one of the repository's available issue templates/forms or requires starting from a blank issue. | Explain both repository UI paths: if the issue matches a template, click Get started next to that issue type (`p034`); if the issue type is not included or you want a blank issue, click Open a blank issue (`p034`, `p050`), fill out the title and description (plus optional maintainer fields), and click Submit new issue.","p034,p050","p034,p044,p035,p086,p038","[p034]
+[Creating an issue > Creating an issue from a repository]
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click **[issue-opened] Issues**.
+
+   
+
+3. Click **New issue**.
+
+4. If your repository uses issue templates, next to the type of issue you'd like to open, click **Get started**.
+
+   If the type of issue you'd like to open isn't included in the available options, click **Open a blank issue**.
+
+   
+
+5. In the ""Title"" field, type a title for your issue.
+
+6. In the comment body field, type a description of your issue.
+   To cross-reference a related discussion, paste the discussion's URL into the issue description.
+
+   > [!TIP]
+   > As you type, GitHub may suggest potential duplicate issues that already exist in the repository. If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one. These suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown. The suggestions are non-blocking and do not prevent you from creating your issue.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p044]
+[Creating an issue > Creating an issue with Copilot Chat on GitHub]
+> [!NOTE]
+> This feature is in public preview and subject to change.
+
+Creating issues manually can be repetitive and time-consuming. With Copilot, you can create issues faster by prompting in natural language, or even by uploading a screenshot. Copilot fills out the title, body, labels, assignees, and more, using your repository’s templates and structure. See [Using GitHub Copilot to create or update issues](/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/use-copilot-to-create-or-update-issues).
+
+---
+
+[p035]
+[Creating an issue > Creating an issue from a comment]
+You can open a new issue from a comment in an issue or pull request. When you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted.
+
+1. Navigate to the comment that you would like to open an issue from.
+
+2. In that comment, click [Show options].
+
+   
+
+3. Click **Reference in new issue**.
+
+4. Use the ""Repository"" dropdown menu, and select the repository you want to open the issue in.
+
+5. Type a descriptive title and body for the issue.
+
+6. Click **Create issue**.
+
+7. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+8. When you're finished, click **Submit new issue**.
+
+---
+
+[p086]
+[Quickstart for Projects > Configuring built-in automation]
+Next, configure the auto-add workflow to automatically add issues opened in a repository with a specific label to your project.
+
+1. Navigate to your project.
+
+2. In the top-right, click [The menu icon] to open the menu.
+
+   
+
+3. In the menu, click **[workflow] Workflows**.
+
+4. In the ""Default workflows"" list, click **Auto-add to project**.
+
+5. To start editing the workflow, in the top right, click **Edit**.
+
+   
+
+6. Under ""Filters,"" select the repository you want to add items from.
+
+7. Next to the repository selection, type the filter criteria you want items to match before they are automatically added to your project. For example, to catch all issues and pull requests opened with the label ""question,"" use `is:issue,pr label:question`.
+
+8. To enable the new workflow, click **Save and turn on workflow**.
+
+Finally, add a built in workflow to set the status to **Todo** when an item is added to your project.
+
+1. In the top-right, click [The menu icon] to open the menu.
+   
+2. In the menu, click **[workflow] Workflows**.
+3. Under **Default workflows**, click **Item added to project**.
+4. Next to **When**, ensure that both `issues` and `pull requests` are selected.
+5. Next to **Set**, select **Status:Todo**.
+6. Click the **Disabled** toggle to enable the workflow.
+
+For more information on automating your project and other default workflows you can configure to keep your project items up to date, see [Automating your project](/en/issues/planning-and-tracking-with-projects/automating-your-project).
+
+---
+
+[p038]
+[Creating an issue > Creating an issue from discussion]
+People with triage permission to a repository can create an issue from a discussion.
+
+When you create an issue from a discussion, the contents of the discussion post will be automatically included in the issue body, and any labels will be retained. Creating an issue from a discussion does not convert the discussion to an issue or delete the existing discussion. For more information about GitHub Discussions, see [About discussions](/en/discussions/collaborating-with-your-community-using-discussions/about-discussions).
+
+1. Under your repository or organization name, click **[comment-discussion] Discussions**.
+
+   
+
+2. In the list of discussions, click the discussion you want to view.
+
+3. In the right sidebar, click **[issue-opened] Create issue from discussion**.
+
+   
+
+4. In the ""Title"" field, type a title for your issue.
+
+5. In the comment body field, type a description of your issue.
+
+6. If you're a project maintainer, you can [assign the issue to someone](/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users), [add it to a project](/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project#assigning-a-project-from-within-an-issue-or-pull-request), [associate it with a milestone](/en/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests), [set the issue type](/en/issues/tracking-your-work-with-issues/using-issues/editing-an-issue#adding-or-changing-the-issue-type), or [apply a label](/en/issues/using-labels-and-milestones-to-track-work/managing-labels).
+
+7. When you're finished, click **Submit new issue**.","If your repository uses issue templates, click **Get started** next to the type of issue you want to open. If the type you want isn't listed, click **Open a blank issue** [p034].
+
+Then enter a title in the ""Title"" field and a description in the comment body field, and click **Submit new issue** when finished [p034].",,,,

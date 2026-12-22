@@ -1,0 +1,89 @@
+{
+  "run_id": "benchmark_live_v1",
+  "run_dir": "runs\\benchmark_live_v1",
+  "created_at_utc": "2026-12-14T08:49:52.747544+00:00",
+  "mode": "live",
+  "judge_model_requested": "deepseek-reasoner",
+  "observed_judge_models": [
+    "deepseek-flash"
+  ],
+  "finish_reason_counts": {
+    "stop": 159,
+    "length": 1
+  },
+  "rubric_version": "rubric_v2",
+  "rubric_prompt_sha256": "5b4ef055fc4da6ae6e5bc1e0783fa8638e646bbe60c771840784f7dbf6343e86",
+  "pricing_version": "2026-12-deepseek-v1",
+  "total_expected": 160,
+  "eligible_target_records": 160,
+  "skipped_incomplete_target_count": 0,
+  "total_completed": 159,
+  "incomplete": true,
+  "status_counts": {
+    "completed": 159,
+    "invalid_response": 1
+  },
+  "cache_hits": 1,
+  "reused_completed_on_resume": 0,
+  "uncertain_routed_total": 4,
+  "retries_total": 3,
+  "unpriced_attempts_count": 0,
+  "budget": {
+    "max_requests": 220,
+    "requests_made": 162,
+    "provider_attempts_made": 162,
+    "cumulative_provider_attempts": 162,
+    "max_retries_per_call": 2,
+    "budget_exceeded": false
+  },
+  "judge_latency_ms": {
+    "p50": 2486.03,
+    "p95": 8085.39
+  },
+  "judge_usage_new_calls": {
+    "prompt_tokens": 381693,
+    "completion_tokens": 119916,
+    "cached_tokens": 148992,
+    "reasoning_tokens": 98100
+  },
+  "judge_estimated_cost_usd": 0.214604,
+  "cost_is_estimate": true,
+  "per_version_judge_summary": {
+    "v1_baseline": {
+      "judged_count": 80,
+      "behavior_pass": 70,
+      "behavior_fail": 10,
+      "correctness_pass": 40,
+      "correctness_fail": 18,
+      "correctness_na": 20,
+      "groundedness_pass": 79,
+      "groundedness_fail": 1,
+      "uncertain_routed": 2,
+      "failure_attributions": {
+        "both": 1,
+        "generation_failure": 10,
+        "none": 60,
+        "retrieval_failure": 7,
+        "uncertain": 2
+      }
+    },
+    "v2_candidate": {
+      "judged_count": 79,
+      "behavior_pass": 54,
+      "behavior_fail": 24,
+      "correctness_pass": 40,
+      "correctness_fail": 32,
+      "correctness_na": 6,
+      "groundedness_pass": 52,
+      "groundedness_fail": 27,
+      "uncertain_routed": 2,
+      "failure_attributions": {
+        "both": 7,
+        "generation_failure": 25,
+        "none": 40,
+        "retrieval_failure": 7,
+        "uncertain": 0
+      }
+    }
+  }
+}

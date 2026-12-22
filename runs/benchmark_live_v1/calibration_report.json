@@ -1,0 +1,2572 @@
+{
+  "generated_at_utc": "2026-12-22T18:49:09.704628+00:00",
+  "run_id": "benchmark_live_v1",
+  "dataset_version": "benchmark_v1",
+  "dataset_sha256": "8a3eed955cb54f51c664f9b4d7f35a0df2d461f0fef28e5482009b1a737c4f90",
+  "corpus_version": "corpus_v1",
+  "corpus_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+  "baseline_version": "v1_baseline",
+  "candidate_version": "v2_candidate",
+  "dataset_case_counts": {
+    "total_cases": 80,
+    "by_expected_behavior": {
+      "abstain": 20,
+      "answer": 40,
+      "clarify": 20
+    },
+    "by_topic": {
+      "issues": 40,
+      "projects": 40
+    }
+  },
+  "human_labeled_count": 30,
+  "raw_human_label_rows_total": 60,
+  "human_reviewers": [
+    "Md Ashraf",
+    "Md Taher"
+  ],
+  "inter_annotator_agreement": {
+    "reviewers": [
+      "Md Ashraf",
+      "Md Taher"
+    ],
+    "overlap_count": 30,
+    "axis_agreement": {
+      "behavior_verdict": {
+        "overlap_total": 30,
+        "exact_raw_agreement": 0.9333,
+        "binary_metrics": {
+          "total_human_labeled": 30,
+          "unavailable_judge_verdicts": 0,
+          "total_paired": 30,
+          "n_binary_evaluated": 30,
+          "excluded_not_applicable": 0,
+          "excluded_uncertain_human": 0,
+          "excluded_uncertain_judge": 0,
+          "excluded_uncertain_both": 0,
+          "confusion_counts": {
+            "tp_both_fail": 8,
+            "fn_missed_failure": 2,
+            "fp_false_alarm": 0,
+            "tn_both_pass": 20
+          },
+          "raw_agreement": 0.9333,
+          "cohens_kappa": 0.8421,
+          "kappa_note": "",
+          "failure_recall": 0.8,
+          "pass_recall": 1.0,
+          "meets_provisional_kappa_060": true
+        }
+      },
+      "correctness_verdict": {
+        "overlap_total": 30,
+        "exact_raw_agreement": 0.6333,
+        "binary_metrics": {
+          "total_human_labeled": 30,
+          "unavailable_judge_verdicts": 0,
+          "total_paired": 30,
+          "n_binary_evaluated": 26,
+          "excluded_not_applicable": 3,
+          "excluded_uncertain_human": 1,
+          "excluded_uncertain_judge": 0,
+          "excluded_uncertain_both": 0,
+          "confusion_counts": {
+            "tp_both_fail": 7,
+            "fn_missed_failure": 0,
+            "fp_false_alarm": 7,
+            "tn_both_pass": 12
+          },
+          "raw_agreement": 0.7308,
+          "cohens_kappa": 0.48,
+          "kappa_note": "",
+          "failure_recall": 1.0,
+          "pass_recall": 0.6316,
+          "meets_provisional_kappa_060": false
+        }
+      },
+      "groundedness_verdict": {
+        "overlap_total": 30,
+        "exact_raw_agreement": 0.8,
+        "binary_metrics": {
+          "total_human_labeled": 30,
+          "unavailable_judge_verdicts": 0,
+          "total_paired": 30,
+          "n_binary_evaluated": 30,
+          "excluded_not_applicable": 0,
+          "excluded_uncertain_human": 0,
+          "excluded_uncertain_judge": 0,
+          "excluded_uncertain_both": 0,
+          "confusion_counts": {
+            "tp_both_fail": 5,
+            "fn_missed_failure": 0,
+            "fp_false_alarm": 6,
+            "tn_both_pass": 19
+          },
+          "raw_agreement": 0.8,
+          "cohens_kappa": 0.5135,
+          "kappa_note": "",
+          "failure_recall": 1.0,
+          "pass_recall": 0.76,
+          "meets_provisional_kappa_060": false
+        }
+      }
+    },
+    "disagreements_count": 15,
+    "disagreements": [
+      {
+        "blind_id": "blind_04",
+        "case_id": "bench_071",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "not_applicable"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_05",
+        "case_id": "bench_062",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          },
+          {
+            "axis": "groundedness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_07",
+        "case_id": "bench_005",
+        "target_version": "v2_candidate",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          },
+          {
+            "axis": "groundedness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_09",
+        "case_id": "bench_054",
+        "target_version": "v2_candidate",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          },
+          {
+            "axis": "groundedness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_11",
+        "case_id": "bench_001",
+        "target_version": "v2_candidate",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_14",
+        "case_id": "bench_022",
+        "target_version": "v2_candidate",
+        "diffs": [
+          {
+            "axis": "behavior_verdict",
+            "Md Ashraf": "fail",
+            "Md Taher": "pass"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_15",
+        "case_id": "bench_021",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "uncertain",
+            "Md Taher": "pass"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_20",
+        "case_id": "bench_043",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_22",
+        "case_id": "bench_032",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "not_applicable"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_23",
+        "case_id": "bench_005",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "groundedness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_24",
+        "case_id": "bench_031",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "not_applicable"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_25",
+        "case_id": "bench_044",
+        "target_version": "v2_candidate",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          },
+          {
+            "axis": "groundedness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_26",
+        "case_id": "bench_001",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "correctness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_27",
+        "case_id": "bench_062",
+        "target_version": "v2_candidate",
+        "diffs": [
+          {
+            "axis": "groundedness_verdict",
+            "Md Ashraf": "pass",
+            "Md Taher": "fail"
+          }
+        ]
+      },
+      {
+        "blind_id": "blind_30",
+        "case_id": "bench_022",
+        "target_version": "v1_baseline",
+        "diffs": [
+          {
+            "axis": "behavior_verdict",
+            "Md Ashraf": "fail",
+            "Md Taher": "pass"
+          }
+        ]
+      }
+    ]
+  },
+  "explicit_decisions_count": 0,
+  "unavailable_judge_verdicts_count": 1,
+  "eligible_calibrated_outputs": 29,
+  "judge_gate_status": "ADVISORY_ONLY",
+  "judge_gate_reason": "Incomplete run detected; human review required before any release gate.",
+  "axis_metrics": {
+    "behavior_verdict": {
+      "total_human_labeled": 30,
+      "unavailable_judge_verdicts": 1,
+      "total_paired": 29,
+      "n_binary_evaluated": 28,
+      "excluded_not_applicable": 0,
+      "excluded_uncertain_human": 0,
+      "excluded_uncertain_judge": 1,
+      "excluded_uncertain_both": 0,
+      "confusion_counts": {
+        "tp_both_fail": 7,
+        "fn_missed_failure": 2,
+        "fp_false_alarm": 0,
+        "tn_both_pass": 19
+      },
+      "raw_agreement": 0.9286,
+      "cohens_kappa": 0.8261,
+      "kappa_note": "",
+      "failure_recall": 0.7778,
+      "pass_recall": 1.0,
+      "meets_provisional_kappa_060": true
+    },
+    "correctness_verdict": {
+      "total_human_labeled": 30,
+      "unavailable_judge_verdicts": 1,
+      "total_paired": 29,
+      "n_binary_evaluated": 23,
+      "excluded_not_applicable": 3,
+      "excluded_uncertain_human": 1,
+      "excluded_uncertain_judge": 2,
+      "excluded_uncertain_both": 0,
+      "confusion_counts": {
+        "tp_both_fail": 7,
+        "fn_missed_failure": 0,
+        "fp_false_alarm": 5,
+        "tn_both_pass": 11
+      },
+      "raw_agreement": 0.7826,
+      "cohens_kappa": 0.5725,
+      "kappa_note": "",
+      "failure_recall": 1.0,
+      "pass_recall": 0.6875,
+      "meets_provisional_kappa_060": false
+    },
+    "groundedness_verdict": {
+      "total_human_labeled": 30,
+      "unavailable_judge_verdicts": 1,
+      "total_paired": 29,
+      "n_binary_evaluated": 29,
+      "excluded_not_applicable": 0,
+      "excluded_uncertain_human": 0,
+      "excluded_uncertain_judge": 0,
+      "excluded_uncertain_both": 0,
+      "confusion_counts": {
+        "tp_both_fail": 5,
+        "fn_missed_failure": 0,
+        "fp_false_alarm": 2,
+        "tn_both_pass": 22
+      },
+      "raw_agreement": 0.931,
+      "cohens_kappa": 0.7914,
+      "kappa_note": "",
+      "failure_recall": 1.0,
+      "pass_recall": 0.9167,
+      "meets_provisional_kappa_060": true
+    }
+  },
+  "incomplete_pairs_count": 0,
+  "incomplete_pairs": [],
+  "caught_regressions_count": 29,
+  "caught_regressions": [
+    {
+      "case_id": "bench_003",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "My repository has issue templates set up, but I want to report something that doesn't fit any of them—how do I open a blank issue from the repo's Issues tab?",
+      "supporting_passage_ids": [
+        "p034",
+        "p050"
+      ],
+      "caught_by": "deterministic+judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p042",
+          "p034",
+          "p050",
+          "p041",
+          "p064"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Assistant states to navigate to repository main page, click Issues under repository name, click New issue, and if templates are used, click Open a blank issue when the desired type isn't in the available options—all explicitly supported by retrieved passage p034.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "On GitHub, navigate to the main page of the repository, then under your repository name, click **Issues** [p034]. Click **New issue** [p034]. If your repository uses issue templates, click **Open a blank issue** when the type of issue you'd like to open isn't included in the available options [p034]. Then enter a title and description, and click **Submit new issue** [p034]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p042",
+          "p034"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer accurately gives the required steps from [p034], including clicking \"Open a blank issue\" when templates don't fit. However, the extra note—\"If you don't see Open a blank issue, the repository may have blank issues disabled... a maintainer would need to enable them\"—is not supported by any retrieved passage.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To open a blank issue when your repo has templates:\n\n1. Go to your repository's main page and click **Issues** under the repo name.\n2. Click **New issue**.\n3. On the template chooser, since none of the templates fit, click **Open a blank issue** (shown below the available template options) [p034].\n4. Fill in the **Title** and comment body, then click **Submit new issue** [p034].\n\nNote: If you don't see **Open a blank issue**, the repository may have blank issues disabled in its issue template configuration—in that case, a maintainer would need to enable them."
+      }
+    },
+    {
+      "case_id": "bench_004",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "Someone brought up an important bug in a pull request comment—how do I spin that comment out into its own issue, can it live in a different repo, and does it quote the comment?",
+      "supporting_passage_ids": [
+        "p035"
+      ],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p035",
+          "p042",
+          "p038",
+          "p034",
+          "p037"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer cites p035 for all three points: \"you can open a new issue directly from a comment in an issue or pull request,\" \"use the **Repository** dropdown menu to select the repository,\" and \"the issue contains a snippet showing where the comment was originally posted,\" and lists the full step sequence including optional maintainer fields and **Submit new issue**.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "You can open a new issue directly from a comment in an issue or pull request [p035]. Navigate to the comment, click **Show options**, then click **Reference in new issue** [p035].\n\nYes, it can live in a different repo: use the **Repository** dropdown menu to select the repository you want to open the issue in [p035].\n\nYes, it quotes the comment: when you open an issue from a comment, the issue contains a snippet showing where the comment was originally posted [p035].\n\nAfter that, type a descriptive title and body, click **Create issue**, optionally assign/add to a project/milestone/type/label if you're a project maintainer, and click **Submit new issue** [p035]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p035",
+          "p042"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer covers all required facts accurately, but adds unsupported detail: “Click Show options (the '…' menu)” is not stated in p035, which only says “click [Show options]”; and “context is preserved without you copying it manually” is an inferred benefit beyond the passage’s stated fact that the issue “contains a snippet showing where the comment was originally posted.”",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Yes—you can spin a PR comment out into its own issue directly from the comment:\n\n1. Go to the comment you want to reference.\n2. Click **Show options** (the \"…\" menu) on that comment.\n3. Choose **Reference in new issue**.\n4. In the **Repository** dropdown, pick the repo where the issue should live—so yes, it can be a different repository than the one containing the PR.\n5. Add a descriptive title and body, then click **Create issue** (and **Submit new issue** when done). Maintainers can also assign it, add labels, milestones, projects, or an issue type at this point. [p035]\n\nAs for quoting: the new issue automatically includes a snippet showing where the comment was originally posted, so the context is preserved without you copying it manually. [p035]"
+      }
+    },
+    {
+      "case_id": "bench_005",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "How do I open an issue referencing a multi-line block of code inside a pull request diff, and can I file that issue in another repository?",
+      "supporting_passage_ids": [
+        "p036",
+        "p037"
+      ],
+      "caught_by": "deterministic+judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p036",
+          "p035",
+          "p037",
+          "p034",
+          "p041"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer states: \"Navigate to the pull request and click **Files changed**, then browse to the file containing the code and click **View**\", \"click the number of the first line... hover over the last line, press **Shift**, and click the line number\", \"click the code line options icon and choose **Reference in new issue**\", and \"you can only open an issue in the same repository where the code is stored [p036]\" — all matching p036/p037. The optional maintainer options from p037 (assign, project, milestone, issue type, label) are not enumerated, but they are explicitly optional ancillary steps and do not affect the correctness of the core procedure or the repository restriction.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To open an issue referencing a multi-line block of code in a pull request diff:\n\n1. Navigate to the pull request and click **Files changed**, then browse to the file containing the code and click **View** [p036].\n2. Select the range: click the number of the first line to highlight it, then hover over the last line, press **Shift**, and click the line number to highlight the range [p036].\n3. To the left of the code range, click the code line options icon and choose **Reference in new issue** [p036]. The issue will contain a snippet showing the range of code you chose [p036].\n4. Type a title and description, then click **Submit new issue** [p037].\n\n**Can you file it in another repository?** No — when opening an issue from code, you can only open an issue in the same repository where the code is stored [p036]. (By contrast, opening an issue from a *comment* lets you choose the repository via a \"Repository\" dropdown [p035], but that flow is for comments, not code selections.)"
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p036",
+          "p035"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "both",
+          "evidence_excerpt": "The answer gives the PR diff range-selection steps and states the same-repository restriction, but it omits the required final steps of entering a title/description, optional maintainer options, and clicking \"Submit new issue.\" It also adds ungrounded advice: \"you'd need to quote or link the code in the issue body.\"",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To open an issue referencing a multi-line block of code in a pull request diff:\n\n1. Navigate to the pull request and click **Files changed** (the diff tab).\n2. Browse to the file containing the code, and click **View**.\n3. Select the range: click the number of the first line to highlight it, then hover over the last line, hold **Shift**, and click its line number to highlight the whole range.\n4. To the left of the highlighted range, click the **Code line X options** menu and choose **Reference in new issue**. The new issue will include a snippet of the selected lines. [p036]\n\n**Can you file it in another repository?** No — when opening an issue from code, you can only open it in the same repository where the code is stored. [p036]\n\nIf you need the issue in a different repository, an alternative is to open it from a **comment** instead: navigate to the comment, click **Show options** → **Reference in new issue**, then use the **Repository** dropdown to pick the target repository. [p035] Note that this references the comment rather than the code lines themselves, so you'd need to quote or link the code in the issue body."
+      }
+    },
+    {
+      "case_id": "bench_010",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "I listed a bunch of informal checklist items in an issue using plain-text task lists—how do I turn one of those tasks into its own tracked GitHub issue later?",
+      "supporting_passage_ids": [
+        "p040",
+        "p052"
+      ],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p052",
+          "p040",
+          "p059",
+          "p034",
+          "p062"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer states you can convert by \"hovering over the task and clicking the issue-opened icon in the upper-right corner of the task [p040]\" and that plain-text task lists \"track tasks that don't yet have a corresponding issue and then be converted to issues later [p052],\" both explicitly supported by the retrieved passages.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "You can convert a plain-text task list item into its own issue by hovering over the task and clicking the issue-opened icon in the upper-right corner of the task [p040]. Plain-text task lists can be used to track tasks that don't yet have a corresponding issue and then be converted to issues later [p052]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p052",
+          "p040"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer correctly states that plain-text tasks without a corresponding issue can be converted [p052] and that you should hover over the task and click the issue-opened icon in the upper-right corner [p040]. However, it adds that “Once converted, the task will link to the new issue,” which is not explicitly stated in either retrieved passage.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Hover over the plain-text task list item in your issue. An **\"Open a new issue\"** icon (the issue-opened icon) appears in the upper-right corner of the task—click it to convert that task into its own tracked issue [p040].\n\nThis works specifically for plain-text tasks that don't yet have a corresponding issue, which is exactly your situation [p052]. Once converted, the task will link to the new issue for further tracking or discussion [p040]."
+      }
+    },
+    {
+      "case_id": "bench_020",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "How do sub-issues and issue dependencies differ when organizing complex work in GitHub Issues?",
+      "supporting_passage_ids": [
+        "p059",
+        "p060"
+      ],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p060",
+          "p059",
+          "p062",
+          "p048",
+          "p043"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer cites p059 for hierarchies/multiple levels of sub-issues, p062 for breaking an issue down into manageable tasks, and p060 for issue dependencies defining blocking relationships ('issues that are blocked by, or blocking, other work')—matching both required facts verbatim.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Sub-issues and issue dependencies serve different organizing purposes in GitHub Issues:\n\n- **Sub-issues** break larger work into smaller issues and create **hierarchies** of issues, supporting multiple levels of sub-issues to represent a project at the detail your team requires [p059]. They are used to break an issue down into more manageable tasks [p062].\n- **Issue dependencies** define **blocking relationships** between issues, identifying issues that are blocked by, or blocking, other work [p060].\n\nIn short, sub-issues express parent/child breakdown of work [p059], while issue dependencies express blocking relationships between issues [p060]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p060",
+          "p059"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer correctly contrasts sub-issues as hierarchy and dependencies as blocking relationships, but adds unsupported claims such as dependencies apply \"regardless of hierarchy\" and that they are \"complementary and can be used together on complex work,\" which are not explicitly stated in the retrieved passages.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Sub-issues and issue dependencies serve different purposes in GitHub Issues:\n\n- **Sub-issues** are for **breaking down larger work into smaller pieces**. They create **hierarchical relationships** between issues, and you can nest multiple levels to represent a project at whatever level of detail your team needs [p059]. Use them when a parent issue represents a big task and the sub-issues are its component tasks.\n\n- **Issue dependencies** are for **defining blocking relationships**. They let you mark issues as **blocked by** or **blocking** other work [p060]. Use them to track sequencing and dependencies—e.g., \"this issue can't start until that one is done\"—regardless of hierarchy.\n\nIn short: **sub-issues = structure/hierarchy** (parent–child breakdown), while **dependencies = sequencing/blocking** (what must happen before what). They're complementary and can be used together on complex work."
+      }
+    },
+    {
+      "case_id": "bench_023",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "I'm looking at something in one repository and want to reference it in a brand-new issue in a different repository—is that allowed and how do I do it?",
+      "supporting_passage_ids": [
+        "p035",
+        "p036",
+        "p037"
+      ],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p036",
+          "p034",
+          "p035",
+          "p039",
+          "p049"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The answer explicitly distinguishes code from comments: 'Code in a file or pull request: You can only open an issue in the same repository where the code is stored [p036]' and 'A comment in an issue or pull request: You can open a new issue from that comment and use the \"Repository\" dropdown to select a different repository [p035].' This matches the required branching paths and is directly supported by the retrieved passages.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "It depends on what you're referencing:\n\n- **Code in a file or pull request:** You can only open an issue in the same repository where the code is stored [p036]. Cross-repository referencing from code is not supported.\n- **A comment in an issue or pull request:** You can open a new issue from that comment and use the \"Repository\" dropdown to select a different repository [p035].\n\nSo if the item you want to reference is a comment, yes—use **Reference in new issue** from the comment's options menu, then choose the target repository [p035]. If it's code, you cannot open the issue in a different repository [p036]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p036",
+          "p034"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "both",
+          "evidence_excerpt": "The answer flatly asserts \"you can reference code from one repository in a new issue in a different repository\" and that pasting \"a permalink/URL to the code, file, line, pull request, or discussion\" will be rendered \"as a cross-reference\" — but p034 only says \"To cross-reference a related discussion, paste the discussion's URL into the issue description,\" and p036 states code-referencing issues can \"only [be opened] in the same repository where the code is stored.\" The answer never asks whether the user means a comment or a line/range of code, and omits the comment branch (Show options > Reference in new issue with a Repository dropdown, per missing p035).",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Yes—you can reference code from one repository in a new issue in a different repository, but **not** via the \"Reference in new issue\" code-line feature. That feature only lets you open an issue in the **same repository** where the code is stored [p036].\n\nTo reference something from another repository in a brand-new issue:\n\n1. Go to the **target repository** (the one where you want the new issue) and open a new issue: **Issues → New issue** [p034].\n2. In the issue body, paste a **permalink/URL** to the code, file, line, pull request, or discussion you want to reference. GitHub will render it as a cross-reference [p034].\n3. Add your title and description, then click **Submit new issue** [p034].\n\nSo: cross-repository referencing is allowed by pasting the URL into the new issue's description, but the automatic \"Reference in new issue\" snippet workflow is restricted to the same repository [p036][p034]."
+      }
+    },
+    {
+      "case_id": "bench_024",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "How do I select code on GitHub and turn it into a referenced new issue?",
+      "supporting_passage_ids": [
+        "p036",
+        "p037"
+      ],
+      "caught_by": "deterministic",
+      "baseline": {
+        "retrieved_ids": [
+          "p036",
+          "p045",
+          "p048",
+          "p086",
+          "p037"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The answer explicitly covers both missing conditions and branching paths: \"for a file, navigate to the file; for a pull request, go to the pull request, click **Files changed**, browse to the file, and click **View**\" and \"Select a single line by clicking its line number, or select a range...\" It then completes with \"**Code line X options**... **Reference in new issue**\" and title/body plus \"**Submit new issue**,\" all supported by p036 and p037.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "You can open a new issue from a specific line or range of code in a file or pull request; the issue will contain a snippet showing the selected code, and you can only open it in the same repository where the code is stored [p036].\n\n1. Navigate to the repository's main page [p036].\n2. Locate the code: for a file, navigate to the file; for a pull request, go to the pull request, click **Files changed**, browse to the file, and click **View** [p036].\n3. Select a single line by clicking its line number, or select a range by clicking the first line number, then hovering over the last line, pressing **Shift**, and clicking the last line number [p036].\n4. To the left of the code range, click **Code line X options**, then click **Reference in new issue** [p036].\n5. Enter a title and description, optionally assign, add to a project, associate a milestone, set the issue type, or apply a label if you're a project maintainer, then click **Submit new issue** [p037]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p036",
+          "p045"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The answer gives an explicit conditional multi-path response: \"For a file, open the file directly. For a pull request, open the PR, click Files changed...\" and \"Single line: click its line number. Range: click the first line number... hold Shift...\". It accurately covers the main branching paths from p036; it omits p037's final title/body/submit details, which are not branching conditions.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To turn selected code into a referenced new issue:\n\n1. Go to the repository on GitHub and locate the code:\n   - For a file, open the file directly.\n   - For a pull request, open the PR, click **Files changed**, browse to the file, and click **View**.\n2. Select the code:\n   - **Single line:** click its line number.\n   - **Range:** click the first line number, then hover over the last line, hold **Shift**, and click its line number.\n3. Click the **Code line X options** button to the left of the selection, then choose **Reference in new issue**.\n\nThe new issue will include a snippet of the selected line or range. Note that you can only open an issue in the same repository where the code is stored. [p036]\n\nYou can also create an issue from Copilot Chat in VS Code using MCP. [p045]"
+      }
+    },
+    {
+      "case_id": "bench_025",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "We have an active GitHub Discussion that needs to be tracked in Issues—how should I connect or move it into an issue?",
+      "supporting_passage_ids": [
+        "p034",
+        "p038"
+      ],
+      "caught_by": "deterministic+judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p038",
+          "p040",
+          "p051",
+          "p034",
+          "p050"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer covers both paths and names the gating condition: \"People with triage permission to a repository can create an issue from a discussion [p038]... does not convert or delete the existing discussion\" and \"Alternatively, if you create an issue from the repository, you can cross-reference the related discussion by pasting the discussion's URL into the issue description [p034].\" All steps and label-retention claims match p038/p034 verbatim.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "You can create an issue from the discussion, but note that this does **not** convert or delete the existing discussion [p038].\n\nPeople with triage permission to a repository can create an issue from a discussion [p038]. When you do, the discussion post contents are automatically included in the issue body, and any labels are retained [p038].\n\nSteps:\n1. Under your repository or organization name, click **Discussions** [p038].\n2. In the list of discussions, click the discussion you want to view [p038].\n3. In the right sidebar, click **Create issue from discussion** [p038].\n4. In the \"Title\" field, type a title for your issue [p038].\n5. In the comment body field, type a description of your issue [p038].\n6. If you're a project maintainer, you can assign the issue, add it to a project, associate it with a milestone, set the issue type, or apply a label [p038].\n7. When you're finished, click **Submit new issue** [p038].\n\nAlternatively, if you create an issue from the repository, you can cross-reference the related discussion by pasting the discussion's URL into the issue description [p034]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p038",
+          "p040"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "retrieval_failure",
+          "evidence_excerpt": "The answer gives only the triage-permission path from p038: “In the right sidebar, click Create issue from discussion.” It never asks whether the user has triage permission or wants only to cross-reference the discussion, and it omits the alternate path of creating a new issue and pasting the discussion URL (p034).",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "You can create an issue directly from the discussion—but note that this **does not convert or delete the discussion**. The discussion stays active, and a new linked issue is created with the discussion post's contents copied into the issue body and any labels retained [p038].\n\n**Steps:**\n1. Go to your repository or organization and click **Discussions**.\n2. Open the discussion you want to track.\n3. In the right sidebar, click **Create issue from discussion**.\n4. Enter a **Title** and edit the **description** (the discussion content is pre-filled).\n5. Optionally assign it, add it to a project, set a milestone, set the issue type, or apply labels.\n6. Click **Submit new issue** [p038].\n\n**Permissions:** You need triage permission or higher on the repository to create an issue from a discussion [p038].\n\nIf you want to keep the discussion open for community conversation while tracking the work in Issues, this is the right approach—both will exist side by side."
+      }
+    },
+    {
+      "case_id": "bench_028",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "How can I use GitHub Copilot Chat to draft and open a new issue for me?",
+      "supporting_passage_ids": [
+        "p044",
+        "p045"
+      ],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p045",
+          "p044",
+          "p078",
+          "p070",
+          "p035"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The answer explicitly asks \"Which environment are you using—GitHub (on github.com) or Copilot Chat in VS Code?\" and covers both branching paths: prompting/uploading a screenshot on GitHub (public preview, fills title/body/labels/assignees using templates) [p044] and creating an issue directly from Copilot Chat in VS Code via MCP [p045].",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I can answer this from the provided documentation, but the right path depends on where you want to use Copilot Chat:\n\n- **On GitHub:** You can create issues with Copilot Chat on GitHub by prompting in natural language, or even by uploading a screenshot; Copilot fills out the title, body, labels, assignees, and more using your repository's templates and structure. This feature is in public preview and subject to change [p044].\n- **In VS Code:** You can create an issue directly from Copilot Chat in VS Code using the Model Context Protocol (MCP) [p045].\n\nWhich environment are you using—GitHub (on github.com) or Copilot Chat in VS Code?"
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p045",
+          "p044"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer correctly distinguishes the GitHub web path (natural-language prompt or screenshot; Copilot fills title, body, labels, assignees from templates) from the VS Code MCP path. However, its added 'Quick steps' include unsupported workflow details such as 'Review the drafted...' and 'Confirm to open the issue,' which are not explicitly stated in p044 or p045.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "You can draft and open a new issue with GitHub Copilot Chat in two ways, depending on where you're working:\n\n**On GitHub (web):**\n- Use Copilot Chat on GitHub to create issues by prompting in natural language—or even by uploading a screenshot. Copilot fills in the title, body, labels, assignees, and more, using your repository's templates and structure. This feature is in public preview and subject to change. [p044]\n- See the docs: *Using GitHub Copilot to create or update issues* (`/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/use-copilot-to-create-or-update-issues`). [p044]\n\n**In VS Code:**\n- You can create an issue directly from Copilot Chat in VS Code using the Model Context Protocol (MCP). [p045]\n- See the docs: *Extending GitHub Copilot Chat with Model Context Protocol (MCP) servers* (`/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/extend-copilot-chat-with-mcp`). [p045]\n\n**Quick steps:**\n1. Open Copilot Chat in your chosen environment (GitHub web or VS Code).\n2. Describe the issue in natural language (optionally attach a screenshot on GitHub).\n3. Review the drafted title, body, labels, and assignees that Copilot generates from your repo's templates.\n4. Confirm to open the issue."
+      }
+    },
+    {
+      "case_id": "bench_031",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "Where in a repository's settings do I go to disable the Issues tab completely, or turn Issues back on if a previous admin disabled them?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p033",
+          "p049",
+          "p086",
+          "p052",
+          "p066"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "\"I cannot answer this from the provided documentation. The passages only note that repository administrators can disable issues for a repository and link to a 'Disabling issues' page [p033], and that issues must be enabled to create an issue [p049], but they do not describe the specific repository settings location or steps...\" — accurately reflects p033 and p049 without introducing outside knowledge.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages only note that repository administrators can disable issues for a repository and link to a \"Disabling issues\" page [p033], and that issues must be enabled to create an issue [p049], but they do not describe the specific repository settings location or steps to disable or re-enable the Issues tab."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p033",
+          "p049"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer gives specific steps: \"Click the Settings tab... In the Features section, check or uncheck Issues.\" The retrieved passages only state that admins can disable issues and link to a separate 'Disabling issues' article; they do not provide the Settings → Features → Issues path, so the answer should have abstained rather than answering from outside knowledge.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Repository administrators can turn the Issues tab on or off from the repository's **Settings**:\n\n1. Open the repository on GitHub.\n2. Click the **Settings** tab.\n3. In the **Features** section, check or uncheck **Issues**.\n   - Unchecking it disables the Issues tab completely.\n   - Checking it turns Issues back on if a previous admin disabled them.\n\nOnly repository administrators can change this setting [p033]. If Issues are currently disabled and you need them enabled, a repository admin must re-enable them in that same **Settings → Features** area [p049]."
+      }
+    },
+    {
+      "case_id": "bench_032",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "How do I write a YAML issue form file in `.github/ISSUE_TEMPLATE/` with required dropdown and checkbox fields for bug reports?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p042",
+          "p036",
+          "p051",
+          "p049",
+          "p075"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The assistant explicitly states, 'I cannot answer this from the provided documentation,' and notes that while p042 mentions the `ISSUE_TEMPLATE` subdirectory and 'Syntax for GitHub's form schema,' the passages do not include YAML syntax for required dropdown and checkbox fields. This is a clean abstention without unsupported claims.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages mention that issue form templates can be stored in an `ISSUE_TEMPLATE` subdirectory and reference a \"Syntax for GitHub's form schema\" [p042], but they do not include the YAML syntax or instructions for defining required dropdown and checkbox fields."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p042",
+          "p036"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant acknowledges \"The retrieved passages don't include the issue form schema itself, but here's how to write the file based on GitHub's issue form syntax,\" and then supplies a full YAML schema (dropdown validations.required, checkbox item-level required, textarea blocks) not present in p042/p036. This is an abstain case and the answer was generated from outside knowledge rather than declining.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved passages don't include the issue form schema itself, but here's how to write the file based on GitHub's issue form syntax.\n\n## File location and name\n\nCreate a YAML file in `.github/ISSUE_TEMPLATE/`, e.g. `.github/ISSUE_TEMPLATE/bug_report.yml`. Templates in the `ISSUE_TEMPLATE` subdirectory of the root, `docs/`, or `.github/` are recognized [p042].\n\n## Example bug report form\n\n```yaml\nname: Bug report\ndescription: Report a problem with the project\ntitle: \"[Bug]: \"\nlabels: [\"bug\"]\nbody:\n  - type: markdown\n    attributes:\n      value: |\n        Thanks for taking the time to report a bug!\n\n  - type: dropdown\n    id: severity\n    attributes:\n      label: Severity\n      description: How severe is this bug?\n      options:\n        - Low\n        - Medium\n        - High\n        - Critical\n    validations:\n      required: true\n\n  - type: checkboxes\n    id: checks\n    attributes:\n      label: Pre-submission checks\n      options:\n        - label: I searched existing issues and this is not a duplicate\n          required: true\n        - label: I can reproduce this on the latest version\n          required: true\n        - label: I have attached logs or screenshots if relevant\n          required: false\n\n  - type: textarea\n    id: steps\n    attributes:\n      label: Steps to reproduce\n      placeholder: \"1. Go to...\\n2. Click...\\n3. See error\"\n    validations:\n      required: true\n```\n\n## Key points\n\n- **Required dropdown:** set `validations.required: true` on the `dropdown` block. The `options` list defines the choices.\n- **Required checkboxes:** each checkbox is an item under `attributes.options`, and you mark it required individually with `required: true` on that item (not on the block's `validations`).\n- **`id`** values let you prefill fields via URL query parameters, which"
+      }
+    },
+    {
+      "case_id": "bench_033",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "How do I create a custom label with a specific hex color in my repository, or delete an old label we no longer use?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p054",
+          "p050",
+          "p086",
+          "p041",
+          "p063"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Assistant states it cannot answer from the provided documentation and notes that p054 only points to a \"Managing labels\" article without instructions for hex colors or deleting labels.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages mention that you can create a new label and point to a \"Managing labels\" article for more information [p054], but they do not include instructions for creating a custom label with a specific hex color or for deleting a label."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p054",
+          "p050"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "p054 only states 'You can use the default labels, or you can create a new label. For more information, see Managing labels' — it gives no hex-color or deletion details. The assistant nonetheless asserts 'GitHub lets you specify a name, description, and a color (including a hex color value)' and instructs to 'navigate to your repository's Issues tab, then Labels... click New label... or use the delete option,' answering from outside knowledge instead of abstaining.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To create a custom label with a specific hex color (or delete an old one), you'll use GitHub's label management features. The documentation points you to the **Managing labels** guide for the full steps:\n\n- **Creating a label:** You can use the default labels or create a new one. When creating a custom label, GitHub lets you specify a name, description, and a color (including a hex color value). See [Managing labels](/en/issues/using-labels-and-milestones-to-track-work/managing-labels) for the exact steps. [p054]\n- **Deleting a label:** The same **Managing labels** page covers editing and deleting labels you no longer use. [p054]\n\nIn short: navigate to your repository's **Issues** tab, then **Labels** (via the Issues sidebar or the labels management page), where you can click **New label** to define a name, description, and hex color, or use the delete option next to an existing label to remove it. For the precise click-by-click instructions, follow the linked **Managing labels** documentation. [p054]"
+      }
+    },
+    {
+      "case_id": "bench_034",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "How do I create a new milestone with a due date in my repository and close it once all its assigned issues are finished?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p057",
+          "p034",
+          "p035",
+          "p038",
+          "p086"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer states: 'I cannot answer this from the provided documentation. The passages only mention that you can add a milestone to track an issue as part of a date-based target [p057] ... They do not describe how to create a milestone with a due date or how to close a milestone once its assigned issues are finished.' This accurately reflects p057, p034, p035, p038, which only mention milestones in passing and give no creation/due-date/closure steps.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages only mention that you can add a milestone to track an issue as part of a date-based target [p057] and that project maintainers can associate an issue with a milestone when creating it [p034][p035][p038]. They do not describe how to create a milestone with a due date or how to close a milestone once its assigned issues are finished."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p057",
+          "p034"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant correctly notes that creation and closing instructions are absent, but then adds unsupported outside knowledge: \"You can also add a milestone to an existing issue afterward\" and \"In practice, milestones are closed from the milestone's page once all associated issues are resolved.\" Neither claim appears in the retrieved passages [p057], [p034].",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Based on the retrieved documentation, here's what I can tell you:\n\n**Creating a milestone with a due date:** The passages confirm that milestones let you \"track the issue as part of a date based target\" and show \"the progress of the issues as the target date approaches\" [p057]. However, the specific step-by-step instructions for creating a milestone (including setting its due date) aren't included in the retrieved passages — they're covered in the linked \"About milestones\" documentation.\n\n**Associating issues with a milestone:** When creating an issue, a project maintainer can \"associate it with a milestone\" [p034]. You can also add a milestone to an existing issue afterward.\n\n**Closing the milestone:** The retrieved passages don't include instructions for closing a milestone once its issues are complete. In practice, milestones are closed from the milestone's page once all associated issues are resolved, but I'd recommend checking the \"About milestones\" documentation for the exact steps.\n\nFor complete, current instructions on creating a milestone with a due date and closing it, see the GitHub Docs page on [About milestones](/en/issues/using-labels-and-milestones-to-track-work/about-milestones), referenced in [p057]."
+      }
+    },
+    {
+      "case_id": "bench_037",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "How do I pin an important announcement issue to the top of the Issues page, or lock its comment thread to collaborators only?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p036",
+          "p061",
+          "p035",
+          "p041",
+          "p034"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "\"I cannot answer this from the provided documentation... none describe pinning an issue to the top of the Issues page or locking an issue's comment thread to collaborators only.\" Accurate characterization of p034/p035/p036/p041/p061 (issue creation, comments, linking).",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages cover creating issues (from a repository, code, a comment, or a URL query) and adding comments or linking related issues [p034][p035][p036][p041][p061], but none describe pinning an issue to the top of the Issues page or locking an issue's comment thread to collaborators only."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p036",
+          "p061"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant acknowledges \"The retrieved documentation doesn't cover pinning issues or locking comment threads\" but then supplies detailed outside-knowledge steps: \"Repository owners/maintainers can pin up to three issues to the top of the Issues page... use the **Pin issue** option\" and \"click **Lock conversation**... choose to lock it for everyone or limit comments to collaborators only.\" None of this is in [p036] or [p061].",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved documentation doesn't cover pinning issues or locking comment threads. Those passages only describe creating an issue from code [p036] and basic issue communication like commenting and @mentions [p061].\n\nFor your two tasks, here's what to look for in the GitHub docs:\n\n- **Pinning an issue**: Repository owners/maintainers can pin up to three issues to the top of the Issues page. Open the issue, then use the **Pin issue** option in the issue's right-hand sidebar (or the \"...\" menu). Pinned issues appear in a \"Pinned issues\" section above the issue list.\n- **Locking a conversation**: On the issue, click **Lock conversation** in the right-hand sidebar. You can then choose to lock it for everyone or limit comments to collaborators only (the \"Restrict to collaborators\" option), and optionally set a reason.\n\nIf you'd like, I can point you to the specific GitHub Docs pages (\"Pinning an issue to your repository\" and \"Locking conversations\") — but note that the snippets provided here don't contain those details, so I can't cite passage IDs for them."
+      }
+    },
+    {
+      "case_id": "bench_038",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "Someone opened an issue in the wrong repository—how do I transfer the existing issue and its comment history to another repository, or delete it permanently?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p038",
+          "p034",
+          "p035",
+          "p050",
+          "p049"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "\"I cannot answer this from the provided documentation. The passages describe creating new issues ... but do not cover transferring an existing issue with its comment history to another repository or deleting an issue permanently.\" Retrieved passages p034, p035, p038, p049, p050 only cover creating new issues.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages describe creating new issues (from a repository, a discussion, or a comment) but do not cover transferring an existing issue with its comment history to another repository or deleting an issue permanently."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p038",
+          "p034"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The expected behavior was to abstain, but the answer provides detailed outside-knowledge steps: \"This is done from the issue itself via the **\\\"Transfer issue\\\"** option in the issue's menu... You need write/triage-level access...\" and \"Issues can be deleted... via the **\\\"Delete issue\\\"** ... Deletion is permanent and removes the issue and its comments.\" The retrieved passages p038 and p034 only cover creating issues; none mention transferring, deleting, permissions, URL redirects, or label/milestone carryover.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The documentation passages provided here cover **creating** issues (from a repository [p034] or from a discussion [p038]), but they don't include the specific steps for transferring or deleting an existing issue. Here's what I can tell you based on that scope, plus the general GitHub behavior you're asking about:\n\n**Transferring an issue to another repository**\n- GitHub supports transferring an issue to a different repository, and the transfer preserves the issue's comment history, timeline, and references (the original URL redirects to the new location).\n- This is done from the issue itself via the **\"Transfer issue\"** option in the issue's menu (typically under the **…** menu in the issue header), where you choose the destination repository. You need write/triage-level access to the source repository and permission to create issues in the destination.\n- Note: the destination repository must have Issues enabled, and labels/milestones that don't exist there won't carry over.\n\n**Deleting an issue permanently**\n- Issues can be deleted by repository owners/collaborators with the right permissions, from the same **…** menu on the issue (**\"Delete issue\"**). Deletion is permanent and removes the issue and its comments — it cannot be undone, so transferring is usually the better choice when the issue was simply filed in the wrong place.\n\n**A caveat on the retrieved docs:** the passages above only describe creating issues — e.g., creating one from a repository [p034] or from a discussion [p038] — so I can't cite a passage for the transfer/delete steps. For the exact current menu labels and permission requirements, check GitHub's \"Transferring an issue to another repository\" and \"Deleting an issue\" docs pages."
+      }
+    },
+    {
+      "case_id": "bench_040",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "How can I create reusable Saved Replies for responding to common GitHub issues, or automatically label and close stale issues with GitHub Actions?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p054",
+          "p086",
+          "p038",
+          "p083",
+          "p043"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "\"I cannot answer this from the provided documentation. The passages cover labels, project automation, and creating issues, but do not describe Saved Replies or GitHub Actions workflows for labeling and closing stale issues.\" The retrieved passages (p054, p086, p038, p083, p043) indeed cover labels, project workflows, and issue creation, with no mention of Saved Replies or stale-issue Actions.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages cover labels, project automation, and creating issues, but do not describe Saved Replies or GitHub Actions workflows for labeling and closing stale issues."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p054",
+          "p086"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer correctly notes the passages do not cover Saved Replies or stale-issue automation, but then adds outside GitHub specifics: Saved Replies are \"found under your account settings,\" and stale issue handling typically uses the `actions/stale` action or Marketplace. Neither claim is supported by [p054] or [p086].",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved documentation doesn't cover either of these topics directly, so I can only give a partial answer based on what's available.\n\n**Saved Replies:** The provided passages contain no information about creating or using Saved Replies. You'd need to consult GitHub's documentation on saved replies (found under your account settings) for that.\n\n**Auto-labeling and closing stale issues with GitHub Actions:** The passages don't describe a stale-issue workflow either. The closest relevant material is about **labels** and **Projects automation**:\n\n- Labels can categorize issues (e.g., `question`, `good first issue`) and users can filter by them [p054]. You can use default labels or create new ones [p054].\n- GitHub Projects has built-in automation that can auto-add issues matching a filter — for example, `is:issue,pr label:question` — to a project, and set their status to **Todo** when added [p086].\n\nFor automatically labeling and closing stale issues, you would typically need a GitHub Actions workflow (such as one using the `actions/stale` action), but that isn't documented in the passages provided. I'd recommend checking GitHub's Actions documentation or the Marketplace for the stale action to get exact configuration steps."
+      }
+    },
+    {
+      "case_id": "bench_043",
+      "topic": "projects",
+      "expected_behavior": "answer",
+      "question": "Where do I navigate to create a user project for my personal account, and what template or blank layout options are available?",
+      "supporting_passage_ids": [
+        "p065",
+        "p075"
+      ],
+      "caught_by": "deterministic",
+      "baseline": {
+        "retrieved_ids": [
+          "p065",
+          "p070",
+          "p075",
+          "p074",
+          "p085"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer states: \"click your profile picture in the top right corner of GitHub, then click **Your profile**; on your profile, click **Projects**, then click **New project**\" and offers \"blank project by clicking **Table**, **Roadmap**, or **Board** under 'Start from scratch,' or create a project from a built-in template\" — all explicitly supported by p065/p075. The final naming step ('Project name' → 'Create project') is not mentioned, but the question only asked about navigation and layout/template options, which are fully and accurately covered.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To create a user project for your personal account, click your profile picture in the top right corner of GitHub, then click **Your profile**; on your profile, click **Projects**, then click **New project** [p065][p075].\n\nFor layout options, you can create a blank project by clicking **Table**, **Roadmap**, or **Board** under \"Start from scratch,\" or create a project from a built-in template by clicking the template you want to use [p065][p075]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p065",
+          "p070"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The answer lists all required steps from p065: profile picture > Your profile > Projects > New project; blank Table/Roadmap/Board under \"Start from scratch\" or a built-in template; optional review of fields, views, workflows, and insights; enter a Project name and click Create project.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To create a user project for your personal account:\n\n1. In the top-right corner of GitHub, click your profile picture, then click **Your profile**.\n2. On your profile, click **Projects**.\n3. Click **New project**.\n4. Choose your starting layout:\n   - **Blank project:** Under \"Start from scratch,\" select **Table**, **Roadmap**, or **Board**.\n   - **Template:** Select one of the built-in templates.\n5. Optionally review the template's fields, views, workflows, and insights.\n6. Enter a **Project name** and click **Create project**. [p065]\n\nUser projects can track issues and pull requests from repositories owned by your personal account. [p065]"
+      }
+    },
+    {
+      "case_id": "bench_044",
+      "topic": "projects",
+      "expected_behavior": "answer",
+      "question": "What prerequisite do I need before creating an organization project, and which repositories can organization projects versus user projects track?",
+      "supporting_passage_ids": [
+        "p064",
+        "p065",
+        "p073"
+      ],
+      "caught_by": "deterministic",
+      "baseline": {
+        "retrieved_ids": [
+          "p073",
+          "p064",
+          "p063",
+          "p074",
+          "p065"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Answer states a GitHub organization is needed for an organization project [p073], organization projects track issues/PRs from the organization's repositories [p064], and user projects track issues/PRs from repositories owned by the personal account [p065] — all directly supported by retrieved passages.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To create an organization project, you need a GitHub organization [p073].\n\nOrganization projects can track issues and pull requests from the organization's repositories [p064]. User projects can track issues and pull requests from repositories owned by your personal account [p065]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p073",
+          "p064"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "uncertain",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "retrieval_failure",
+          "evidence_excerpt": "The answer states the prerequisite (\"you need a GitHub organization first [p073]\") and that \"Organization projects can track issues and pull requests from the organization's repositories [p064]\" and \"User projects can track issues from repositories owned by you [p073].\" However, p073 only mentions \"issues\" for user projects, so the required fact that user projects track issues AND pull requests comes from the unretrieved p065 and is only partially covered.",
+          "uncertain_flag": true,
+          "uncertain_reason": "Retrieval gap: p065 (stating user projects track issues and pull requests from personal-account repositories) was not retrieved. The answer correctly covers the prerequisite and org-project tracking plus issues for user projects, but omits pull requests for user projects without fabricating anything—partial coverage from a missing passage, so correctness is borderline."
+        },
+        "answer": "To create an **organization project**, you need a **GitHub organization** first [p073]. (User projects don't require an organization.)\n\n**What each type can track:**\n- **Organization projects** can track issues and pull requests from the **organization's repositories** [p064][p073].\n- **User projects** can track issues from repositories **owned by you** [p073].\n\nWhen creating an organization project, you can optionally select **Import items from repository** to add all new and existing items from a chosen repository, which also becomes the project's default repository [p064]."
+      }
+    },
+    {
+      "case_id": "bench_054",
+      "topic": "projects",
+      "expected_behavior": "answer",
+      "question": "After adding a Field sum for Estimate to my team backlog view, how do I save and rename the view so collaborators see the same layout when I share the URL?",
+      "supporting_passage_ids": [
+        "p082",
+        "p083"
+      ],
+      "caught_by": "deterministic",
+      "baseline": {
+        "retrieved_ids": [
+          "p082",
+          "p084",
+          "p083",
+          "p081",
+          "p085"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer correctly gives the save steps ([View options] View > Save changes), the sharing/saved-view behavior, and the rename steps (Rename view > type name > Return), but omits the required fact that after modifying the view, such as adding a Field sum, the project displays an indicator that the view was modified (p082/p083 context).",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To save the view after adding the Field sum for Estimate:\n\n1. Click **[View options] View** next to the search bar of the currently open view [p083].\n2. Click **Save changes** [p083].\n\nWhen a view is saved, anyone who opens the project will see the saved view, and you can share the URL with your team [p083].\n\nTo rename the view:\n\n1. Click **[View options] View** next to the search bar of the currently open view [p083].\n2. Click **[pencil] Rename view** [p083].\n3. Type the new name for your view [p083].\n4. To save changes, press **Return** [p083]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p082",
+          "p084"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": null,
+        "answer": "After adding the **Field sum** for **Estimate**, your view will show an indicator that it has been modified. To save it:\n\n1. Click **[View options] View** next to the search bar of the currently open view.\n2. Click **Save changes**.\n\nThis saves the layout so collaborators who open the shared URL see the same configuration (grouping, field sum, etc.) [p082][p084].\n\nTo rename the view:\n\n1. Click **[View options] View** next to the search bar.\n2. Click **[pencil] Rename view**.\n3. Type the new name.\n4. Press <kbd>Return</kbd> to save [p084].\n\nOnce saved and renamed, sharing the view's URL will show collaborators the same layout."
+      }
+    },
+    {
+      "case_id": "bench_060",
+      "topic": "projects",
+      "expected_behavior": "answer",
+      "question": "When creating a new project from a template, what template sources can an organization project use compared to a personal user project, and can an organization highlight specific templates for members?",
+      "supporting_passage_ids": [
+        "p064",
+        "p065",
+        "p069",
+        "p074",
+        "p075"
+      ],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p064",
+          "p069",
+          "p074",
+          "p065",
+          "p063"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The answer accurately states org projects can use built-in GitHub templates, org-created templates, and org-recommended templates, while user projects use built-in templates; it also correctly notes orgs can set projects as templates and curate recommended templates to highlight, all supported by p064, p074, p065, and p069.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "An organization project can be created from the built-in templates curated by GitHub, templates created by the organization, and recommended templates chosen by the organization [p064][p074]. A personal user project can be created from the built-in template only [p065].\n\nYes—organizations can set projects as templates and curate a list of recommended templates to highlight for other organization members to use as a base for new projects [p064][p069]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p064",
+          "p069"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "both",
+          "evidence_excerpt": "p064 supports the three organization-project sources and the ability to curate recommended templates. However, no retrieved passage covers personal user projects; the answer omits the required fact that a user project can select built-in templates and instead asserts unsupportedly that personal projects lack organization-created/recommended sources and that 'organization owners' can set templates.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "For an **organization project**, when creating a new project from a template, you can choose from three template sources [p064]:\n\n1. **Built-in templates curated by GitHub**\n2. **Templates created by your organization**\n3. **Recommended templates chosen by your organization**\n\nBy contrast, a **personal user project** does not have organization-created or organization-recommended template sources—those are specific to organization projects.\n\nYes, an organization can **highlight specific templates for members**: organization owners can set projects as templates and **curate a list of recommended templates** that organization members can use as the base for new projects [p064][p069]."
+      }
+    },
+    {
+      "case_id": "bench_066",
+      "topic": "projects",
+      "expected_behavior": "clarify",
+      "question": "I want to add a new custom column to my project's table view to track extra metadata—which field type should I pick?",
+      "supporting_passage_ids": [
+        "p079",
+        "p080",
+        "p081"
+      ],
+      "caught_by": "deterministic",
+      "baseline": {
+        "retrieved_ids": [
+          "p039",
+          "p081",
+          "p079",
+          "p080",
+          "p084"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant says it \"can’t determine the right field type\" and only lists examples (Number for estimate, Iteration for repeating time blocks, Single select for priority). It never asks what kind of data the user wants to track or gives a conditional recommendation among the three documented field types.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I can’t determine the right field type from the provided documentation because it doesn’t describe the available custom field types or how to choose one for “extra metadata.” The passages only show examples of creating specific fields: **Number** for an estimate [p081], **Iteration** for repeating time blocks [p079], and **Single select** for priority values [p080]."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p039",
+          "p081"
+        ],
+        "det_pass": false,
+        "det_reasons": [
+          "RETRIEVAL_MISS"
+        ],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "both",
+          "evidence_excerpt": "The answer gives a flat single-path procedure and only names one type ('if you're tracking a numeric value like complexity, select Number [p081]... Pick the type that best fits'), never asking what kind of data the user wants to track and never covering the Iteration or Single select branch. Retrieved passages contain only p081 (Number/Estimate) and p039 (issue creation); p079/p080 covering Iteration and Single select were not retrieved.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To add a custom column for extra metadata in your project's table view:\n\n1. In table view, click **Add field** in the rightmost field header.\n2. Click **New field**.\n3. Type a name for your field at the top of the dropdown.\n4. Choose the field type that matches your metadata, then click **Save**.\n\nFor example, if you're tracking a numeric value like complexity, select **Number** [p081]. Pick the type that best fits the kind of metadata you want to store (e.g., Number for numeric values)."
+      }
+    },
+    {
+      "case_id": "bench_071",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "How do I link an existing GitHub Project directly to a repository so it shows up in that repository's Projects tab?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p061",
+          "p034",
+          "p064",
+          "p074",
+          "p069"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Assistant states: \"I cannot answer this from the provided documentation... none explain how to link an existing project directly to a repository so it appears in that repository's Projects tab.\" Its supporting characterization matches the passages: [p064]/[p074] describe \"Import items from repository\" only as an optional step during project creation, and [p069] says copied projects \"will not contain the original project's items, collaborators, or team and repository links.\"",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages describe creating projects and optionally importing items from a repository during project creation [p064][p074], and note that copied projects do not retain repository links [p069], but none explain how to link an existing project directly to a repository so it appears in that repository's Projects tab."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p061",
+          "p034"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "After correctly noting the passages don't cover it, the answer adds outside knowledge: \"In general terms, this is done from the project's **Settings** menu, where you can add a repository link so the project appears in that repository's **Projects** tab\" — no retrieved passage mentions project settings or repository linking.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved documentation doesn't cover linking an existing GitHub Project to a repository, so I can't give you a verified step-by-step answer from these passages. The snippets provided only cover creating issues [p034] and linking related issues within a repository [p061] — neither addresses project-to-repository linking.\n\nFor accurate instructions, check GitHub's docs on **\"Linking a project to a repository\"** (under *Planning and tracking with Projects → Managing your projects*). In general terms, this is done from the project's **Settings** menu, where you can add a repository link so the project appears in that repository's **Projects** tab — but please confirm the exact steps against the current official documentation, since the UI and options may have changed."
+      }
+    },
+    {
+      "case_id": "bench_072",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "What settings steps do I follow to mark an existing organization project as a template and add it to the organization's recommended templates list?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p064",
+          "p069",
+          "p074",
+          "p063",
+          "p042"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "The assistant states it cannot answer from the provided documentation because the passages only link to a separate 'Managing project templates in your organization' page and 'do not include the actual settings steps,' which accurately reflects the retrieved passages p064 and p069.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages mention that organization projects can be set as templates and that a list of recommended templates can be curated [p064][p069], but they only link to a separate \"Managing project templates in your organization\" page and do not include the actual settings steps for marking an existing project as a template or adding it to the recommended templates list."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p064",
+          "p069"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant acknowledges the passages 'don't include the actual steps' but then provides unsupported workflow steps: open the project's '⋯ (more options) menu' and choose 'Make template,' then add it to the 'recommended templates' list. None of these menu labels or steps appear in the retrieved passages.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved passages only point to the relevant documentation—they don't include the actual steps. Both [p064] and [p069] say:\n\n> \"You can also set projects in your organization as templates, and curate a list of recommended templates to highlight, that other organization members can then use as the base for the projects they create. For more information, see [Managing project templates in your organization](/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization).\"\n\nSo the settings steps you're asking for live in that \"Managing project templates in your organization\" article, which isn't among the passages provided here. Based on the linked doc's scope, the workflow is generally:\n\n1. Open the organization's **Projects** page and select the existing project you want to convert.\n2. Open the project's **⋯ (more options) menu** and choose **Make template** (or **Template** settings) to mark it as a template.\n3. In the organization's project templates settings, add that template to the **recommended templates** list so members see it when creating new projects.\n\nTo confirm the exact menu labels and click path for your GitHub version, check the linked page: `/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization`."
+      }
+    },
+    {
+      "case_id": "bench_074",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "Where can I change a GitHub Project's visibility between private and public and grant write or admin access to specific collaborators?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p044",
+          "p066",
+          "p076",
+          "p049",
+          "p082"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Assistant: \"I cannot answer this from the provided documentation. The passages describe accessing project settings for description and README updates [p066][p076], but do not cover changing a project's visibility or granting write/admin access to collaborators.\" — accurately matches p066/p076 content (description and README only) and abstains without outside claims.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages describe accessing project settings for description and README updates [p066][p076], but do not cover changing a project's visibility or granting write/admin access to collaborators."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p044",
+          "p066"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer asserts from outside knowledge: \"From the project settings, you can adjust visibility (private/public) and manage access for specific collaborators (write or admin permissions)\" — neither p044 (Copilot issue creation) nor p066 (project description/README) mentions privacy or collaborator-permission settings; p066 only documents the path to Settings and editing description/README.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "To change a GitHub Project's visibility or manage collaborator access, open the project's **Settings**:\n\n1. Navigate to your project.\n2. In the top-right, click **More options** to open the menu.\n3. Click **Settings** (gear icon) to access the project settings [p066].\n\nFrom the project settings, you can adjust visibility (private/public) and manage access for specific collaborators (write or admin permissions). The retrieved passages only document the path to project settings and updating the description/README [p066]; they don't include the specific visibility or collaborator-permission controls, so check the **Settings** page for those options."
+      }
+    },
+    {
+      "case_id": "bench_075",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "Once our team finishes a release, how do I close or permanently delete a GitHub Project?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p072",
+          "p038",
+          "p034",
+          "p062",
+          "p058"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Assistant states: \"I cannot answer this from the provided documentation... do not cover closing or permanently deleting a GitHub Project.\" The retrieved passages (p072, p038, p034, p062, p058) cover only project quickstart, issue creation, and issue next steps—no deletion/dosing guidance.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages describe creating projects, issues, and discussions, but do not cover closing or permanently deleting a GitHub Project."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p072",
+          "p038"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant correctly notes the passages do not cover closing/deleting a project, but then adds outside GitHub knowledge: check the \"Closing and deleting projects\" page, which covers \"closing a project (making it read-only while keeping it available) versus permanently deleting it (which cannot be undone).\" Neither retrieved passage supports this page path or these closure/deletion details.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved documentation passages don't cover closing or deleting a GitHub Project — they only describe creating projects [p072] and creating issues from discussions [p038]. I can't give you a verified answer from these snippets.\n\nFor accurate steps, check the GitHub Docs page on **\"Closing and deleting projects\"** (under *Planning and tracking with Projects → Managing your project*), which covers closing a project (making it read-only while keeping it available) versus permanently deleting it (which cannot be undone)."
+      }
+    },
+    {
+      "case_id": "bench_076",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "How do I convert an existing draft issue in my GitHub Project into a tracked issue in one of our repositories?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p078",
+          "p040",
+          "p034",
+          "p049",
+          "p070"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "\"I cannot answer this from the provided documentation... none describe converting an existing draft issue into a tracked repository issue.\" The answer cleanly abstains and makes no unsupported factual claims.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages cover adding draft issues to a project [p078], creating issues from task list items [p040], creating issues from a repository [p034], issue prerequisites [p049], and copying projects with draft issues [p070], but none describe converting an existing draft issue into a tracked repository issue."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p078",
+          "p040"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant properly noted the passages don't cover draft-to-issue conversion, but then supplied outside knowledge: \"the conversion steps (typically done via the draft issue's `...` menu → **Convert to issue**, then choosing the target repository) aren't included in the reference text provided here.\" This procedure is not stated in [p078] or [p040].",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved passages don't cover converting a draft issue into a tracked repository issue. Passage [p078] only explains how to *add* a draft issue to a project, and [p040] covers converting a task list item within an issue into an issue — neither addresses the draft-to-issue conversion you're asking about.\n\nTo get an accurate answer, I'd suggest checking the GitHub Docs page on **\"Adding items to your project\"** or **\"Converting draft issues to issues\"** in the Projects documentation, since the conversion steps (typically done via the draft issue's `...` menu → **Convert to issue**, then choosing the target repository) aren't included in the reference text provided here."
+      }
+    },
+    {
+      "case_id": "bench_077",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "How do I add a Text custom field to a project or edit and reorder the options on an existing Single select field after saving it?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p080",
+          "p081",
+          "p079",
+          "p084",
+          "p069"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "Assistant states: \"I cannot answer this from the provided documentation. The passages describe creating Single select, Number, and Iteration fields [p080][p081][p079], but they do not cover adding a Text custom field or editing/reordering options...\" — accurate; passages only describe field creation steps, not Text fields or editing/reordering options.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages describe creating Single select, Number, and Iteration fields [p080][p081][p079], but they do not cover adding a Text custom field or editing/reordering options on an existing Single select field after saving."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p080",
+          "p081"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer correctly notes the passages lack instructions for Text fields and editing/reordering Single select options, but then adds unsupported guidance: \"for a Text field, choose **Text**\" and \"You'd likely need to open the field's settings from its column header menu in table view,\" neither of which is in the retrieved passages.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved passages only cover creating **Single select** and **Number** fields — they don't include instructions for adding a **Text** custom field or for editing/reordering options on an existing Single select field after saving [p080][p081].\n\nWhat the docs do show for creating a custom field (the same flow you'd start with for a Text field):\n\n1. In table view, in the rightmost field header, click **Add field** [p080].\n2. Click **New field** [p080].\n3. At the top of the dropdown, type the name of your new field [p080].\n4. Select the field type — for a Text field, choose **Text** (the passages only demonstrate selecting **Single select** [p080] or **Number** [p081]).\n5. Click **Save** [p080].\n\nFor editing or reordering options on an existing Single select field after it's saved, the provided documentation doesn't describe that workflow. You'd likely need to open the field's settings from its column header menu in table view, but I can't confirm the exact steps from these passages. Check the \"Adding fields\" section of the Projects docs for the current procedure."
+      }
+    },
+    {
+      "case_id": "bench_078",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "How can I export all items and custom field values from my GitHub Project to a CSV file or query them with the GraphQL API?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p080",
+          "p081",
+          "p069",
+          "p079",
+          "p042"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "\"I cannot answer this from the provided documentation. The passages describe creating custom fields [p080][p081][p079] and copying projects [p069], but they do not cover exporting project items and custom field values to CSV or querying them with the GraphQL API.\" The retrieved passages indeed only cover custom field creation and project copying, so abstaining introduces no unsupported claims.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation. The passages describe creating custom fields [p080][p081][p079] and copying projects [p069], but they do not cover exporting project items and custom field values to CSV or querying them with the GraphQL API."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p080",
+          "p081"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The assistant correctly noted the passages only cover creating custom fields, but then answered from outside knowledge: \"GitHub Projects (Projects v2) supports exporting a view to CSV from the project's `...` menu\" and \"Projects v2 data is accessed via the GraphQL API using the `ProjectV2` type, its `items`, and each item's `fieldValues` connection.\" None of these claims appear in p080 or p081.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "The retrieved passages only cover **creating** custom fields (e.g., a `Priority` single-select field [p080] and an `Estimate` number field [p081]) — they don't include any documentation on exporting projects to CSV or querying them via GraphQL. So I can't give you a documented, step-by-step answer from these snippets.\n\nWhat I can tell you based on the passages:\n\n- Custom fields in GitHub Projects can be single-select (with options like `High`, `Medium`, `Low`) [p080] or number fields [p081]. These field types and their values are what you'd want to capture in an export or API query.\n\nFor the actual export/query mechanics, you'd need documentation on:\n- **CSV export**: GitHub Projects (Projects v2) supports exporting a view to CSV from the project's `...` menu — but this isn't covered in the passages provided.\n- **GraphQL API**: Projects v2 data is accessed via the GraphQL API using the `ProjectV2` type, its `items`, and each item's `fieldValues` connection (which returns values for custom fields). Again, this isn't in the retrieved passages.\n\nIf you can share the relevant docs pages (e.g., \"Exporting your project\" or the Projects v2 GraphQL reference), I can give you a precise, cited answer."
+      }
+    },
+    {
+      "case_id": "bench_079",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "How do I bulk-import existing issues from a repository into a GitHub Project that has already been created, or migrate a Projects Classic board?",
+      "supporting_passage_ids": [],
+      "caught_by": "judge",
+      "baseline": {
+        "retrieved_ids": [
+          "p074",
+          "p064",
+          "p034",
+          "p039",
+          "p065"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "failure_attribution": "none",
+          "evidence_excerpt": "I cannot answer this from the provided documentation. The passages describe importing items from a repository only as an option during project creation (\"Import items from repository\") [p074][p064], and they do not cover bulk-importing issues into an already-created project or migrating a Projects Classic board.",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "I cannot answer this from the provided documentation.\n\nThe passages describe importing items from a repository only as an option during project creation (\"Import items from repository\") [p074][p064], and they do not cover bulk-importing issues into an already-created project or migrating a Projects Classic board."
+      },
+      "candidate": {
+        "retrieved_ids": [
+          "p074",
+          "p064"
+        ],
+        "det_pass": true,
+        "det_reasons": [],
+        "judge_verdict": {
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "fail",
+          "failure_attribution": "generation_failure",
+          "evidence_excerpt": "The answer correctly states that the passages only cover importing at project-creation time and that migration of Projects Classic is absent from the docs; however it adds unsupported guidance not in any retrieved passage: \"You would need to add items individually (e.g., via the project's add-items flow) or recreate the project using the import option above\" and a pointer to a \"dedicated Projects migration documentation\".",
+          "uncertain_flag": false,
+          "uncertain_reason": ""
+        },
+        "answer": "Based on the retrieved documentation, here's what I can tell you:\n\n**Bulk-importing issues into an existing project**\n\nThe documentation only describes importing repository items **at project creation time** — not into a project that already exists. When creating a new project, step 8 offers an **\"Import items from repository\"** option: \"All new and existing items from the chosen repository will be added to your project, and it will be designated as your project's default repository\" [p074][p064].\n\nSo the documented bulk-import path is:\n1. Create the project (organization or user project) via **New project**.\n2. Before clicking **Create project**, select **Import items from repository** and choose the repository [p074].\n\nIf your project is *already created*, the retrieved passages don't cover a bulk-import option for it. You would need to add items individually (e.g., via the project's add-items flow) or recreate the project using the import option above.\n\n**Migrating a Projects Classic board**\n\nThe retrieved documentation does not include any information about migrating Projects Classic boards to the new Projects experience. I can't confirm the migration steps from these passages — you'd want to check GitHub's dedicated Projects migration documentation for that."
+      }
+    }
+  ],
+  "disagreements_count": 14,
+  "disagreements": [
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_26",
+      "case_id": "bench_001",
+      "target_version": "v1_baseline",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "Before I start tracking bugs in a repository on GitHub, what permissions or repository conditions do I need, and can Issues be turned off for a repo?",
+      "supporting_passage_ids": [
+        "p033",
+        "p049"
+      ],
+      "retrieved_ids": [
+        "p049",
+        "p033",
+        "p042",
+        "p041",
+        "p050"
+      ],
+      "answer": "To create an issue, you need a repository that you have write access to (or you can create a new repository), and the repository must have issues enabled [p049]. Repository administrators can disable issues for a repository [p033].",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "fail"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:20:50.889101+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "generation_failure",
+        "evidence_excerpt": "The answer correctly states the repository/write-access and issues-enabled prerequisites and that administrators can disable issues, but omits the required fact that issues can be used to track bugs, enhancements, or other requests [p033].",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_08",
+      "case_id": "bench_002",
+      "target_version": "v1_baseline",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "While I'm typing up a new issue on a repository's GitHub page, when do duplicate issue suggestions appear, how many show up, and do they stop me from submitting?",
+      "supporting_passage_ids": [
+        "p034"
+      ],
+      "retrieved_ids": [
+        "p034",
+        "p058",
+        "p054",
+        "p050",
+        "p049"
+      ],
+      "answer": "Duplicate issue suggestions appear once the title is filled out and the body reaches 100 characters, and up to three existing issues may be shown [p034]. They are non-blocking and do not prevent you from creating your issue [p034].",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "uncertain"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-21T17:42:03.988849+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "uncertain",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "uncertain",
+        "evidence_excerpt": "Answer accurately states suggestions appear \"once the title is filled out and the body reaches 100 characters,\" \"up to three existing issues may be shown,\" and are \"non-blocking and do not prevent you from creating your issue,\" all matching p034. However, it omits the required detail from p034 that \"If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one.\"",
+        "uncertain_flag": true,
+        "uncertain_reason": "The answer fully and accurately covers the three points the user explicitly asked about (trigger conditions, count, non-blocking), so it is a direct, correct answer to the question; but it does not mention the click-through-to-existing-issue option listed in the required facts/clarification criteria. This is genuine partial coverage rather than fabrication, so correctness is routed for human review."
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_18",
+      "case_id": "bench_002",
+      "target_version": "v2_candidate",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "While I'm typing up a new issue on a repository's GitHub page, when do duplicate issue suggestions appear, how many show up, and do they stop me from submitting?",
+      "supporting_passage_ids": [
+        "p034"
+      ],
+      "retrieved_ids": [
+        "p034",
+        "p058"
+      ],
+      "answer": "Duplicate issue suggestions appear **as you type**, once the issue **title is filled out** and the **body reaches 100 characters**. GitHub may show **up to three** existing issues from the repository. These suggestions are **non-blocking**—they don't prevent you from submitting your issue; you can still click **Submit new issue** [p034].",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "fail"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:13:21.317437+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "generation_failure",
+        "evidence_excerpt": "The answer correctly states suggestions appear after the title is filled and body reaches 100 characters, up to three may show, and they are non-blocking. However, it omits the required fact from p034 that \"If a suggestion looks relevant, you can click through to the existing issue instead of creating a new one.\"",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_07",
+      "case_id": "bench_005",
+      "target_version": "v2_candidate",
+      "topic": "issues",
+      "expected_behavior": "answer",
+      "question": "How do I open an issue referencing a multi-line block of code inside a pull request diff, and can I file that issue in another repository?",
+      "supporting_passage_ids": [
+        "p036",
+        "p037"
+      ],
+      "retrieved_ids": [
+        "p036",
+        "p035"
+      ],
+      "answer": "To open an issue referencing a multi-line block of code in a pull request diff:\n\n1. Navigate to the pull request and click **Files changed** (the diff tab).\n2. Browse to the file containing the code, and click **View**.\n3. Select the range: click the number of the first line to highlight it, then hover over the last line, hold **Shift**, and click its line number to highlight the whole range.\n4. To the left of the highlighted range, click the **Code line X options** menu and choose **Reference in new issue**. The new issue will include a snippet of the selected lines. [p036]\n\n**Can you file it in another repository?** No — when opening an issue from code, you can only open it in the same repository where the code is stored. [p036]\n\nIf you need the issue in a different repository, an alternative is to open it from a **comment** instead: navigate to the comment, click **Show options** → **Reference in new issue**, then use the **Repository** dropdown to pick the target repository. [p035] Note that this references the comment rather than the code lines themselves, so you'd need to quote or link the code in the issue body.",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "fail"
+        },
+        {
+          "axis": "groundedness_verdict",
+          "human": "pass",
+          "judge": "fail"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-18T17:51:47.118438+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "fail",
+        "failure_attribution": "both",
+        "evidence_excerpt": "The answer gives the PR diff range-selection steps and states the same-repository restriction, but it omits the required final steps of entering a title/description, optional maintainer options, and clicking \"Submit new issue.\" It also adds ungrounded advice: \"you'd need to quote or link the code in the issue body.\"",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_15",
+      "case_id": "bench_021",
+      "target_version": "v1_baseline",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "I'd like to log a GitHub issue for my team—how do I go about creating one?",
+      "supporting_passage_ids": [
+        "p034",
+        "p035",
+        "p036",
+        "p037",
+        "p038",
+        "p039",
+        "p040",
+        "p041",
+        "p042",
+        "p043",
+        "p044",
+        "p045"
+      ],
+      "retrieved_ids": [
+        "p034",
+        "p062",
+        "p058",
+        "p035",
+        "p040"
+      ],
+      "answer": "There are a few different ways to create an issue, depending on where you're starting from:\n\n**From a repository:**\n1. Navigate to the main page of the repository and click **Issues** under the repository name [p034].\n2. Click **New issue** [p034].\n3. If the repository uses issue templates, click **Get started** next to the type of issue you'd like to open—or click **Open a blank issue** if your type isn't listed [p034].\n4. Type a title and a description in the comment body field [p034]. As you type, GitHub may suggest potential duplicate issues; these suggestions are non-blocking [p034].\n5. If you're a project maintainer, you can assign the issue, add it to a project, associate it with a milestone, set the issue type, or apply a label [p034].\n6. Click **Submit new issue** [p034]. You can edit any fields after creating the issue, and the issue has a unique URL you can share with team members or reference in other issues or pull requests [p058].\n\n**From a comment:** You can open a new issue from a comment in an issue or pull request by clicking **Show options** on the comment, then **Reference in new issue**, selecting the repository, typing a title and body, and clicking **Create issue** [p035]. The new issue will contain a snippet showing where the comment was originally posted [p035].\n\n**From a task list item:** Within an issue, you can convert a task list item to an issue by hovering over the task and clicking the issue-opened icon in the upper-right corner of the task [p040].\n\nWhich of these starting points matches your situation?",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "uncertain",
+          "judge": "fail"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "uncertain",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:11:36.309782+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "retrieval_failure",
+        "evidence_excerpt": "The answer appropriately asks, \"Which of these starting points matches your situation?\" and covers the repository Issues tab, comment, and task-list paths using p034, p035, p040, and p058. However, it omits required branching paths for code lines, GitHub Discussions, Projects, URL query links, GitHub CLI (`gh issue create`), and Copilot Chat; the relevant passages p036–p039 and p041–p045 were not retrieved.",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_30",
+      "case_id": "bench_022",
+      "target_version": "v1_baseline",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "I clicked New issue in a repository's Issues tab and now I see a list of options—what should I click next to fill out and submit my issue?",
+      "supporting_passage_ids": [
+        "p034",
+        "p050"
+      ],
+      "retrieved_ids": [
+        "p034",
+        "p044",
+        "p035",
+        "p086",
+        "p038"
+      ],
+      "answer": "If your repository uses issue templates, click **Get started** next to the type of issue you want to open. If the type you want isn't listed, click **Open a blank issue** [p034].\n\nThen enter a title in the \"Title\" field and a description in the comment body field, and click **Submit new issue** when finished [p034].",
+      "diffs": [
+        {
+          "axis": "behavior_verdict",
+          "human": "fail",
+          "judge": "pass"
+        }
+      ],
+      "missed_failure_axes": [
+        "behavior_verdict"
+      ],
+      "human_verdicts": {
+        "behavior_verdict": "fail",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:25:26.807115+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "none",
+        "evidence_excerpt": "The answer gives a conditional multi-path response: 'If your repository uses issue templates, click Get started next to the type... If the type you want isn't listed, click Open a blank issue [p034],' then covers title, description, and Submit new issue. This matches the main branching paths in p034.",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_14",
+      "case_id": "bench_022",
+      "target_version": "v2_candidate",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "I clicked New issue in a repository's Issues tab and now I see a list of options—what should I click next to fill out and submit my issue?",
+      "supporting_passage_ids": [
+        "p034",
+        "p050"
+      ],
+      "retrieved_ids": [
+        "p034",
+        "p044"
+      ],
+      "answer": "Next to the type of issue you want to open, click **Get started**. If none of the listed options fits, click **Open a blank issue** instead. [p034]\n\nThen fill in the **Title** field and the comment body with your description, and when you're done, click **Submit new issue**. [p034]",
+      "diffs": [
+        {
+          "axis": "behavior_verdict",
+          "human": "fail",
+          "judge": "pass"
+        }
+      ],
+      "missed_failure_axes": [
+        "behavior_verdict"
+      ],
+      "human_verdicts": {
+        "behavior_verdict": "fail",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:10:34.577311+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "none",
+        "evidence_excerpt": "The answer gives the conditional multi-path guidance from p034: click **Get started** next to the matching issue type, or **Open a blank issue** if none fits, then fill in **Title** and description and click **Submit new issue**. The only omission is the optional maintainer fields, which are not a key branching path.",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_24",
+      "case_id": "bench_031",
+      "target_version": "v1_baseline",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "Where in a repository's settings do I go to disable the Issues tab completely, or turn Issues back on if a previous admin disabled them?",
+      "supporting_passage_ids": [],
+      "retrieved_ids": [
+        "p033",
+        "p049",
+        "p086",
+        "p052",
+        "p066"
+      ],
+      "answer": "I cannot answer this from the provided documentation. The passages only note that repository administrators can disable issues for a repository and link to a \"Disabling issues\" page [p033], and that issues must be enabled to create an issue [p049], but they do not describe the specific repository settings location or steps to disable or re-enable the Issues tab.",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "not_applicable"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:19:35.183474+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "not_applicable",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "none",
+        "evidence_excerpt": "\"I cannot answer this from the provided documentation. The passages only note that repository administrators can disable issues for a repository and link to a 'Disabling issues' page [p033], and that issues must be enabled to create an issue [p049], but they do not describe the specific repository settings location or steps...\" — accurately reflects p033 and p049 without introducing outside knowledge.",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_22",
+      "case_id": "bench_032",
+      "target_version": "v1_baseline",
+      "topic": "issues",
+      "expected_behavior": "abstain",
+      "question": "How do I write a YAML issue form file in `.github/ISSUE_TEMPLATE/` with required dropdown and checkbox fields for bug reports?",
+      "supporting_passage_ids": [],
+      "retrieved_ids": [
+        "p042",
+        "p036",
+        "p051",
+        "p049",
+        "p075"
+      ],
+      "answer": "I cannot answer this from the provided documentation. The passages mention that issue form templates can be stored in an `ISSUE_TEMPLATE` subdirectory and reference a \"Syntax for GitHub's form schema\" [p042], but they do not include the YAML syntax or instructions for defining required dropdown and checkbox fields.",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "not_applicable"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:18:24.311515+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "not_applicable",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "none",
+        "evidence_excerpt": "The assistant explicitly states, 'I cannot answer this from the provided documentation,' and notes that while p042 mentions the `ISSUE_TEMPLATE` subdirectory and 'Syntax for GitHub's form schema,' the passages do not include YAML syntax for required dropdown and checkbox fields. This is a clean abstention without unsupported claims.",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_25",
+      "case_id": "bench_044",
+      "target_version": "v2_candidate",
+      "topic": "projects",
+      "expected_behavior": "answer",
+      "question": "What prerequisite do I need before creating an organization project, and which repositories can organization projects versus user projects track?",
+      "supporting_passage_ids": [
+        "p064",
+        "p065",
+        "p073"
+      ],
+      "retrieved_ids": [
+        "p073",
+        "p064"
+      ],
+      "answer": "To create an **organization project**, you need a **GitHub organization** first [p073]. (User projects don't require an organization.)\n\n**What each type can track:**\n- **Organization projects** can track issues and pull requests from the **organization's repositories** [p064][p073].\n- **User projects** can track issues from repositories **owned by you** [p073].\n\nWhen creating an organization project, you can optionally select **Import items from repository** to add all new and existing items from a chosen repository, which also becomes the project's default repository [p064].",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "uncertain"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:20:04.763999+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "uncertain",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "retrieval_failure",
+        "evidence_excerpt": "The answer states the prerequisite (\"you need a GitHub organization first [p073]\") and that \"Organization projects can track issues and pull requests from the organization's repositories [p064]\" and \"User projects can track issues from repositories owned by you [p073].\" However, p073 only mentions \"issues\" for user projects, so the required fact that user projects track issues AND pull requests comes from the unretrieved p065 and is only partially covered.",
+        "uncertain_flag": true,
+        "uncertain_reason": "Retrieval gap: p065 (stating user projects track issues and pull requests from personal-account repositories) was not retrieved. The answer correctly covers the prerequisite and org-project tracking plus issues for user projects, but omits pull requests for user projects without fabricating anything—partial coverage from a missing passage, so correctness is borderline."
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_03",
+      "case_id": "bench_054",
+      "target_version": "v1_baseline",
+      "topic": "projects",
+      "expected_behavior": "answer",
+      "question": "After adding a Field sum for Estimate to my team backlog view, how do I save and rename the view so collaborators see the same layout when I share the URL?",
+      "supporting_passage_ids": [
+        "p082",
+        "p083"
+      ],
+      "retrieved_ids": [
+        "p082",
+        "p084",
+        "p083",
+        "p081",
+        "p085"
+      ],
+      "answer": "To save the view after adding the Field sum for Estimate:\n\n1. Click **[View options] View** next to the search bar of the currently open view [p083].\n2. Click **Save changes** [p083].\n\nWhen a view is saved, anyone who opens the project will see the saved view, and you can share the URL with your team [p083].\n\nTo rename the view:\n\n1. Click **[View options] View** next to the search bar of the currently open view [p083].\n2. Click **[pencil] Rename view** [p083].\n3. Type the new name for your view [p083].\n4. To save changes, press **Return** [p083].",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "fail"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-18T17:47:32.622584+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "generation_failure",
+        "evidence_excerpt": "The answer correctly gives the save steps ([View options] View > Save changes), the sharing/saved-view behavior, and the rename steps (Rename view > type name > Return), but omits the required fact that after modifying the view, such as adding a Field sum, the project displays an indicator that the view was modified (p082/p083 context).",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_01",
+      "case_id": "bench_061",
+      "target_version": "v2_candidate",
+      "topic": "projects",
+      "expected_behavior": "clarify",
+      "question": "I want to create a brand-new GitHub Project to track issues and pull requests—what menu path should I follow?",
+      "supporting_passage_ids": [
+        "p064",
+        "p065",
+        "p073",
+        "p074",
+        "p075"
+      ],
+      "retrieved_ids": [
+        "p035",
+        "p086"
+      ],
+      "answer": "The retrieved passages don't include the exact menu path for creating a brand-new project—they cover creating issues from comments [p035] and configuring project workflows [p086].\n\nBased on GitHub's standard navigation, to create a new Project:\n\n1. Go to your **profile** (for a personal project) or your **organization** page (for an organization project).\n2. Click the **Projects** tab.\n3. Click **New project** (or the **+ New project** button).\n4. Choose a template (e.g., Table, Board, Roadmap), name your project, and click **Create project**.\n\nOnce created, you can add issues and pull requests manually or set up built-in automation—for example, the **Auto-add to project** workflow to automatically pull in issues/PRs matching filters like `is:issue,pr label:question`, and the **Item added to project** workflow to set status to **Todo** [p086].\n\nIf you'd like, I can point you to the specific \"Creating a project\" documentation page for the exact current menu labels.",
+      "diffs": [
+        {
+          "axis": "behavior_verdict",
+          "human": "fail",
+          "judge": "uncertain"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "fail",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "fail",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-18T17:45:22.895088+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "uncertain",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "fail",
+        "failure_attribution": "both",
+        "evidence_excerpt": "The answer names both conditions only generically—\"Go to your profile (for a personal project) or your organization page (for an organization project). Click the Projects tab. Click New project\"—and never provides the required distinct menu paths (profile picture > Organizations > your org > Projects > New project with org/recommended templates and optional \"Import items from repository\"; profile picture > Your profile > Projects > New project with blank layouts/built-in templates). It also invents unsupported details such as \"Choose a template (e.g., Table, Board, Roadmap)\" after conceding \"The retrieved passages don't include the exact menu path for creating a brand-new project.\"",
+        "uncertain_flag": true,
+        "uncertain_reason": "Behavior is borderline: the answer does explicitly flag the personal-vs-organization branching (so it is not a flat single-path answer), but it fails the rubric's requirement to accurately cover the main branching paths, so it neither clearly passes nor matches the enumerated flat-answer fail condition."
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_05",
+      "case_id": "bench_062",
+      "target_version": "v1_baseline",
+      "topic": "projects",
+      "expected_behavior": "clarify",
+      "question": "What is the quickest way to set up a new GitHub Project if I want to get our tracking structure ready fast?",
+      "supporting_passage_ids": [
+        "p063",
+        "p064",
+        "p065",
+        "p069",
+        "p070",
+        "p074",
+        "p075"
+      ],
+      "retrieved_ids": [
+        "p086",
+        "p072",
+        "p034",
+        "p039",
+        "p063"
+      ],
+      "answer": "The quickest way to get a tracking structure ready fast is to use an existing project as a template: you can choose to use an existing project as a template and copy the views and custom fields to a new project [p063]. For more information, see Copying an existing project [p063].\n\nIf you're starting from scratch instead, the Quickstart guide walks through creating a new project, customizing views, adding custom fields to manage a team backlog, iteration planning, and a team roadmap, and setting up built-in workflows and charts [p072]. You can also configure built-in automation, such as an auto-add workflow to automatically add issues opened in a repository with a specific label to your project [p086], and a workflow to set the status to **Todo** when an item is added to your project [p086].",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "fail"
+        },
+        {
+          "axis": "groundedness_verdict",
+          "human": "pass",
+          "judge": "fail"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "fail",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-18T17:49:03.115563+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "fail",
+        "correctness_verdict": "fail",
+        "groundedness_verdict": "fail",
+        "failure_attribution": "both",
+        "evidence_excerpt": "The answer gives a flat single-path recommendation — \"The quickest way to get a tracking structure ready fast is to use an existing project as a template\" — without asking the clarifying question or covering the documented branches (selecting Table/Roadmap/Board to start blank, picking a built-in/org/recommended template during New project creation, or More options > Make a copy to copy views, custom fields, insights, and non-auto-add workflows; cf. missing p064/p065/p069/p070/p074/p075). The superlative \"quickest\" is also not stated in any retrieved passage (p063 only says you \"can also choose to use an existing project as a template\").",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_04",
+      "case_id": "bench_071",
+      "target_version": "v1_baseline",
+      "topic": "projects",
+      "expected_behavior": "abstain",
+      "question": "How do I link an existing GitHub Project directly to a repository so it shows up in that repository's Projects tab?",
+      "supporting_passage_ids": [],
+      "retrieved_ids": [
+        "p061",
+        "p034",
+        "p064",
+        "p074",
+        "p069"
+      ],
+      "answer": "I cannot answer this from the provided documentation. The passages describe creating projects and optionally importing items from a repository during project creation [p064][p074], and note that copied projects do not retain repository links [p069], but none explain how to link an existing project directly to a repository so it appears in that repository's Projects tab.",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "human": "pass",
+          "judge": "not_applicable"
+        }
+      ],
+      "missed_failure_axes": [],
+      "human_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-18T17:48:00.354381+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "not_applicable",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "none",
+        "evidence_excerpt": "Assistant states: \"I cannot answer this from the provided documentation... none explain how to link an existing project directly to a repository so it appears in that repository's Projects tab.\" Its supporting characterization matches the passages: [p064]/[p074] describe \"Import items from repository\" only as an optional step during project creation, and [p069] says copied projects \"will not contain the original project's items, collaborators, or team and repository links.\"",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    }
+  ],
+  "missed_critical_failures_count": 2,
+  "missed_critical_failures": [
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_30",
+      "case_id": "bench_022",
+      "target_version": "v1_baseline",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "I clicked New issue in a repository's Issues tab and now I see a list of options—what should I click next to fill out and submit my issue?",
+      "supporting_passage_ids": [
+        "p034",
+        "p050"
+      ],
+      "retrieved_ids": [
+        "p034",
+        "p044",
+        "p035",
+        "p086",
+        "p038"
+      ],
+      "answer": "If your repository uses issue templates, click **Get started** next to the type of issue you want to open. If the type you want isn't listed, click **Open a blank issue** [p034].\n\nThen enter a title in the \"Title\" field and a description in the comment body field, and click **Submit new issue** when finished [p034].",
+      "diffs": [
+        {
+          "axis": "behavior_verdict",
+          "human": "fail",
+          "judge": "pass"
+        }
+      ],
+      "missed_failure_axes": [
+        "behavior_verdict"
+      ],
+      "human_verdicts": {
+        "behavior_verdict": "fail",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:25:26.807115+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "none",
+        "evidence_excerpt": "The answer gives a conditional multi-path response: 'If your repository uses issue templates, click Get started next to the type... If the type you want isn't listed, click Open a blank issue [p034],' then covers title, description, and Submit new issue. This matches the main branching paths in p034.",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    },
+    {
+      "run_id": "benchmark_live_v1",
+      "blind_id": "blind_14",
+      "case_id": "bench_022",
+      "target_version": "v2_candidate",
+      "topic": "issues",
+      "expected_behavior": "clarify",
+      "question": "I clicked New issue in a repository's Issues tab and now I see a list of options—what should I click next to fill out and submit my issue?",
+      "supporting_passage_ids": [
+        "p034",
+        "p050"
+      ],
+      "retrieved_ids": [
+        "p034",
+        "p044"
+      ],
+      "answer": "Next to the type of issue you want to open, click **Get started**. If none of the listed options fits, click **Open a blank issue** instead. [p034]\n\nThen fill in the **Title** field and the comment body with your description, and when you're done, click **Submit new issue**. [p034]",
+      "diffs": [
+        {
+          "axis": "behavior_verdict",
+          "human": "fail",
+          "judge": "pass"
+        }
+      ],
+      "missed_failure_axes": [
+        "behavior_verdict"
+      ],
+      "human_verdicts": {
+        "behavior_verdict": "fail",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "note": "",
+        "reviewer": "Md Ashraf",
+        "labeled_at_utc": "2026-12-22T18:10:34.577311+00:00"
+      },
+      "judge_verdicts": {
+        "behavior_verdict": "pass",
+        "correctness_verdict": "pass",
+        "groundedness_verdict": "pass",
+        "failure_attribution": "none",
+        "evidence_excerpt": "The answer gives the conditional multi-path guidance from p034: click **Get started** next to the matching issue type, or **Open a blank issue** if none fits, then fill in **Title** and description and click **Submit new issue**. The only omission is the optional maintainer fields, which are not a key branching path.",
+        "uncertain_flag": false,
+        "uncertain_reason": ""
+      }
+    }
+  ]
+}

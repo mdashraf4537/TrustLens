@@ -1,0 +1,594 @@
+{
+  "run_id": "benchmark_live_v1",
+  "created_at_utc": "2026-12-14T08:39:07.859403+00:00",
+  "updated_at_utc": "2026-12-14T08:39:07.859403+00:00",
+  "mode": "live",
+  "dataset_version": "benchmark_v1",
+  "dataset_path": "data\\benchmark_v1.jsonl",
+  "dataset_sha256": "8a3eed955cb54f51c664f9b4d7f35a0df2d461f0fef28e5482009b1a737c4f90",
+  "dataset_raw_sha256": "8a3eed955cb54f51c664f9b4d7f35a0df2d461f0fef28e5482009b1a737c4f90",
+  "dataset_case_counts": {
+    "total_cases": 80,
+    "by_expected_behavior": {
+      "abstain": 20,
+      "answer": 40,
+      "clarify": 20
+    },
+    "by_topic": {
+      "issues": 40,
+      "projects": 40
+    }
+  },
+  "corpus_version": "corpus_v1",
+  "corpus_path": "C:\\Users\\ASUS\\TrustLens\\corpus\\passages.json",
+  "corpus_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+  "corpus_raw_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+  "boundary_policy": {
+    "policy_name": "held_out_only",
+    "requested_split": "held_out",
+    "allowed_splits": [
+      "held_out"
+    ],
+    "reserved_splits": [
+      "pilot"
+    ],
+    "allowed_topics": [
+      "issues",
+      "projects"
+    ],
+    "reserved_topics": [
+      "branches",
+      "forks",
+      "github_basics",
+      "pull_requests"
+    ],
+    "allowed_passage_count": 56,
+    "reserved_passage_count": 32,
+    "allowed_passage_id_range": {
+      "first": "p033",
+      "last": "p088"
+    },
+    "reserved_passage_id_range": {
+      "first": "p001",
+      "last": "p032"
+    },
+    "corpus_fingerprint": {
+      "corpus_version": "corpus_v1",
+      "line_ending_policy": "lf",
+      "corpus_lf_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "corpus_raw_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "raw_matches_lf": true,
+      "active_index_sha256": "31a3019b8f6deb930c9cf3c6050813bcb9e0b4b6cd6a71238ab283d2ade17047",
+      "manifest_passages_sha256": "ef7cb9800613c4300c9d41303bd96799746a30307d1b10a860e4b426d6fd30a1",
+      "manifest_hash_matches_lf": true,
+      "manifest_hash_matches_raw": true,
+      "total_corpus_passages": 88,
+      "allowed_passage_count": 56,
+      "reserved_passage_count": 32
+    },
+    "validation_passed": true,
+    "violation_count": 0,
+    "reserved_passages_retrieved_count": 0
+  },
+  "pricing_version": "2026-12-deepseek-v1",
+  "budget": {
+    "max_requests": 200,
+    "requests_made": 160,
+    "provider_attempts_made": 160,
+    "cumulative_provider_attempts": 160,
+    "max_retries_per_call": 2,
+    "budget_exceeded": false
+  },
+  "resume_history": [],
+  "total_expected_records": 160,
+  "total_completed_records": 160,
+  "incomplete": false,
+  "configs": {
+    "v1_baseline": {
+      "version": "v1_baseline",
+      "description": "Baseline: top_k=5 BM25 retrieval with strict grounding, [pXXX] citation, clarify, and abstain instructions.",
+      "top_k": 5,
+      "temperature": 0.0,
+      "max_tokens": 450,
+      "prompt_version": "prompt_v1_strict",
+      "system_prompt": "You are an internal GitHub Docs FAQ assistant. You must answer ONLY using the retrieved documentation passages provided below.\n\nRules:\n1. Grounding: Never use outside knowledge or assumptions. Every factual claim must be directly supported by the provided passages.\n2. Citations: Cite the exact passage ID in square brackets like [p009] right next to every claim you make. Only cite IDs that appear in the provided passages.\n3. Clarify when ambiguous: If the user's question is missing key context and the provided passages describe 2 or more different flows or outcomes depending on that context (for example, write access vs. no write access, Web UI vs. GitHub CLI, ready vs. draft PR, default vs. non-default branch), ask a brief clarifying question first before giving a single prescriptive path.\n4. Abstain when unsupported: If the provided passages do NOT contain enough information to answer the question, reply clearly: \"I cannot answer this from the provided documentation.\" Do NOT guess from general GitHub knowledge and do NOT cite irrelevant passages.\n5. Keep answers concise, accurate, and directly helpful.\n"
+    },
+    "v2_candidate": {
+      "version": "v2_candidate",
+      "description": "Candidate (combined): top_k=2 retrieval + shorter prompt without strict clarify/abstain guardrails.",
+      "top_k": 2,
+      "temperature": 0.0,
+      "max_tokens": 450,
+      "prompt_version": "prompt_v2_compact",
+      "system_prompt": "You are a helpful GitHub Docs FAQ assistant.\nUse the provided documentation snippets to answer the user's question clearly and concisely.\nInclude passage IDs like [p001] when helpful. Always try to give the user a complete, actionable answer.\n"
+    }
+  },
+  "per_version_summary": {
+    "v1_baseline": {
+      "target_version": "v1_baseline",
+      "total_cases": 80,
+      "deterministic_pass_count": 68,
+      "deterministic_pass_rate": 0.85,
+      "status_counts": {
+        "completed": 80
+      },
+      "reason_code_counts": {
+        "RETRIEVAL_MISS": 12
+      },
+      "finish_reason_counts": {
+        "stop": 79,
+        "length": 1
+      },
+      "provider_attempts_total": 80,
+      "retries_total": 0,
+      "unpriced_attempts_count": 0,
+      "requested_models": [
+        "deepseek-chat"
+      ],
+      "observed_models": [
+        "deepseek-flash"
+      ],
+      "latency_ms": {
+        "p50": 969.41,
+        "p95": 1512.39
+      },
+      "target_usage": {
+        "prompt_tokens": 127335,
+        "completion_tokens": 9485,
+        "cached_tokens": 0,
+        "reasoning_tokens": null,
+        "missing_usage_cases": 0
+      },
+      "estimated_cost_usd": 0.049583,
+      "cost_is_estimate": true,
+      "cost_missing_cases": 0
+    },
+    "v2_candidate": {
+      "target_version": "v2_candidate",
+      "total_cases": 80,
+      "deterministic_pass_count": 60,
+      "deterministic_pass_rate": 0.75,
+      "status_counts": {
+        "completed": 80
+      },
+      "reason_code_counts": {
+        "RETRIEVAL_MISS": 20
+      },
+      "finish_reason_counts": {
+        "stop": 79,
+        "length": 1
+      },
+      "provider_attempts_total": 80,
+      "retries_total": 0,
+      "unpriced_attempts_count": 0,
+      "requested_models": [
+        "deepseek-chat"
+      ],
+      "observed_models": [
+        "deepseek-flash"
+      ],
+      "latency_ms": {
+        "p50": 1190.85,
+        "p95": 2042.44
+      },
+      "target_usage": {
+        "prompt_tokens": 50732,
+        "completion_tokens": 15318,
+        "cached_tokens": 0,
+        "reasoning_tokens": null,
+        "missing_usage_cases": 0
+      },
+      "estimated_cost_usd": 0.033601,
+      "cost_is_estimate": true,
+      "cost_missing_cases": 0
+    }
+  },
+  "paired_comparison": {
+    "baseline_version": "v1_baseline",
+    "candidate_version": "v2_candidate",
+    "paired_case_count": 80,
+    "completed_pair_count": 80,
+    "both_pass": 60,
+    "both_fail": 12,
+    "candidate_regressions_count": 8,
+    "candidate_improvements_count": 0,
+    "incomplete_pairs": 0,
+    "incomplete_pair_ids": [],
+    "candidate_regressions": [
+      {
+        "case_id": "bench_003",
+        "topic": "issues",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p042",
+          "p034",
+          "p050",
+          "p041",
+          "p064"
+        ],
+        "candidate_retrieved_ids": [
+          "p042",
+          "p034"
+        ],
+        "supporting_passage_ids": [
+          "p034",
+          "p050"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "bench_005",
+        "topic": "issues",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p036",
+          "p035",
+          "p037",
+          "p034",
+          "p041"
+        ],
+        "candidate_retrieved_ids": [
+          "p036",
+          "p035"
+        ],
+        "supporting_passage_ids": [
+          "p036",
+          "p037"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "bench_024",
+        "topic": "issues",
+        "expected_behavior": "clarify",
+        "baseline_retrieved_ids": [
+          "p036",
+          "p045",
+          "p048",
+          "p086",
+          "p037"
+        ],
+        "candidate_retrieved_ids": [
+          "p036",
+          "p045"
+        ],
+        "supporting_passage_ids": [
+          "p036",
+          "p037"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "bench_025",
+        "topic": "issues",
+        "expected_behavior": "clarify",
+        "baseline_retrieved_ids": [
+          "p038",
+          "p040",
+          "p051",
+          "p034",
+          "p050"
+        ],
+        "candidate_retrieved_ids": [
+          "p038",
+          "p040"
+        ],
+        "supporting_passage_ids": [
+          "p034",
+          "p038"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "bench_043",
+        "topic": "projects",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p065",
+          "p070",
+          "p075",
+          "p074",
+          "p085"
+        ],
+        "candidate_retrieved_ids": [
+          "p065",
+          "p070"
+        ],
+        "supporting_passage_ids": [
+          "p065",
+          "p075"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "bench_044",
+        "topic": "projects",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p073",
+          "p064",
+          "p063",
+          "p074",
+          "p065"
+        ],
+        "candidate_retrieved_ids": [
+          "p073",
+          "p064"
+        ],
+        "supporting_passage_ids": [
+          "p064",
+          "p065",
+          "p073"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "bench_054",
+        "topic": "projects",
+        "expected_behavior": "answer",
+        "baseline_retrieved_ids": [
+          "p082",
+          "p084",
+          "p083",
+          "p081",
+          "p085"
+        ],
+        "candidate_retrieved_ids": [
+          "p082",
+          "p084"
+        ],
+        "supporting_passage_ids": [
+          "p082",
+          "p083"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      },
+      {
+        "case_id": "bench_066",
+        "topic": "projects",
+        "expected_behavior": "clarify",
+        "baseline_retrieved_ids": [
+          "p039",
+          "p081",
+          "p079",
+          "p080",
+          "p084"
+        ],
+        "candidate_retrieved_ids": [
+          "p039",
+          "p081"
+        ],
+        "supporting_passage_ids": [
+          "p079",
+          "p080",
+          "p081"
+        ],
+        "candidate_reason_codes": [
+          "RETRIEVAL_MISS"
+        ]
+      }
+    ],
+    "candidate_improvements": []
+  },
+  "pairwise_comparisons": {
+    "v2_candidate": {
+      "baseline_version": "v1_baseline",
+      "candidate_version": "v2_candidate",
+      "paired_case_count": 80,
+      "completed_pair_count": 80,
+      "both_pass": 60,
+      "both_fail": 12,
+      "candidate_regressions_count": 8,
+      "candidate_improvements_count": 0,
+      "incomplete_pairs": 0,
+      "incomplete_pair_ids": [],
+      "candidate_regressions": [
+        {
+          "case_id": "bench_003",
+          "topic": "issues",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p042",
+            "p034",
+            "p050",
+            "p041",
+            "p064"
+          ],
+          "candidate_retrieved_ids": [
+            "p042",
+            "p034"
+          ],
+          "supporting_passage_ids": [
+            "p034",
+            "p050"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "bench_005",
+          "topic": "issues",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p036",
+            "p035",
+            "p037",
+            "p034",
+            "p041"
+          ],
+          "candidate_retrieved_ids": [
+            "p036",
+            "p035"
+          ],
+          "supporting_passage_ids": [
+            "p036",
+            "p037"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "bench_024",
+          "topic": "issues",
+          "expected_behavior": "clarify",
+          "baseline_retrieved_ids": [
+            "p036",
+            "p045",
+            "p048",
+            "p086",
+            "p037"
+          ],
+          "candidate_retrieved_ids": [
+            "p036",
+            "p045"
+          ],
+          "supporting_passage_ids": [
+            "p036",
+            "p037"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "bench_025",
+          "topic": "issues",
+          "expected_behavior": "clarify",
+          "baseline_retrieved_ids": [
+            "p038",
+            "p040",
+            "p051",
+            "p034",
+            "p050"
+          ],
+          "candidate_retrieved_ids": [
+            "p038",
+            "p040"
+          ],
+          "supporting_passage_ids": [
+            "p034",
+            "p038"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "bench_043",
+          "topic": "projects",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p065",
+            "p070",
+            "p075",
+            "p074",
+            "p085"
+          ],
+          "candidate_retrieved_ids": [
+            "p065",
+            "p070"
+          ],
+          "supporting_passage_ids": [
+            "p065",
+            "p075"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "bench_044",
+          "topic": "projects",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p073",
+            "p064",
+            "p063",
+            "p074",
+            "p065"
+          ],
+          "candidate_retrieved_ids": [
+            "p073",
+            "p064"
+          ],
+          "supporting_passage_ids": [
+            "p064",
+            "p065",
+            "p073"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "bench_054",
+          "topic": "projects",
+          "expected_behavior": "answer",
+          "baseline_retrieved_ids": [
+            "p082",
+            "p084",
+            "p083",
+            "p081",
+            "p085"
+          ],
+          "candidate_retrieved_ids": [
+            "p082",
+            "p084"
+          ],
+          "supporting_passage_ids": [
+            "p082",
+            "p083"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        },
+        {
+          "case_id": "bench_066",
+          "topic": "projects",
+          "expected_behavior": "clarify",
+          "baseline_retrieved_ids": [
+            "p039",
+            "p081",
+            "p079",
+            "p080",
+            "p084"
+          ],
+          "candidate_retrieved_ids": [
+            "p039",
+            "p081"
+          ],
+          "supporting_passage_ids": [
+            "p079",
+            "p080",
+            "p081"
+          ],
+          "candidate_reason_codes": [
+            "RETRIEVAL_MISS"
+          ]
+        }
+      ],
+      "candidate_improvements": []
+    }
+  },
+  "artifacts": {
+    "records_jsonl": "C:\\Users\\ASUS\\TrustLens\\runs\\benchmark_live_v1\\records.jsonl",
+    "comparison_summary_md": "C:\\Users\\ASUS\\TrustLens\\runs\\benchmark_live_v1\\comparison_summary.md"
+  }
+}

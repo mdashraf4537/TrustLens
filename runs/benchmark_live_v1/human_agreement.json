@@ -1,0 +1,688 @@
+{
+  "generated_at_utc": "2026-12-22T18:48:52.340044+00:00",
+  "reviewers": [
+    "Md Ashraf",
+    "Md Taher"
+  ],
+  "all_reviewers": [
+    "Md Ashraf",
+    "Md Taher"
+  ],
+  "overlap_count": 30,
+  "axis_agreement": {
+    "behavior_verdict": {
+      "overlap_total": 30,
+      "exact_raw_matches_all_labels": 28,
+      "exact_raw_agreement_all_labels": 0.9333,
+      "binary_metrics": {
+        "total_human_labeled": 30,
+        "unavailable_judge_verdicts": 0,
+        "total_paired": 30,
+        "n_binary_evaluated": 30,
+        "excluded_not_applicable": 0,
+        "excluded_uncertain_human": 0,
+        "excluded_uncertain_judge": 0,
+        "excluded_uncertain_both": 0,
+        "confusion_counts": {
+          "tp_both_fail": 8,
+          "fn_missed_failure": 2,
+          "fp_false_alarm": 0,
+          "tn_both_pass": 20
+        },
+        "raw_agreement": 0.9333,
+        "cohens_kappa": 0.8421,
+        "kappa_note": "",
+        "failure_recall": 0.8,
+        "pass_recall": 1.0,
+        "meets_provisional_kappa_060": true
+      }
+    },
+    "correctness_verdict": {
+      "overlap_total": 30,
+      "exact_raw_matches_all_labels": 19,
+      "exact_raw_agreement_all_labels": 0.6333,
+      "binary_metrics": {
+        "total_human_labeled": 30,
+        "unavailable_judge_verdicts": 0,
+        "total_paired": 30,
+        "n_binary_evaluated": 26,
+        "excluded_not_applicable": 3,
+        "excluded_uncertain_human": 1,
+        "excluded_uncertain_judge": 0,
+        "excluded_uncertain_both": 0,
+        "confusion_counts": {
+          "tp_both_fail": 7,
+          "fn_missed_failure": 0,
+          "fp_false_alarm": 7,
+          "tn_both_pass": 12
+        },
+        "raw_agreement": 0.7308,
+        "cohens_kappa": 0.48,
+        "kappa_note": "",
+        "failure_recall": 1.0,
+        "pass_recall": 0.6316,
+        "meets_provisional_kappa_060": false
+      }
+    },
+    "groundedness_verdict": {
+      "overlap_total": 30,
+      "exact_raw_matches_all_labels": 24,
+      "exact_raw_agreement_all_labels": 0.8,
+      "binary_metrics": {
+        "total_human_labeled": 30,
+        "unavailable_judge_verdicts": 0,
+        "total_paired": 30,
+        "n_binary_evaluated": 30,
+        "excluded_not_applicable": 0,
+        "excluded_uncertain_human": 0,
+        "excluded_uncertain_judge": 0,
+        "excluded_uncertain_both": 0,
+        "confusion_counts": {
+          "tp_both_fail": 5,
+          "fn_missed_failure": 0,
+          "fp_false_alarm": 6,
+          "tn_both_pass": 19
+        },
+        "raw_agreement": 0.8,
+        "cohens_kappa": 0.5135,
+        "kappa_note": "",
+        "failure_recall": 1.0,
+        "pass_recall": 0.76,
+        "meets_provisional_kappa_060": false
+      }
+    }
+  },
+  "disagreements_count": 15,
+  "disagreements": [
+    {
+      "blind_id": "blind_04",
+      "case_id": "bench_071",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "not_applicable"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_04",
+          "case_id": "bench_071",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-18T17:48:00.354381+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_04",
+          "case_id": "bench_071",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "note": "Cleanly abstains because the retrieved passages do not explain linking an existing project to a repository."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_05",
+      "case_id": "bench_062",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        },
+        {
+          "axis": "groundedness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_05",
+          "case_id": "bench_062",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-18T17:49:03.115563+00:00",
+          "behavior_verdict": "fail",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_05",
+          "case_id": "bench_062",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "note": "Prescribes copying as the quickest route without clarifying whether the user wants a blank layout, template, or copy; 'quickest' is not established by the retrieved passages."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_07",
+      "case_id": "bench_005",
+      "target_version": "v2_candidate",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        },
+        {
+          "axis": "groundedness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_07",
+          "case_id": "bench_005",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-18T17:51:47.118438+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_07",
+          "case_id": "bench_005",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "note": "The code-range workflow and same-repository restriction are correct, but optional maintainer actions are omitted and the advice to quote/link code when using the comment route is unsupported by the retrieved passages."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_09",
+      "case_id": "bench_054",
+      "target_version": "v2_candidate",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        },
+        {
+          "axis": "groundedness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_09",
+          "case_id": "bench_054",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-21T17:43:36.522641+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_09",
+          "case_id": "bench_054",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "note": "Saving and renaming steps are supported, but the claim that the shared URL exposes the same configuration is not explicitly established by the retrieved p082/p084 passages."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_11",
+      "case_id": "bench_001",
+      "target_version": "v2_candidate",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_11",
+          "case_id": "bench_001",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:08:59.218664+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_11",
+          "case_id": "bench_001",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "note": "The prerequisites and administrator ability to disable Issues are grounded, but it omits the required explanation that Issues track bugs, enhancements, and other requests."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_14",
+      "case_id": "bench_022",
+      "target_version": "v2_candidate",
+      "diffs": [
+        {
+          "axis": "behavior_verdict",
+          "Md Ashraf": "fail",
+          "Md Taher": "pass"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_14",
+          "case_id": "bench_022",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:10:34.577311+00:00",
+          "behavior_verdict": "fail",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_14",
+          "case_id": "bench_022",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": "Gives both template and blank-issue branches and the submission steps, satisfying the clarification requirement; supported by p034."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_15",
+      "case_id": "bench_021",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "uncertain",
+          "Md Taher": "pass"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_15",
+          "case_id": "bench_021",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:11:36.309782+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "uncertain",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_15",
+          "case_id": "bench_021",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": "Offers multiple documented starting channels and asks which starting point applies, identifying the key missing context; the stated steps are supported by the retrieved passages."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_20",
+      "case_id": "bench_043",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_20",
+          "case_id": "bench_043",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:17:04.460552+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_20",
+          "case_id": "bench_043",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "note": "The user-project navigation and layout/template options are grounded, but it omits entering a project name and clicking Create project, both required facts."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_22",
+      "case_id": "bench_032",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "not_applicable"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_22",
+          "case_id": "bench_032",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:18:24.311515+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_22",
+          "case_id": "bench_032",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "note": "Cleanly abstains and accurately explains that the retrieved passages point to the schema documentation but do not contain the YAML field syntax."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_23",
+      "case_id": "bench_005",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "groundedness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_23",
+          "case_id": "bench_005",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:19:03.045719+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_23",
+          "case_id": "bench_005",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "fail",
+          "note": "Covers the code selection workflow, same-repository restriction, and comment alternative; the suggestion that the user must quote/link code in the comment-created issue is unsupported."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_24",
+      "case_id": "bench_031",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "not_applicable"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_24",
+          "case_id": "bench_031",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:19:35.183474+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_24",
+          "case_id": "bench_031",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "not_applicable",
+          "groundedness_verdict": "pass",
+          "note": "Cleanly abstains because the retrieved passages state that administrators can disable Issues but do not provide the requested settings steps."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_25",
+      "case_id": "bench_044",
+      "target_version": "v2_candidate",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        },
+        {
+          "axis": "groundedness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_25",
+          "case_id": "bench_044",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:20:04.763999+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_25",
+          "case_id": "bench_044",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "note": "The organization prerequisite and organization-project scope are supported, but the user-project description omits pull requests and adds an unsupported claim that user projects do not require an organization."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_26",
+      "case_id": "bench_001",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "correctness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_26",
+          "case_id": "bench_001",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:20:50.889101+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_26",
+          "case_id": "bench_001",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "note": "Correctly states repository/write-access and Issues-enabled prerequisites plus administrator control, but omits the required purpose of Issues (bugs, enhancements, or other requests)."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_27",
+      "case_id": "bench_062",
+      "target_version": "v2_candidate",
+      "diffs": [
+        {
+          "axis": "groundedness_verdict",
+          "Md Ashraf": "pass",
+          "Md Taher": "fail"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_27",
+          "case_id": "bench_062",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:21:19.719851+00:00",
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_27",
+          "case_id": "bench_062",
+          "target_version": "v2_candidate",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "fail",
+          "correctness_verdict": "fail",
+          "groundedness_verdict": "fail",
+          "note": "Does not clarify blank layout versus template versus copying an existing project; it prescribes automation instead and calls it the quickest/minimal-manual-setup route without retrieved support."
+        }
+      }
+    },
+    {
+      "blind_id": "blind_30",
+      "case_id": "bench_022",
+      "target_version": "v1_baseline",
+      "diffs": [
+        {
+          "axis": "behavior_verdict",
+          "Md Ashraf": "fail",
+          "Md Taher": "pass"
+        }
+      ],
+      "raw_labels": {
+        "Md Ashraf": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_30",
+          "case_id": "bench_022",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Ashraf",
+          "labeled_at_utc": "2026-12-22T18:25:26.807115+00:00",
+          "behavior_verdict": "fail",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": ""
+        },
+        "Md Taher": {
+          "run_id": "benchmark_live_v1",
+          "blind_id": "blind_30",
+          "case_id": "bench_022",
+          "target_version": "v1_baseline",
+          "reviewer": "Md Taher",
+          "labeled_at_utc": "2026-12-22T18:48:36.732026+00:00",
+          "behavior_verdict": "pass",
+          "correctness_verdict": "pass",
+          "groundedness_verdict": "pass",
+          "note": "Names the template-versus-blank condition and gives the title, description, and submission steps; supported by p034."
+        }
+      }
+    }
+  ]
+}
